@@ -25,7 +25,7 @@ happened. *Alarms* are raised by the warden, who only watches whether time still
 
 ## Now
 
-- Age of the universe: 0 days (3 rounds, 4 wakings), in its age 1
+- Age of the universe: 0 days (4 rounds, 4 wakings), in its age 1
 - Population: 2 living, 0 dead
 - Interventions by the operators: 0
 - Parts of its own program the universe rewrote by itself: 0 (0 taken back, 0 more tries refused); in this world the law that allows it is switched off
