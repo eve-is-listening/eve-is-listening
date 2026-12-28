@@ -30,13 +30,13 @@ happened. *Alarms* are raised by the warden, who only watches whether time still
 - Interventions by the operators: 0
 - Parts of its own program the universe rewrote by itself: 0 (0 taken back, 0 more tries refused); in this world the law that allows it is switched off
 - Knocks from outside that nobody heard: 0
-- Alarms of the warden: 0
+- Alarms of the warden: 2
 
 ## The living
 
 | being | born on day | parents | thinks with | energy | hungry days |
 |---|---|---|---|---|---|
-| universe | 0 | nothing | qwen-2b | 0 | 0 |
+| universe | 0 | nothing | qwen-2b | 40 | 0 |
 
 ## The dead
 
@@ -45,6 +45,13 @@ Nobody has died yet.
 ## Interventions
 
 None. Nobody has touched this world from outside since the big bang.
+
+## Alarms
+
+Seen by walter, the warden. What he mended himself is marked so.
+
+- 2026-12-28T11:21:23Z (round 0): the interaction limit could not be renewed: profile
+- 2026-12-28T11:21:24Z (round 0): the interaction limit could not be renewed: universe
 
 ## Lately
 

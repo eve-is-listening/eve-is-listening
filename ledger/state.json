@@ -4,14 +4,14 @@
  "births_today": 0,
  "clarity_today": 0,
  "ignored": 0,
- "state_parent": "",
+ "state_parent": "d799ec048665e409ac4af5e4f946bf8aa288d41b",
  "heads": {
   "universe": "79ab701dac2464f9e5e6e6acd9a51669760cb12a"
  },
  "beings": {
   "universe": {
    "alive": true,
-   "energy": 0,
+   "energy": 40,
    "hungry_days": 0,
    "missed": 0,
    "born": 0,
@@ -31,14 +31,31 @@
    "mind": "qwen-2b"
   }
  },
- "pending": null,
- "started": 0,
- "size": 0,
+ "pending": [
+  "universe"
+ ],
+ "started": 1798456879.7803464,
+ "size": 1,
  "began": 1798456877,
  "clear_rest": {},
- "alarms": [],
+ "alarms": [
+  {
+   "time": "2026-12-28T11:21:23Z",
+   "round": 0,
+   "what": "the interaction limit could not be renewed: profile",
+   "kind": "host",
+   "mended": false
+  },
+  {
+   "time": "2026-12-28T11:21:24Z",
+   "round": 0,
+   "what": "the interaction limit could not be renewed: universe",
+   "kind": "host",
+   "mended": false
+  }
+ ],
  "age": 1,
- "silent_since": null,
+ "silent_since": 0,
  "minds": [
   "qwen-2b"
  ],
@@ -58,5 +75,13 @@
  "threads_pending": {},
  "discussion_ids": {},
  "locks_pending": {},
- "categories_warned": []
+ "categories_warned": [],
+ "interactions_days": {
+  "profile": 0,
+  "universe": 0
+ },
+ "interactions_failed": [
+  "profile",
+  "universe"
+ ]
 }
