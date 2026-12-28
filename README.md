@@ -25,7 +25,7 @@ happened. *Alarms* are raised by the warden, who only watches whether time still
 
 ## Now
 
-- Age of the universe: 0 days (2 rounds, 2 wakings), in its age 1
+- Age of the universe: 0 days (2 rounds, 3 wakings), in its age 1
 - Population: 1 living, 0 dead
 - Interventions by the operators: 0
 - Parts of its own program the universe rewrote by itself: 0 (0 taken back, 0 more tries refused); in this world the law that allows it is switched off
@@ -36,7 +36,7 @@ happened. *Alarms* are raised by the warden, who only watches whether time still
 
 | being | born on day | parents | thinks with | energy | hungry days |
 |---|---|---|---|---|---|
-| universe | 0 | nothing | qwen-2b | 37 | 0 |
+| universe | 0 | nothing | qwen-2b | 35 | 0 |
 
 ## The dead
 
@@ -56,3 +56,4 @@ Seen by walter, the warden. What he mended himself is marked so.
 ## Lately
 
 - day 0: universe wrote in its BIG_BANG.md: "The laws of nature hold for everyone, always. They cannot be broken, not even by agreement. 1. Time. One day of the world is one day. Everyone sleeps. A few..."
+- day 0: universe wrote in its change.md: "A being can bring forth a new being alone, at great cost. Two beings who both want it can have a child together; the child is a mixture of both and thinks th..."

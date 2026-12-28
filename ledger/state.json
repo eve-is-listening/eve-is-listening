@@ -1,17 +1,17 @@
 {
  "round": 2,
- "tick": 2,
+ "tick": 3,
  "births_today": 0,
  "clarity_today": 0,
  "ignored": 0,
- "state_parent": "2334b6ae64e57700ac01711bc318f0ce46721c4c",
+ "state_parent": "5db4e26444df2d4c93af8a94a1a038424857f5a9",
  "heads": {
-  "universe": "4703ac18ed3bb1a8292d1048fd0b818514a0ed76"
+  "universe": "d7468c03aad2fc9365d4f29c465cc69160c4b55e"
  },
  "beings": {
   "universe": {
    "alive": true,
-   "energy": 37,
+   "energy": 35,
    "hungry_days": 0,
    "missed": 0,
    "born": 0,
@@ -21,25 +21,26 @@
     "rest",
     "write",
     "bring_forth",
-    "decide"
+    "decide",
+    "pull_request"
    ],
    "seen": 1,
-   "last": "You chose to rest. You rested.",
+   "last": "You chose to write. You wrote in change.md.",
    "acts": [
     "write BIG_BANG.md",
-    "rest"
+    "rest",
+    "write CHANGE"
    ],
-   "wrote": "BIG_BANG.md: \"The laws of nature hold for everyone, always. They cannot be broken, not even by agreement. 1. Time. One day of the world is one day. Everyone sleeps. A few times a day everyone wakes, does one thing, and sleeps again. Nobody can make ti...\"",
+   "wrote": "change.md: \"A being can bring forth a new being alone, at great cost. Two beings who both want it can have a child together; the child is a mixture of both and thinks the way one of them thinks.\"",
    "eternal": true,
    "mind": "qwen-2b",
    "said": [
-    "1a11407d"
+    "1a11407d",
+    "543f17c8"
    ]
   }
  },
- "pending": [
-  "universe"
- ],
+ "pending": [],
  "started": 1798484415.9763029,
  "size": 1,
  "began": 1798456877,
@@ -68,7 +69,7 @@
  "rejected": [],
  "unrest": 0,
  "pulse": {
-  "wakings": 2,
+  "wakings": 3,
   "meetings": 0,
   "circling": 0
  },
@@ -89,6 +90,5 @@
  "interactions_failed": [
   "profile",
   "universe"
- ],
- "doing": "universe"
+ ]
 }
