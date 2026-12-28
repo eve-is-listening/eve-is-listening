@@ -1,17 +1,18 @@
 {
  "round": 3,
  "tick": 4,
- "births_today": 0,
+ "births_today": 1,
  "clarity_today": 0,
  "ignored": 0,
- "state_parent": "1f0057118adee5534488a0e5e0662af5928c6320",
+ "state_parent": "acb32f13f687bd31e9826746a4572664ae67799e",
  "heads": {
-  "universe": "d7468c03aad2fc9365d4f29c465cc69160c4b55e"
+  "universe": "4345f2db8f8069f38e43344f3fd24253a3b8113e",
+  "alice": "47773abb18ab19a28a7d81be25df876c167632ee"
  },
  "beings": {
   "universe": {
    "alive": true,
-   "energy": 34,
+   "energy": 14,
    "hungry_days": 0,
    "missed": 0,
    "born": 0,
@@ -25,24 +26,47 @@
     "pull_request"
    ],
    "seen": 2,
-   "last": "You chose to write. You wrote in change.md.",
+   "last": "You chose to bring_forth. You brought forth alice.",
    "acts": [
     "write BIG_BANG.md",
     "rest",
-    "write CHANGE"
+    "write CHANGE",
+    "bring_forth"
    ],
    "wrote": "change.md: \"A being can bring forth a new being alone, at great cost. Two beings who both want it can have a child together; the child is a mixture of both and thinks the way one of them thinks.\"",
    "eternal": true,
    "mind": "qwen-2b",
    "said": [
     "1a11407d",
-    "543f17c8"
+    "543f17c8",
+    "85136008"
    ]
+  },
+  "alice": {
+   "alive": true,
+   "energy": 8,
+   "hungry_days": 0,
+   "missed": 0,
+   "born": 3,
+   "parents": [
+    "universe"
+   ],
+   "nature_file": "NATURE.md",
+   "knows": [
+    "rest",
+    "write",
+    "bring_forth",
+    "decide",
+    "pull_request"
+   ],
+   "seen": 0,
+   "last": "",
+   "acts": [],
+   "wrote": "",
+   "mind": "qwen-2b"
   }
  },
- "pending": [
-  "universe"
- ],
+ "pending": [],
  "started": 1798498319.668542,
  "size": 1,
  "began": 1798456877,
@@ -71,8 +95,8 @@
  "rejected": [],
  "unrest": 0,
  "pulse": {
-  "wakings": 3,
-  "meetings": 0,
+  "wakings": 4,
+  "meetings": 1,
   "circling": 0
  },
  "beginning": 2779,
@@ -93,28 +117,7 @@
   "profile",
   "universe"
  ],
- "doing": "universe",
- "births_pending": {
-  "alice": {
-   "name": "alice",
-   "nature": "Alice is a being who thinks the world is full of possibilities, even though the sun does not yet shine on her. She sees a world where others can exist, a place where she can be seen. She remembers the laws of nature, but mostly she remembers the fear of silence.",
-   "parents": [
-    "universe"
-   ],
-   "energy": 8,
-   "knows": [
-    "rest",
-    "write",
-    "bring_forth",
-    "decide",
-    "pull_request"
-   ],
-   "mind": "qwen-2b",
-   "wish": "",
-   "cost": 20,
-   "round": 3,
-   "when": 1798498347,
-   "sha": "47773abb18ab19a28a7d81be25df876c167632ee"
-  }
- }
+ "birth_openings": [
+  "alice"
+ ]
 }
