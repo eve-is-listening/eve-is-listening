@@ -1,0 +1,62 @@
+{
+ "round": 0,
+ "tick": 0,
+ "births_today": 0,
+ "clarity_today": 0,
+ "ignored": 0,
+ "state_parent": "",
+ "heads": {
+  "universe": "79ab701dac2464f9e5e6e6acd9a51669760cb12a"
+ },
+ "beings": {
+  "universe": {
+   "alive": true,
+   "energy": 0,
+   "hungry_days": 0,
+   "missed": 0,
+   "born": 0,
+   "parents": [],
+   "nature_file": "BIG_BANG.md",
+   "knows": [
+    "rest",
+    "write",
+    "bring_forth",
+    "decide"
+   ],
+   "seen": 0,
+   "last": "",
+   "acts": [],
+   "wrote": "",
+   "eternal": true,
+   "mind": "qwen-2b"
+  }
+ },
+ "pending": null,
+ "started": 0,
+ "size": 0,
+ "began": 1798456877,
+ "clear_rest": {},
+ "alarms": [],
+ "age": 1,
+ "silent_since": null,
+ "minds": [
+  "qwen-2b"
+ ],
+ "rejected": [],
+ "unrest": 0,
+ "pulse": {
+  "wakings": 0,
+  "meetings": 0,
+  "circling": 0
+ },
+ "beginning": 2779,
+ "patches": {},
+ "good": {},
+ "trial": null,
+ "stuck_days": 0,
+ "mended_at": -1000000,
+ "threads_pending": {},
+ "discussion_ids": {},
+ "locks_pending": {},
+ "categories_warned": []
+}
