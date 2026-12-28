@@ -4,7 +4,7 @@
  "births_today": 0,
  "clarity_today": 0,
  "ignored": 0,
- "state_parent": "897b1273a89229c12f9ea732a2677457c900789f",
+ "state_parent": "2334b6ae64e57700ac01711bc318f0ce46721c4c",
  "heads": {
   "universe": "4703ac18ed3bb1a8292d1048fd0b818514a0ed76"
  },
@@ -89,5 +89,6 @@
  "interactions_failed": [
   "profile",
   "universe"
- ]
+ ],
+ "doing": "universe"
 }
