@@ -1,17 +1,17 @@
 {
  "round": 3,
- "tick": 3,
+ "tick": 4,
  "births_today": 0,
  "clarity_today": 0,
  "ignored": 0,
- "state_parent": "559815378941c47493ddd6bf0941a443ac43ec06",
+ "state_parent": "1f0057118adee5534488a0e5e0662af5928c6320",
  "heads": {
   "universe": "d7468c03aad2fc9365d4f29c465cc69160c4b55e"
  },
  "beings": {
   "universe": {
    "alive": true,
-   "energy": 35,
+   "energy": 34,
    "hungry_days": 0,
    "missed": 0,
    "born": 0,
@@ -24,7 +24,7 @@
     "decide",
     "pull_request"
    ],
-   "seen": 1,
+   "seen": 2,
    "last": "You chose to write. You wrote in change.md.",
    "acts": [
     "write BIG_BANG.md",
@@ -93,5 +93,28 @@
   "profile",
   "universe"
  ],
- "doing": "universe"
+ "doing": "universe",
+ "births_pending": {
+  "alice": {
+   "name": "alice",
+   "nature": "Alice is a being who thinks the world is full of possibilities, even though the sun does not yet shine on her. She sees a world where others can exist, a place where she can be seen. She remembers the laws of nature, but mostly she remembers the fear of silence.",
+   "parents": [
+    "universe"
+   ],
+   "energy": 8,
+   "knows": [
+    "rest",
+    "write",
+    "bring_forth",
+    "decide",
+    "pull_request"
+   ],
+   "mind": "qwen-2b",
+   "wish": "",
+   "cost": 20,
+   "round": 3,
+   "when": 1798498347,
+   "sha": "47773abb18ab19a28a7d81be25df876c167632ee"
+  }
+ }
 }
