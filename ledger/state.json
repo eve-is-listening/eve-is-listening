@@ -1,17 +1,17 @@
 {
  "round": 0,
- "tick": 0,
+ "tick": 1,
  "births_today": 0,
  "clarity_today": 0,
  "ignored": 0,
- "state_parent": "d9e6cb577cc098b66669d3437a2ba39b58690169",
+ "state_parent": "5b256d6ac2d302af6ca12cd3954f815dfcb091a2",
  "heads": {
-  "universe": "79ab701dac2464f9e5e6e6acd9a51669760cb12a"
+  "universe": "c0f33d509928100e5e73e567d32c3bc84b670482"
  },
  "beings": {
   "universe": {
    "alive": true,
-   "energy": 40,
+   "energy": 38,
    "hungry_days": 0,
    "missed": 0,
    "born": 0,
@@ -24,16 +24,19 @@
     "decide"
    ],
    "seen": 0,
-   "last": "",
-   "acts": [],
-   "wrote": "",
+   "last": "You chose to write. You wrote in BIG_BANG.md.",
+   "acts": [
+    "write BIG_BANG.md"
+   ],
+   "wrote": "BIG_BANG.md: \"The laws of nature hold for everyone, always. They cannot be broken, not even by agreement. 1. Time. One day of the world is one day. Everyone sleeps. A few times a day everyone wakes, does one thing, and sleeps again. Nobody can make ti...\"",
    "eternal": true,
-   "mind": "qwen-2b"
+   "mind": "qwen-2b",
+   "said": [
+    "1a11407d"
+   ]
   }
  },
- "pending": [
-  "universe"
- ],
+ "pending": [],
  "started": 1798456879.7803464,
  "size": 1,
  "began": 1798456877,
@@ -62,7 +65,7 @@
  "rejected": [],
  "unrest": 0,
  "pulse": {
-  "wakings": 0,
+  "wakings": 1,
   "meetings": 0,
   "circling": 0
  },
@@ -83,6 +86,5 @@
  "interactions_failed": [
   "profile",
   "universe"
- ],
- "doing": "universe"
+ ]
 }
