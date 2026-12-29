@@ -1,10 +1,10 @@
 {
- "round": 7,
+ "round": 8,
  "tick": 12,
  "births_today": 1,
  "clarity_today": 2,
  "ignored": 0,
- "state_parent": "c25fb1c5b44bb46e3e59c53f211ab65cb1bbfd18",
+ "state_parent": "fe0f79f26df44332844a68b58c3ecb8b153e74bd",
  "heads": {
   "universe": "4ea5a87427a24140db6c389bd2e33b7bc900c469",
   "alice": "8b48371983ef7b768e7d81214f712089b6125a80"
@@ -79,7 +79,7 @@
    ]
   }
  },
- "pending": [],
+ "pending": null,
  "started": 1798551880.0542789,
  "size": 2,
  "began": 1798456877,
@@ -108,12 +108,9 @@
  "rejected": [],
  "unrest": 0,
  "pulse": {
-  "wakings": 12,
-  "meetings": 2,
-  "circling": 1,
-  "stuck": {
-   "qwen-2b": 1
-  }
+  "wakings": 0,
+  "meetings": 0,
+  "circling": 0
  },
  "beginning": 2779,
  "patches": {},
@@ -132,5 +129,8 @@
  "interactions_failed": [
   "profile",
   "universe"
- ]
+ ],
+ "stuck": {
+  "qwen-2b": 1
+ }
 }
