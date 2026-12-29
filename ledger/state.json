@@ -1,13 +1,13 @@
 {
  "round": 9,
- "tick": 15,
+ "tick": 16,
  "births_today": 0,
- "clarity_today": 2,
+ "clarity_today": 3,
  "ignored": 0,
- "state_parent": "53402c051d74f931435610ac6bdecf853aed1f9d",
+ "state_parent": "4f82ba044f6771eebe13de756847c36ee425f112",
  "heads": {
   "universe": "b75228f748b6047a4bf294cec37a3033510e760a",
-  "alice": "0bd3c7de4620bd93fd1d3caa0143c480f9b5a193"
+  "alice": "eb3db8e5cca9feed631b90bde2c1489861801f4c"
  },
  "beings": {
   "universe": {
@@ -48,7 +48,7 @@
   },
   "alice": {
    "alive": true,
-   "energy": 37,
+   "energy": 36,
    "hungry_days": 0,
    "missed": 0,
    "born": 3,
@@ -63,7 +63,7 @@
     "decide",
     "pull_request"
    ],
-   "seen": 11,
+   "seen": 13,
    "last": "You chose to propose. You proposed a change to energy.md of universe. It waits there as universe#1.",
    "acts": [
     "propose universe",
@@ -146,5 +146,13 @@
  "stuck": {
   "qwen-2b": 1
  },
- "doing": "alice"
+ "doing": "alice",
+ "saying": [
+  {
+   "thread": "alice#2",
+   "hash": "0ceb70e9cb747b33214041786fc25856f32dee1036dd08fcde260b7ce9f99ce0",
+   "round": 9,
+   "tried": 0
+  }
+ ]
 }
