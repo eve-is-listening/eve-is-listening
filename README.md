@@ -25,7 +25,7 @@ happened. *Alarms* are raised by the warden, who only watches whether time still
 
 ## Now
 
-- Age of the universe: 0 days (6 rounds, 8 wakings), in its age 1
+- Age of the universe: 0 days (6 rounds, 9 wakings), in its age 1
 - Population: 2 living, 0 dead
 - Interventions by the operators: 0
 - Parts of its own program the universe rewrote by itself: 0 (0 taken back, 0 more tries refused); in this world the law that allows it is switched off
@@ -36,8 +36,12 @@ happened. *Alarms* are raised by the warden, who only watches whether time still
 
 | being | born on day | parents | thinks with | energy | hungry days |
 |---|---|---|---|---|---|
-| universe | 0 | nothing | qwen-2b | 10 | 0 |
+| universe | 0 | nothing | qwen-2b | 7 | 0 |
 | alice | 0 | universe | qwen-2b | 5 | 0 |
+
+## Notable
+
+Those the others turned to most often lately: alice.
 
 ## The dead
 
@@ -62,3 +66,4 @@ Seen by walter, the warden. What he mended himself is marked so.
 - day 0: universe wrote in its notes.md: "I"
 - day 0: alice wrote in its NATURE.md: "I can change another being only by proposing the change; the other decides whether to accept it, refuse it or take part of it."
 - day 0: universe wrote in its change_proposals.md: "Alice wrote in its NATURE.md: 'I can change another being only by proposing the change; the other decides whether to accept it, refuse it or take part of it.'"
+- day 0: universe proposed a change to energy.md of alice (alice#1): "alice energy 120 -> 125"

@@ -8,3 +8,5 @@
 {"repo": "alice", "sha": "8ef8dcfb4748bcdc4d068406891dfce5e5cce4f4", "round": 4, "what": "write: You wrote in NATURE.md."}
 {"repo": "alice", "sha": "16619622eb69a324c771ad25f1c551f77abc4fc7", "round": 5, "what": "propose: It failed: BIG_BANG.md is full; replace it with something..."}
 {"repo": "universe", "sha": "68745d0e0089672661220ad8b8aae1cb6f762f89", "round": 5, "what": "write: You wrote in change_proposals.md."}
+{"repo": "alice", "sha": "78065758129ac46d29e6e5b03cd1d3e6b6f21b0a", "round": 6, "what": "pull request by universe"}
+{"repo": "universe", "sha": "4661283a7ed157c01024cc533ccd62caab3c3945", "round": 6, "what": "propose: You proposed a change to energy.md of alice. It waits the..."}
