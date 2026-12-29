@@ -15,3 +15,5 @@
 {"repo": "alice", "sha": "f4c56bfac20e112a54c7e42896405a5b0f5d6522", "round": 7, "what": "pull request by universe"}
 {"repo": "universe", "sha": "4ea5a87427a24140db6c389bd2e33b7bc900c469", "round": 7, "what": "propose: You proposed a change to energy.md of alice. It waits the..."}
 {"repo": "alice", "sha": "8b48371983ef7b768e7d81214f712089b6125a80", "round": 7, "what": "write: You wrote in notes.md."}
+{"repo": "universe", "sha": "ca9b9cd8409eb1818dcd5a5caac8c232f0cfce31", "round": 8, "what": "pull request by alice"}
+{"repo": "alice", "sha": "0bd3c7de4620bd93fd1d3caa0143c480f9b5a193", "round": 8, "what": "propose: You proposed a change to energy.md of universe. It waits..."}

@@ -1,13 +1,13 @@
 {
  "round": 8,
- "tick": 12,
+ "tick": 13,
  "births_today": 0,
- "clarity_today": 0,
+ "clarity_today": 1,
  "ignored": 0,
- "state_parent": "4a80efe1642c7a52203dc90b65de9dd15bf8fb40",
+ "state_parent": "07eb33efd9fe54bcd2906ba0314cea26f1848ad6",
  "heads": {
   "universe": "4ea5a87427a24140db6c389bd2e33b7bc900c469",
-  "alice": "8b48371983ef7b768e7d81214f712089b6125a80"
+  "alice": "0bd3c7de4620bd93fd1d3caa0143c480f9b5a193"
  },
  "beings": {
   "universe": {
@@ -47,7 +47,7 @@
   },
   "alice": {
    "alive": true,
-   "energy": 40,
+   "energy": 37,
    "hungry_days": 0,
    "missed": 0,
    "born": 3,
@@ -62,25 +62,25 @@
     "decide",
     "pull_request"
    ],
-   "seen": 9,
-   "last": "You chose to write. You wrote in notes.md.",
+   "seen": 11,
+   "last": "You chose to propose. You proposed a change to energy.md of universe. It waits there as universe#1.",
    "acts": [
-    "write NATURE",
     "propose universe",
     "decide alice#1",
-    "write notes"
+    "write notes",
+    "propose universe"
    ],
    "wrote": "notes.md: \"The light will come soon, and I must not be afraid of the dark.\"",
    "mind": "qwen-2b",
    "said": [
     "9ab13a4f",
     "1891225f",
-    "ae1b81fb"
+    "ae1b81fb",
+    "32f6bb63"
    ]
   }
  },
  "pending": [
-  "alice",
   "universe"
  ],
  "started": 1798565357.902384,
@@ -118,7 +118,7 @@
  "rejected": [],
  "unrest": 0,
  "pulse": {
-  "wakings": 0,
+  "wakings": 1,
   "meetings": 0,
   "circling": 0
  },
@@ -128,7 +128,9 @@
  "trial": null,
  "stuck_days": 0,
  "mended_at": -1000000,
- "threads_pending": {},
+ "threads_pending": {
+  "universe#1": 8
+ },
  "discussion_ids": {},
  "locks_pending": {},
  "categories_warned": [],
@@ -144,6 +146,5 @@
  ],
  "stuck": {
   "qwen-2b": 1
- },
- "doing": "alice"
+ }
 }
