@@ -10,3 +10,4 @@
 {"i": 10, "round": 7, "actor": "alice", "to": [], "line": "alice wrote in its notes.md: \"The light will come soon, and I must not be afraid of the dark.\"", "at": ["alice", "8b48371983ef7b768e7d81214f712089b6125a80"]}
 {"i": 11, "round": 8, "actor": null, "to": [], "line": "The light is strong today."}
 {"i": 12, "round": 8, "actor": "alice", "to": ["universe"], "line": "alice proposed a change to energy.md of universe (universe#1): \"Light shared between the universe and Alice.\"", "at": ["alice", "0bd3c7de4620bd93fd1d3caa0143c480f9b5a193"]}
+{"i": 13, "round": 8, "actor": "universe", "to": ["alice"], "line": "universe accepted the proposal universe#1 of alice. Reason: \"Light is light for all\"", "at": ["universe", "aa15480b6637e98f4705fda627d89ed7aff5373b"]}
