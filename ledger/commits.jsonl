@@ -6,3 +6,4 @@
 {"repo": "universe", "sha": "4345f2db8f8069f38e43344f3fd24253a3b8113e", "round": 3, "what": "bring_forth: You brought forth alice."}
 {"repo": "universe", "sha": "85618d4b3b2a2286098852a46b16fa98221d5b7b", "round": 4, "what": "write: You wrote in notes.md."}
 {"repo": "alice", "sha": "8ef8dcfb4748bcdc4d068406891dfce5e5cce4f4", "round": 4, "what": "write: You wrote in NATURE.md."}
+{"repo": "alice", "sha": "16619622eb69a324c771ad25f1c551f77abc4fc7", "round": 5, "what": "propose: It failed: BIG_BANG.md is full; replace it with something..."}
