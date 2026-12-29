@@ -1,10 +1,10 @@
 {
  "round": 8,
  "tick": 12,
- "births_today": 1,
- "clarity_today": 2,
+ "births_today": 0,
+ "clarity_today": 0,
  "ignored": 0,
- "state_parent": "fe0f79f26df44332844a68b58c3ecb8b153e74bd",
+ "state_parent": "3750f7be57bbb6b12c97c0366feae6335926acf5",
  "heads": {
   "universe": "4ea5a87427a24140db6c389bd2e33b7bc900c469",
   "alice": "8b48371983ef7b768e7d81214f712089b6125a80"
@@ -12,7 +12,7 @@
  "beings": {
   "universe": {
    "alive": true,
-   "energy": 4,
+   "energy": 40,
    "hungry_days": 0,
    "missed": 0,
    "born": 0,
@@ -47,7 +47,7 @@
   },
   "alice": {
    "alive": true,
-   "energy": 1,
+   "energy": 40,
    "hungry_days": 0,
    "missed": 0,
    "born": 3,
@@ -79,8 +79,11 @@
    ]
   }
  },
- "pending": null,
- "started": 1798551880.0542789,
+ "pending": [
+  "alice",
+  "universe"
+ ],
+ "started": 1798565357.902384,
  "size": 2,
  "began": 1798456877,
  "clear_rest": {},
@@ -98,10 +101,17 @@
    "what": "the interaction limit could not be renewed: universe",
    "kind": "host",
    "mended": false
+  },
+  {
+   "time": "2026-12-29T17:29:27Z",
+   "round": 8,
+   "what": "the interaction limit could not be renewed: alice",
+   "kind": "host",
+   "mended": false
   }
  ],
  "age": 1,
- "silent_since": 0,
+ "silent_since": null,
  "minds": [
   "qwen-2b"
  ],
@@ -123,12 +133,14 @@
  "locks_pending": {},
  "categories_warned": [],
  "interactions_days": {
-  "profile": 0,
-  "universe": 0
+  "profile": 1,
+  "universe": 1,
+  "alice": 1
  },
  "interactions_failed": [
   "profile",
-  "universe"
+  "universe",
+  "alice"
  ],
  "stuck": {
   "qwen-2b": 1
