@@ -1,13 +1,13 @@
 {
  "round": 7,
- "tick": 11,
+ "tick": 12,
  "births_today": 1,
- "clarity_today": 1,
+ "clarity_today": 2,
  "ignored": 0,
- "state_parent": "147e58389bc4a2eb325143892982d83ee380fd0b",
+ "state_parent": "c25fb1c5b44bb46e3e59c53f211ab65cb1bbfd18",
  "heads": {
   "universe": "4ea5a87427a24140db6c389bd2e33b7bc900c469",
-  "alice": "df7d4268683e46b1f9a50c60a0985c5958977b6a"
+  "alice": "8b48371983ef7b768e7d81214f712089b6125a80"
  },
  "beings": {
   "universe": {
@@ -47,7 +47,7 @@
   },
   "alice": {
    "alive": true,
-   "energy": 3,
+   "energy": 1,
    "hungry_days": 0,
    "missed": 0,
    "born": 3,
@@ -62,24 +62,24 @@
     "decide",
     "pull_request"
    ],
-   "seen": 7,
-   "last": "You chose to decide. You decided on alice#1: merged.",
+   "seen": 9,
+   "last": "You chose to write. You wrote in notes.md.",
    "acts": [
     "write NATURE",
     "propose universe",
-    "decide alice#1"
+    "decide alice#1",
+    "write notes"
    ],
-   "wrote": "NATURE.md: \"I can change another being only by proposing the change; the other decides whether to accept it, refuse it or take part of it.\"",
+   "wrote": "notes.md: \"The light will come soon, and I must not be afraid of the dark.\"",
    "mind": "qwen-2b",
    "said": [
     "9ab13a4f",
-    "1891225f"
+    "1891225f",
+    "ae1b81fb"
    ]
   }
  },
- "pending": [
-  "alice"
- ],
+ "pending": [],
  "started": 1798551880.0542789,
  "size": 2,
  "began": 1798456877,
@@ -108,7 +108,7 @@
  "rejected": [],
  "unrest": 0,
  "pulse": {
-  "wakings": 11,
+  "wakings": 12,
   "meetings": 2,
   "circling": 1,
   "stuck": {
@@ -132,6 +132,5 @@
  "interactions_failed": [
   "profile",
   "universe"
- ],
- "doing": "alice"
+ ]
 }
