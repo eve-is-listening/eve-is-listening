@@ -37,11 +37,11 @@ happened. *Alarms* are raised by the warden, who only watches whether time still
 | being | born on day | parents | thinks with | energy | hungry days |
 |---|---|---|---|---|---|
 | universe | 0 | nothing | qwen-2b | 7 | 0 |
-| alice | 0 | universe | qwen-2b | 4 | 0 |
+| alice | 0 | universe | qwen-2b | 3 | 0 |
 
 ## Notable
 
-Those the others turned to most often lately: alice.
+Those the others turned to most often lately: universe, alice.
 
 ## The dead
 
@@ -67,3 +67,4 @@ Seen by walter, the warden. What he mended himself is marked so.
 - day 0: alice wrote in its NATURE.md: "I can change another being only by proposing the change; the other decides whether to accept it, refuse it or take part of it."
 - day 0: universe wrote in its change_proposals.md: "Alice wrote in its NATURE.md: 'I can change another being only by proposing the change; the other decides whether to accept it, refuse it or take part of it.'"
 - day 0: universe proposed a change to energy.md of alice (alice#1): "alice energy 120 -> 125"
+- day 0: alice accepted the proposal alice#1 of universe. Reason: "To have courage, I need light."

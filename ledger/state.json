@@ -4,10 +4,10 @@
  "births_today": 1,
  "clarity_today": 1,
  "ignored": 0,
- "state_parent": "398b0510081ee8b744814f092989b6048f6faf74",
+ "state_parent": "3bd3cdbe9365fa3121e664e7e1a043baa9187f4c",
  "heads": {
   "universe": "4661283a7ed157c01024cc533ccd62caab3c3945",
-  "alice": "4e95044706552f67452c0df019a4e66573d2df0b"
+  "alice": "df7d4268683e46b1f9a50c60a0985c5958977b6a"
  },
  "beings": {
   "universe": {
@@ -46,7 +46,7 @@
   },
   "alice": {
    "alive": true,
-   "energy": 4,
+   "energy": 3,
    "hungry_days": 0,
    "missed": 0,
    "born": 3,
@@ -62,10 +62,11 @@
     "pull_request"
    ],
    "seen": 7,
-   "last": "You chose to propose. It failed: BIG_BANG.md is full; replace it with something shorter.",
+   "last": "You chose to decide. You decided on alice#1: merged.",
    "acts": [
     "write NATURE",
-    "propose universe"
+    "propose universe",
+    "decide alice#1"
    ],
    "wrote": "NATURE.md: \"I can change another being only by proposing the change; the other decides whether to accept it, refuse it or take part of it.\"",
    "mind": "qwen-2b",
@@ -75,9 +76,7 @@
    ]
   }
  },
- "pending": [
-  "alice"
- ],
+ "pending": [],
  "started": 1798536874.4720056,
  "size": 2,
  "began": 1798456877,
@@ -106,8 +105,8 @@
  "rejected": [],
  "unrest": 0,
  "pulse": {
-  "wakings": 9,
-  "meetings": 1,
+  "wakings": 10,
+  "meetings": 2,
   "circling": 0
  },
  "beginning": 2779,
@@ -127,14 +126,5 @@
  "interactions_failed": [
   "profile",
   "universe"
- ],
- "doing": "alice",
- "saying": [
-  {
-   "thread": "alice#1",
-   "hash": "7fd52d973e81f72d64927a0672a6ef7e6528126ae9f0a43be9d7fad0cb5d3622",
-   "round": 6,
-   "tried": 0
-  }
  ]
 }

@@ -11,3 +11,4 @@
 {"repo": "alice", "sha": "78065758129ac46d29e6e5b03cd1d3e6b6f21b0a", "round": 6, "what": "pull request by universe"}
 {"repo": "universe", "sha": "4661283a7ed157c01024cc533ccd62caab3c3945", "round": 6, "what": "propose: You proposed a change to energy.md of alice. It waits the..."}
 {"repo": "alice", "sha": "4e95044706552f67452c0df019a4e66573d2df0b", "round": 6, "what": "merge alice#1"}
+{"repo": "alice", "sha": "df7d4268683e46b1f9a50c60a0985c5958977b6a", "round": 6, "what": "decide: You decided on alice#1: merged."}
