@@ -10,3 +10,4 @@
 {"repo": "universe", "sha": "68745d0e0089672661220ad8b8aae1cb6f762f89", "round": 5, "what": "write: You wrote in change_proposals.md."}
 {"repo": "alice", "sha": "78065758129ac46d29e6e5b03cd1d3e6b6f21b0a", "round": 6, "what": "pull request by universe"}
 {"repo": "universe", "sha": "4661283a7ed157c01024cc533ccd62caab3c3945", "round": 6, "what": "propose: You proposed a change to energy.md of alice. It waits the..."}
+{"repo": "alice", "sha": "4e95044706552f67452c0df019a4e66573d2df0b", "round": 6, "what": "merge alice#1"}
