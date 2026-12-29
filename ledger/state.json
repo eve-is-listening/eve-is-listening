@@ -1,13 +1,13 @@
 {
  "round": 4,
- "tick": 5,
+ "tick": 6,
  "births_today": 1,
  "clarity_today": 0,
  "ignored": 0,
- "state_parent": "23a91f42edab5de20c5a05285f130b386dd40ded",
+ "state_parent": "f1ac2aae9f92cdb0138b1cc8d30eeb6292b50312",
  "heads": {
   "universe": "85618d4b3b2a2286098852a46b16fa98221d5b7b",
-  "alice": "47773abb18ab19a28a7d81be25df876c167632ee"
+  "alice": "8ef8dcfb4748bcdc4d068406891dfce5e5cce4f4"
  },
  "beings": {
   "universe": {
@@ -44,7 +44,7 @@
   },
   "alice": {
    "alive": true,
-   "energy": 8,
+   "energy": 6,
    "hungry_days": 0,
    "missed": 0,
    "born": 3,
@@ -59,16 +59,19 @@
     "decide",
     "pull_request"
    ],
-   "seen": 0,
-   "last": "",
-   "acts": [],
-   "wrote": "",
-   "mind": "qwen-2b"
+   "seen": 4,
+   "last": "You chose to write. You wrote in NATURE.md.",
+   "acts": [
+    "write NATURE"
+   ],
+   "wrote": "NATURE.md: \"I can change another being only by proposing the change; the other decides whether to accept it, refuse it or take part of it.\"",
+   "mind": "qwen-2b",
+   "said": [
+    "9ab13a4f"
+   ]
   }
  },
- "pending": [
-  "alice"
- ],
+ "pending": [],
  "started": 1798509524.474433,
  "size": 2,
  "began": 1798456877,
@@ -97,7 +100,7 @@
  "rejected": [],
  "unrest": 0,
  "pulse": {
-  "wakings": 5,
+  "wakings": 6,
   "meetings": 1,
   "circling": 0
  },
@@ -118,6 +121,5 @@
  "interactions_failed": [
   "profile",
   "universe"
- ],
- "doing": "alice"
+ ]
 }
