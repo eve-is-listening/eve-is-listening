@@ -4,7 +4,7 @@
  "births_today": 1,
  "clarity_today": 0,
  "ignored": 0,
- "state_parent": "aaee17ebd591b25635257d8d2b0f933856825f6f",
+ "state_parent": "d4b308c1051cc3819beb4df42df0b24941c83cc2",
  "heads": {
   "universe": "4661283a7ed157c01024cc533ccd62caab3c3945",
   "alice": "16619622eb69a324c771ad25f1c551f77abc4fc7"
@@ -116,9 +116,7 @@
  "trial": null,
  "stuck_days": 0,
  "mended_at": -1000000,
- "threads_pending": {
-  "alice#1": 6
- },
+ "threads_pending": {},
  "discussion_ids": {},
  "locks_pending": {},
  "categories_warned": [],
@@ -129,5 +127,6 @@
  "interactions_failed": [
   "profile",
   "universe"
- ]
+ ],
+ "doing": "alice"
 }
