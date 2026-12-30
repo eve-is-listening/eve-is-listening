@@ -1,19 +1,20 @@
 {
  "round": 16,
  "tick": 33,
- "births_today": 0,
+ "births_today": 1,
  "clarity_today": 0,
  "ignored": 0,
- "state_parent": "ea885800a5fdb2b3cff4be4327c1873ffde9f4f7",
+ "state_parent": "7b75b437bf68a1ac5bc9a190de9541d38e687e0b",
  "heads": {
   "universe": "cd1117598dfb5446bda4f8c2d02096fe93e1a9a1",
   "alice": "5cb5d8298487dc00240e2efbda68e667e409ff8f",
-  "bob": "32c47dbdc671fe4f01f47ffd464d427866f90337"
+  "bob": "32c47dbdc671fe4f01f47ffd464d427866f90337",
+  "carol": "e469431b0cabc3a3d9a31157c75149b538efa950"
  },
  "beings": {
   "universe": {
    "alive": true,
-   "energy": 24,
+   "energy": 40,
    "hungry_days": 0,
    "missed": 0,
    "born": 0,
@@ -51,7 +52,7 @@
   },
   "alice": {
    "alive": true,
-   "energy": 6,
+   "energy": 40,
    "hungry_days": 0,
    "missed": 0,
    "born": 3,
@@ -91,9 +92,9 @@
   },
   "bob": {
    "alive": true,
-   "energy": 0,
+   "energy": 40,
    "hungry_days": 0,
-   "missed": 2,
+   "missed": 0,
    "born": 10,
    "parents": [
     "alice"
@@ -121,11 +122,36 @@
     "f4b24976",
     "f4b24976"
    ]
+  },
+  "carol": {
+   "alive": true,
+   "energy": 40,
+   "hungry_days": 0,
+   "missed": 0,
+   "born": 16,
+   "parents": [],
+   "nature_file": "NATURE.md",
+   "knows": [
+    "rest",
+    "write",
+    "bring_forth",
+    "decide"
+   ],
+   "seen": 0,
+   "last": "",
+   "acts": [],
+   "wrote": "",
+   "mind": "qwen-2b"
   }
  },
- "pending": null,
- "started": 1798660636.3171084,
- "size": 3,
+ "pending": [
+  "carol",
+  "bob",
+  "universe",
+  "alice"
+ ],
+ "started": 1798674372.383268,
+ "size": 4,
  "began": 1798456877,
  "clear_rest": {},
  "alarms": [
@@ -149,6 +175,20 @@
    "what": "the interaction limit could not be renewed: alice",
    "kind": "host",
    "mended": false
+  },
+  {
+   "time": "2026-12-30T23:46:30Z",
+   "round": 16,
+   "what": "the interaction limit could not be renewed: bob",
+   "kind": "host",
+   "mended": false
+  },
+  {
+   "time": "2026-12-30T23:46:31Z",
+   "round": 16,
+   "what": "the interaction limit could not be renewed: carol",
+   "kind": "host",
+   "mended": false
   }
  ],
  "age": 1,
@@ -160,7 +200,7 @@
  "unrest": 1,
  "pulse": {
   "wakings": 0,
-  "meetings": 0,
+  "meetings": 1,
   "circling": 0
  },
  "beginning": 2779,
@@ -174,36 +214,23 @@
  "locks_pending": {},
  "categories_warned": [],
  "interactions_days": {
-  "profile": 1,
-  "universe": 1,
-  "alice": 1
+  "profile": 2,
+  "universe": 2,
+  "alice": 2,
+  "bob": 2,
+  "carol": 2
  },
  "interactions_failed": [
   "profile",
   "universe",
-  "alice"
+  "alice",
+  "bob",
+  "carol"
  ],
  "stuck": {
   "qwen-2b": 9
  },
- "births_pending": {
-  "carol": {
-   "name": "carol",
-   "nature": "I am carol. I came from nowhere. I am quiet. I want to change others. I fear the dark between wakings.",
-   "parents": [],
-   "energy": 8,
-   "knows": [
-    "rest",
-    "write",
-    "bring_forth",
-    "decide"
-   ],
-   "mind": "qwen-2b",
-   "wish": "",
-   "cost": 0,
-   "round": 16,
-   "when": 1798674378,
-   "sha": "e469431b0cabc3a3d9a31157c75149b538efa950"
-  }
- }
+ "birth_openings": [
+  "carol"
+ ]
 }
