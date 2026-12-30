@@ -37,3 +37,4 @@
 {"repo": "alice", "sha": "e601961564e95556ebd0930832175c3073bb5379", "round": 12, "what": "pull request by universe"}
 {"repo": "universe", "sha": "213f76c17c21c95e74ff73b54ed508b02e984d2b", "round": 12, "what": "propose: You proposed a change to change_proposals.md of alice. It..."}
 {"repo": "bob", "sha": "32c47dbdc671fe4f01f47ffd464d427866f90337", "round": 13, "what": "write: You wrote in notes.md."}
+{"repo": "alice", "sha": "b143b41b1bd14850de6779637e66a59484061de9", "round": 13, "what": "propose: It failed: the same words of yours already wait there for..."}
