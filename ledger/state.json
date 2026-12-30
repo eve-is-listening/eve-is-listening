@@ -1,13 +1,13 @@
 {
  "round": 14,
- "tick": 27,
+ "tick": 28,
  "births_today": 1,
  "clarity_today": 4,
  "ignored": 0,
- "state_parent": "18c458669098e9cb990ec07d5223e6f182fbbc8a",
+ "state_parent": "69978e4fc50b180ef9add1f9f2fd189905a38231",
  "heads": {
   "universe": "aa438eb3047e5137ef75586433a668e0c427ce36",
-  "alice": "b143b41b1bd14850de6779637e66a59484061de9",
+  "alice": "9ad3d54c27e561a26d99edba922888298256f62e",
   "bob": "32c47dbdc671fe4f01f47ffd464d427866f90337"
  },
  "beings": {
@@ -50,7 +50,7 @@
   },
   "alice": {
    "alive": true,
-   "energy": 9,
+   "energy": 8,
    "hungry_days": 0,
    "missed": 0,
    "born": 3,
@@ -69,7 +69,7 @@
    "seen": 21,
    "last": "You chose to propose. It failed: the same words of yours already wait there for an answer.",
    "acts": [
-    "bring_forth",
+    "propose universe",
     "propose universe",
     "propose universe",
     "propose universe"
@@ -77,11 +77,11 @@
    "wrote": "notes.md: \"The light will come soon, and I must not be afraid of the dark.\"",
    "mind": "qwen-2b",
    "said": [
-    "1891225f",
     "ae1b81fb",
     "32f6bb63",
     "7cbe6534",
     "e42443a0",
+    "f4b24976",
     "f4b24976",
     "f4b24976",
     "f4b24976"
@@ -121,7 +121,6 @@
   }
  },
  "pending": [
-  "alice",
   "bob",
   "universe"
  ],
@@ -160,11 +159,11 @@
  "rejected": [],
  "unrest": 0,
  "pulse": {
-  "wakings": 15,
+  "wakings": 16,
   "meetings": 3,
-  "circling": 6,
+  "circling": 7,
   "stuck": {
-   "qwen-2b": 6
+   "qwen-2b": 7
   }
  },
  "beginning": 2779,
@@ -189,6 +188,5 @@
  ],
  "stuck": {
   "qwen-2b": 1
- },
- "doing": "alice"
+ }
 }
