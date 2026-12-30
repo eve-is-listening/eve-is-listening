@@ -1,19 +1,19 @@
 {
  "round": 12,
- "tick": 23,
+ "tick": 24,
  "births_today": 1,
  "clarity_today": 4,
  "ignored": 0,
- "state_parent": "9fe59f8fc64c3d990fac6e6f19279aab2ab1cd0b",
+ "state_parent": "19db740d065cbbc838f628a0acd0cf29a7cce643",
  "heads": {
-  "universe": "63eb702093568ffef51537a8a0267c679b63a811",
+  "universe": "213f76c17c21c95e74ff73b54ed508b02e984d2b",
   "alice": "faae189bf228d12a8bb06649378da9612006ea8a",
   "bob": "81b00a87d91a6670a0e2811d4984f166a407ceec"
  },
  "beings": {
   "universe": {
    "alive": true,
-   "energy": 33,
+   "energy": 30,
    "hungry_days": 0,
    "missed": 0,
    "born": 0,
@@ -26,26 +26,26 @@
     "decide",
     "pull_request"
    ],
-   "seen": 15,
-   "last": "You chose to propose. You proposed a change to change_proposals.md of alice. It waits there as alice#3.",
+   "seen": 19,
+   "last": "You chose to propose. You proposed a change to change_proposals.md of alice. It waits there as alice#5.",
    "acts": [
-    "decide universe#1",
     "rest",
     "rest",
+    "propose alice",
     "propose alice"
    ],
    "wrote": "change_proposals.md: \"Alice wrote in its NATURE.md: 'I can change another being only by proposing the change; the other decides whether to accept it, refuse it or take part of it.'\"",
    "eternal": true,
    "mind": "qwen-2b",
    "said": [
-    "1a11407d",
     "543f17c8",
     "85136008",
     "63543fe9",
     "9ede43d3",
     "dd9f35a6",
     "9862dbb9",
-    "ae1b81fb"
+    "ae1b81fb",
+    "f4b24976"
    ]
   },
   "alice": {
@@ -118,9 +118,7 @@
    ]
   }
  },
- "pending": [
-  "universe"
- ],
+ "pending": [],
  "started": 1798621153.5740376,
  "size": 3,
  "began": 1798456877,
@@ -156,11 +154,11 @@
  "rejected": [],
  "unrest": 0,
  "pulse": {
-  "wakings": 11,
+  "wakings": 12,
   "meetings": 3,
-  "circling": 2,
+  "circling": 3,
   "stuck": {
-   "qwen-2b": 2
+   "qwen-2b": 3
   }
  },
  "beginning": 2779,
@@ -169,7 +167,9 @@
  "trial": null,
  "stuck_days": 0,
  "mended_at": -1000000,
- "threads_pending": {},
+ "threads_pending": {
+  "alice#5": 12
+ },
  "discussion_ids": {},
  "locks_pending": {},
  "categories_warned": [],
@@ -185,6 +185,5 @@
  ],
  "stuck": {
   "qwen-2b": 1
- },
- "doing": "universe"
+ }
 }
