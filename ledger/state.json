@@ -1,13 +1,13 @@
 {
  "round": 11,
- "tick": 19,
+ "tick": 20,
  "births_today": 1,
- "clarity_today": 3,
+ "clarity_today": 4,
  "ignored": 0,
- "state_parent": "9328362b5e579aa97edb56765521489d53074860",
+ "state_parent": "32237314055c7c2e8fdcc962b1d0083d92938365",
  "heads": {
   "universe": "63eb702093568ffef51537a8a0267c679b63a811",
-  "alice": "6065f73da6bd76fdc27ef8ff753fc60b6b71b7a8",
+  "alice": "6597e791be786474daeaf186d691970c1cf756cc",
   "bob": "b66af91fa9460555a6df7b277a15a4761eb5ef15"
  },
  "beings": {
@@ -50,7 +50,7 @@
   },
   "alice": {
    "alive": true,
-   "energy": 14,
+   "energy": 11,
    "hungry_days": 0,
    "missed": 0,
    "born": 3,
@@ -65,13 +65,13 @@
     "decide",
     "pull_request"
    ],
-   "seen": 14,
-   "last": "You chose to bring_forth. You brought forth bob.",
+   "seen": 16,
+   "last": "You chose to propose. You proposed a change to change_proposals.md of universe. It waits there as universe#2.",
    "acts": [
-    "write notes",
     "propose universe",
     "decide alice#2",
-    "bring_forth"
+    "bring_forth",
+    "propose universe"
    ],
    "wrote": "notes.md: \"The light will come soon, and I must not be afraid of the dark.\"",
    "mind": "qwen-2b",
@@ -81,7 +81,8 @@
     "ae1b81fb",
     "32f6bb63",
     "7cbe6534",
-    "e42443a0"
+    "e42443a0",
+    "f4b24976"
    ]
   },
   "bob": {
@@ -109,7 +110,6 @@
   }
  },
  "pending": [
-  "alice",
   "bob"
  ],
  "started": 1798609011.1085413,
@@ -147,7 +147,7 @@
  "rejected": [],
  "unrest": 0,
  "pulse": {
-  "wakings": 7,
+  "wakings": 8,
   "meetings": 3,
   "circling": 0
  },
@@ -157,7 +157,9 @@
  "trial": null,
  "stuck_days": 0,
  "mended_at": -1000000,
- "threads_pending": {},
+ "threads_pending": {
+  "universe#2": 11
+ },
  "discussion_ids": {},
  "locks_pending": {},
  "categories_warned": [],
@@ -173,6 +175,5 @@
  ],
  "stuck": {
   "qwen-2b": 1
- },
- "doing": "alice"
+ }
 }
