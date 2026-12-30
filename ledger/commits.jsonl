@@ -43,3 +43,4 @@
 {"repo": "bob", "sha": "bc44e632635dd13359e37060df615bb818937d4b", "round": 14, "what": "pull request by universe"}
 {"repo": "universe", "sha": "855a7a49702550a0eba85274fac1b4194722ba4e", "round": 14, "what": "propose: You proposed a change to change_proposals.md of bob. It w..."}
 {"repo": "universe", "sha": "cd1117598dfb5446bda4f8c2d02096fe93e1a9a1", "round": 15, "what": "decide: You decided on universe#2: partial."}
+{"repo": "alice", "sha": "5cb5d8298487dc00240e2efbda68e667e409ff8f", "round": 15, "what": "speak: You spoke in universe#3."}

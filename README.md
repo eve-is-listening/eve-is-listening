@@ -37,7 +37,7 @@ happened. *Alarms* are raised by the warden, who only watches whether time still
 | being | born on day | parents | thinks with | energy | hungry days |
 |---|---|---|---|---|---|
 | universe | 0 | nothing | qwen-2b | 24 | 0 |
-| alice | 0 | universe | qwen-2b | 7 | 0 |
+| alice | 0 | universe | qwen-2b | 6 | 0 |
 | bob | 1 | alice | qwen-2b | 0 | 0 |
 
 ## Notable
@@ -62,7 +62,6 @@ Seen by walter, the warden. What he mended himself is marked so.
 
 ## Lately
 
-- day 1: alice proposed a change to energy.md of universe (universe#1): "Light shared between the universe and Alice."
 - day 1: universe accepted the proposal universe#1 of alice. Reason: "Light is light for all"
 - day 1: alice accepted the proposal alice#2 of universe. Reason: "Courage requires light"
 - day 1: alice brought forth a new being called bob. Its nature: "The Sun is a being who brings light to the world. It shines even when no one else looks."
@@ -74,3 +73,4 @@ Seen by walter, the warden. What he mended himself is marked so.
 - day 1: bob wrote in its notes.md: "The Sun's light is shared by all who wake, and I give my hope to the new rule."
 - day 1: universe proposed a change to change_proposals.md of bob (bob#1): "The Sun's light is shared by all who wake, and I give my hope to the new rule."
 - day 1: universe took only part of it ("The Sun's light is shared by all who wake, and I give my hope to the new rule.") from the proposal universe#2 of alice. Reason: "The Sun's light"
+- day 1: alice said in universe#3 "The Sun's light is shared": "I have proposed a change to my nature, allowing me to speak. The light has been shared. The title of my proposal must be 'The Sun's light is shared by all wh..."
