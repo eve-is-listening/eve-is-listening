@@ -1,10 +1,10 @@
 {
- "round": 10,
+ "round": 11,
  "tick": 18,
  "births_today": 1,
  "clarity_today": 3,
  "ignored": 0,
- "state_parent": "e74da82f3b237613fafe100469da0b65af75f001",
+ "state_parent": "3d3ddd6a4689c89b721d6fadcce01253f45af94b",
  "heads": {
   "universe": "28c620ecfdedfca144567fa02c3cb253072fb9d9",
   "alice": "6065f73da6bd76fdc27ef8ff753fc60b6b71b7a8",
@@ -107,7 +107,7 @@
    "mind": "qwen-2b"
   }
  },
- "pending": [],
+ "pending": null,
  "started": 1798595217.7241163,
  "size": 2,
  "began": 1798456877,
