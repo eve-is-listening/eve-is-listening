@@ -1,14 +1,14 @@
 {
  "round": 13,
- "tick": 24,
+ "tick": 25,
  "births_today": 1,
  "clarity_today": 4,
  "ignored": 0,
- "state_parent": "a930bf73f9a639dbbdfb2223ff3479ef698ab856",
+ "state_parent": "7a21b89ffad580f5387e5ea3fa7ac59ea12afff3",
  "heads": {
   "universe": "213f76c17c21c95e74ff73b54ed508b02e984d2b",
   "alice": "faae189bf228d12a8bb06649378da9612006ea8a",
-  "bob": "81b00a87d91a6670a0e2811d4984f166a407ceec"
+  "bob": "32c47dbdc671fe4f01f47ffd464d427866f90337"
  },
  "beings": {
   "universe": {
@@ -89,7 +89,7 @@
   },
   "bob": {
    "alive": true,
-   "energy": 2,
+   "energy": 0,
    "hungry_days": 0,
    "missed": 0,
    "born": 10,
@@ -104,22 +104,23 @@
     "decide",
     "pull_request"
    ],
-   "seen": 18,
-   "last": "You chose to propose. You proposed a change to change_proposals.md of alice. It waits there as alice#4.",
+   "seen": 20,
+   "last": "You chose to write. You wrote in notes.md.",
    "acts": [
     "propose universe",
-    "propose alice"
+    "propose alice",
+    "write mode"
    ],
-   "wrote": "",
+   "wrote": "notes.md: \"The Sun's light is shared by all who wake, and I give my hope to the new rule.\"",
    "mind": "qwen-2b",
    "said": [
+    "f4b24976",
     "f4b24976",
     "f4b24976"
    ]
   }
  },
  "pending": [
-  "bob",
   "alice",
   "universe"
  ],
@@ -158,11 +159,11 @@
  "rejected": [],
  "unrest": 0,
  "pulse": {
-  "wakings": 12,
+  "wakings": 13,
   "meetings": 3,
-  "circling": 3,
+  "circling": 4,
   "stuck": {
-   "qwen-2b": 3
+   "qwen-2b": 4
   }
  },
  "beginning": 2779,
@@ -187,6 +188,5 @@
  ],
  "stuck": {
   "qwen-2b": 1
- },
- "doing": "bob"
+ }
 }
