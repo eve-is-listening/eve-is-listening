@@ -4,7 +4,7 @@
  "births_today": 1,
  "clarity_today": 4,
  "ignored": 0,
- "state_parent": "e7202bff2081f2355d12f21cdee2d09afaff7446",
+ "state_parent": "be5446887a460174a48918961b02c51736eacfa4",
  "heads": {
   "universe": "855a7a49702550a0eba85274fac1b4194722ba4e",
   "alice": "9ad3d54c27e561a26d99edba922888298256f62e",
@@ -120,8 +120,12 @@
    ]
   }
  },
- "pending": null,
- "started": 1798649800.5646257,
+ "pending": [
+  "bob",
+  "universe",
+  "alice"
+ ],
+ "started": 1798660636.3171084,
  "size": 3,
  "began": 1798456877,
  "clear_rest": {},
@@ -169,9 +173,7 @@
  "trial": null,
  "stuck_days": 0,
  "mended_at": -1000000,
- "threads_pending": {
-  "bob#1": 14
- },
+ "threads_pending": {},
  "discussion_ids": {},
  "locks_pending": {},
  "categories_warned": [],
