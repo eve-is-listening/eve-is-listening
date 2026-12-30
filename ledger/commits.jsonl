@@ -29,3 +29,5 @@
 {"repo": "universe", "sha": "63eb702093568ffef51537a8a0267c679b63a811", "round": 11, "what": "propose: You proposed a change to change_proposals.md of alice. It..."}
 {"repo": "universe", "sha": "b74331f3fad0d64b5e6db1e4a2f73340c54c1f05", "round": 11, "what": "pull request by alice"}
 {"repo": "alice", "sha": "6597e791be786474daeaf186d691970c1cf756cc", "round": 11, "what": "propose: You proposed a change to change_proposals.md of universe...."}
+{"repo": "universe", "sha": "b79ad7f85824328904d3663403f54c9253bd0e7e", "round": 11, "what": "pull request by bob"}
+{"repo": "bob", "sha": "c2a6950005741ebaea6e734edd928b4e5480abfc", "round": 11, "what": "propose: You proposed a change to change_proposals.md of universe...."}
