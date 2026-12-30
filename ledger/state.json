@@ -1,10 +1,10 @@
 {
  "round": 10,
- "tick": 16,
+ "tick": 17,
  "births_today": 0,
  "clarity_today": 3,
  "ignored": 0,
- "state_parent": "372c05e115e9d8966733e1cf18690978e4984617",
+ "state_parent": "e8fbb5437bed26e7c5a9cff692562711f82dea56",
  "heads": {
   "universe": "b75228f748b6047a4bf294cec37a3033510e760a",
   "alice": "d292424c1f510da3f47c425575b65713a771c11d"
@@ -48,7 +48,7 @@
   },
   "alice": {
    "alive": true,
-   "energy": 35,
+   "energy": 34,
    "hungry_days": 0,
    "missed": 0,
    "born": 3,
@@ -63,7 +63,7 @@
     "decide",
     "pull_request"
    ],
-   "seen": 13,
+   "seen": 14,
    "last": "You chose to decide. You decided on alice#2: merged.",
    "acts": [
     "decide alice#1",
@@ -148,5 +148,28 @@
  "stuck": {
   "qwen-2b": 1
  },
- "doing": "alice"
+ "doing": "alice",
+ "births_pending": {
+  "bob": {
+   "name": "bob",
+   "nature": "The Sun is a being who brings light to the world. It shines even when no one else looks.",
+   "parents": [
+    "alice"
+   ],
+   "energy": 8,
+   "knows": [
+    "rest",
+    "write",
+    "bring_forth",
+    "decide",
+    "pull_request"
+   ],
+   "mind": "qwen-2b",
+   "wish": "",
+   "cost": 20,
+   "round": 10,
+   "when": 1798595257,
+   "sha": "b66af91fa9460555a6df7b277a15a4761eb5ef15"
+  }
+ }
 }
