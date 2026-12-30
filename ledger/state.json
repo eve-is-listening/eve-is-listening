@@ -1,10 +1,10 @@
 {
  "round": 14,
- "tick": 28,
+ "tick": 29,
  "births_today": 1,
  "clarity_today": 4,
  "ignored": 0,
- "state_parent": "2926a289076f99c6cff03b865f979e9933c0705c",
+ "state_parent": "0ad88d7add53181915a909b10e369e9c61f3cf01",
  "heads": {
   "universe": "aa438eb3047e5137ef75586433a668e0c427ce36",
   "alice": "9ad3d54c27e561a26d99edba922888298256f62e",
@@ -91,7 +91,7 @@
    "alive": true,
    "energy": 0,
    "hungry_days": 0,
-   "missed": 0,
+   "missed": 1,
    "born": 10,
    "parents": [
     "alice"
@@ -121,7 +121,6 @@
   }
  },
  "pending": [
-  "bob",
   "universe"
  ],
  "started": 1798649800.5646257,
@@ -188,6 +187,5 @@
  ],
  "stuck": {
   "qwen-2b": 1
- },
- "doing": "bob"
+ }
 }
