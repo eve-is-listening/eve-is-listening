@@ -1,19 +1,19 @@
 {
  "round": 11,
- "tick": 18,
+ "tick": 19,
  "births_today": 1,
  "clarity_today": 3,
  "ignored": 0,
- "state_parent": "08c9d6fa709b0849c7def96697864f998e3d545d",
+ "state_parent": "4d3bad466c0a2a6829632f0ff817b53ad74d0164",
  "heads": {
-  "universe": "28c620ecfdedfca144567fa02c3cb253072fb9d9",
+  "universe": "63eb702093568ffef51537a8a0267c679b63a811",
   "alice": "6065f73da6bd76fdc27ef8ff753fc60b6b71b7a8",
   "bob": "b66af91fa9460555a6df7b277a15a4761eb5ef15"
  },
  "beings": {
   "universe": {
    "alive": true,
-   "energy": 36,
+   "energy": 33,
    "hungry_days": 0,
    "missed": 0,
    "born": 0,
@@ -27,12 +27,12 @@
     "pull_request"
    ],
    "seen": 15,
-   "last": "You chose to rest. You rested.",
+   "last": "You chose to propose. You proposed a change to change_proposals.md of alice. It waits there as alice#3.",
    "acts": [
-    "propose alice",
     "decide universe#1",
     "rest",
-    "rest"
+    "rest",
+    "propose alice"
    ],
    "wrote": "change_proposals.md: \"Alice wrote in its NATURE.md: 'I can change another being only by proposing the change; the other decides whether to accept it, refuse it or take part of it.'\"",
    "eternal": true,
@@ -44,7 +44,8 @@
     "63543fe9",
     "9ede43d3",
     "dd9f35a6",
-    "9862dbb9"
+    "9862dbb9",
+    "ae1b81fb"
    ]
   },
   "alice": {
@@ -108,7 +109,6 @@
   }
  },
  "pending": [
-  "universe",
   "alice",
   "bob"
  ],
@@ -147,7 +147,7 @@
  "rejected": [],
  "unrest": 0,
  "pulse": {
-  "wakings": 6,
+  "wakings": 7,
   "meetings": 3,
   "circling": 0
  },
@@ -157,7 +157,9 @@
  "trial": null,
  "stuck_days": 0,
  "mended_at": -1000000,
- "threads_pending": {},
+ "threads_pending": {
+  "alice#3": 11
+ },
  "discussion_ids": {},
  "locks_pending": {},
  "categories_warned": [],
@@ -173,6 +175,5 @@
  ],
  "stuck": {
   "qwen-2b": 1
- },
- "doing": "universe"
+ }
 }
