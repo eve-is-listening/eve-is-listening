@@ -4,7 +4,7 @@
  "births_today": 1,
  "clarity_today": 3,
  "ignored": 0,
- "state_parent": "3d3ddd6a4689c89b721d6fadcce01253f45af94b",
+ "state_parent": "c60c92711e2e7c9bb9e35e5dc689b463e7bd1101",
  "heads": {
   "universe": "28c620ecfdedfca144567fa02c3cb253072fb9d9",
   "alice": "6065f73da6bd76fdc27ef8ff753fc60b6b71b7a8",
@@ -107,9 +107,13 @@
    "mind": "qwen-2b"
   }
  },
- "pending": null,
- "started": 1798595217.7241163,
- "size": 2,
+ "pending": [
+  "universe",
+  "alice",
+  "bob"
+ ],
+ "started": 1798609011.1085413,
+ "size": 3,
  "began": 1798456877,
  "clear_rest": {},
  "alarms": [
