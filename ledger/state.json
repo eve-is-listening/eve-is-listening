@@ -1,19 +1,19 @@
 {
  "round": 13,
- "tick": 26,
+ "tick": 27,
  "births_today": 1,
  "clarity_today": 4,
  "ignored": 0,
- "state_parent": "9ee2eb1cdc0465f1fc8c9cdd405a25e623e138b1",
+ "state_parent": "81abfa2148f82e7f6bb4b9fee7b87b37dfbd470e",
  "heads": {
-  "universe": "213f76c17c21c95e74ff73b54ed508b02e984d2b",
+  "universe": "aa438eb3047e5137ef75586433a668e0c427ce36",
   "alice": "b143b41b1bd14850de6779637e66a59484061de9",
   "bob": "32c47dbdc671fe4f01f47ffd464d427866f90337"
  },
  "beings": {
   "universe": {
    "alive": true,
-   "energy": 30,
+   "energy": 29,
    "hungry_days": 0,
    "missed": 0,
    "born": 0,
@@ -26,11 +26,11 @@
     "decide",
     "pull_request"
    ],
-   "seen": 19,
-   "last": "You chose to propose. You proposed a change to change_proposals.md of alice. It waits there as alice#5.",
+   "seen": 21,
+   "last": "You chose to propose. It failed: the same words of yours already wait there for an answer.",
    "acts": [
     "rest",
-    "rest",
+    "propose alice",
     "propose alice",
     "propose alice"
    ],
@@ -38,13 +38,13 @@
    "eternal": true,
    "mind": "qwen-2b",
    "said": [
-    "543f17c8",
     "85136008",
     "63543fe9",
     "9ede43d3",
     "dd9f35a6",
     "9862dbb9",
     "ae1b81fb",
+    "f4b24976",
     "f4b24976"
    ]
   },
@@ -120,9 +120,7 @@
    ]
   }
  },
- "pending": [
-  "universe"
- ],
+ "pending": [],
  "started": 1798635947.016454,
  "size": 3,
  "began": 1798456877,
@@ -158,11 +156,11 @@
  "rejected": [],
  "unrest": 0,
  "pulse": {
-  "wakings": 14,
+  "wakings": 15,
   "meetings": 3,
-  "circling": 5,
+  "circling": 6,
   "stuck": {
-   "qwen-2b": 5
+   "qwen-2b": 6
   }
  },
  "beginning": 2779,
@@ -187,6 +185,5 @@
  ],
  "stuck": {
   "qwen-2b": 1
- },
- "doing": "universe"
+ }
 }
