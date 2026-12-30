@@ -12,3 +12,4 @@
 {"i": 12, "round": 8, "actor": "alice", "to": ["universe"], "line": "alice proposed a change to energy.md of universe (universe#1): \"Light shared between the universe and Alice.\"", "at": ["alice", "0bd3c7de4620bd93fd1d3caa0143c480f9b5a193"]}
 {"i": 13, "round": 8, "actor": "universe", "to": ["alice"], "line": "universe accepted the proposal universe#1 of alice. Reason: \"Light is light for all\"", "at": ["universe", "aa15480b6637e98f4705fda627d89ed7aff5373b"]}
 {"i": 14, "round": 9, "actor": "alice", "to": ["universe"], "line": "alice accepted the proposal alice#2 of universe. Reason: \"Courage requires light\"", "at": ["alice", "d292424c1f510da3f47c425575b65713a771c11d"]}
+{"i": 15, "round": 10, "actor": "alice", "to": [], "line": "alice brought forth a new being called bob. Its nature: \"The Sun is a being who brings light to the world. It shines even when no one else looks.\"", "at": ["alice", "6065f73da6bd76fdc27ef8ff753fc60b6b71b7a8"]}

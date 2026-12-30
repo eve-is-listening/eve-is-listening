@@ -22,3 +22,5 @@
 {"repo": "universe", "sha": "b75228f748b6047a4bf294cec37a3033510e760a", "round": 9, "what": "rest: You rested."}
 {"repo": "alice", "sha": "eb3db8e5cca9feed631b90bde2c1489861801f4c", "round": 9, "what": "merge alice#2"}
 {"repo": "alice", "sha": "d292424c1f510da3f47c425575b65713a771c11d", "round": 9, "what": "decide: You decided on alice#2: merged."}
+{"repo": "bob", "sha": "b66af91fa9460555a6df7b277a15a4761eb5ef15", "round": 10, "what": "bob comes into being"}
+{"repo": "alice", "sha": "6065f73da6bd76fdc27ef8ff753fc60b6b71b7a8", "round": 10, "what": "bring_forth: You brought forth bob."}

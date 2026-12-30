@@ -1,13 +1,14 @@
 {
  "round": 10,
  "tick": 17,
- "births_today": 0,
+ "births_today": 1,
  "clarity_today": 3,
  "ignored": 0,
- "state_parent": "e8fbb5437bed26e7c5a9cff692562711f82dea56",
+ "state_parent": "0c1881b7f1fea6dc6c1935e5b25ff6c9cf855fe6",
  "heads": {
   "universe": "b75228f748b6047a4bf294cec37a3033510e760a",
-  "alice": "d292424c1f510da3f47c425575b65713a771c11d"
+  "alice": "6065f73da6bd76fdc27ef8ff753fc60b6b71b7a8",
+  "bob": "b66af91fa9460555a6df7b277a15a4761eb5ef15"
  },
  "beings": {
   "universe": {
@@ -48,7 +49,7 @@
   },
   "alice": {
    "alive": true,
-   "energy": 34,
+   "energy": 14,
    "hungry_days": 0,
    "missed": 0,
    "born": 3,
@@ -64,12 +65,12 @@
     "pull_request"
    ],
    "seen": 14,
-   "last": "You chose to decide. You decided on alice#2: merged.",
+   "last": "You chose to bring_forth. You brought forth bob.",
    "acts": [
-    "decide alice#1",
     "write notes",
     "propose universe",
-    "decide alice#2"
+    "decide alice#2",
+    "bring_forth"
    ],
    "wrote": "notes.md: \"The light will come soon, and I must not be afraid of the dark.\"",
    "mind": "qwen-2b",
@@ -78,12 +79,35 @@
     "1891225f",
     "ae1b81fb",
     "32f6bb63",
-    "7cbe6534"
+    "7cbe6534",
+    "e42443a0"
    ]
+  },
+  "bob": {
+   "alive": true,
+   "energy": 8,
+   "hungry_days": 0,
+   "missed": 0,
+   "born": 10,
+   "parents": [
+    "alice"
+   ],
+   "nature_file": "NATURE.md",
+   "knows": [
+    "rest",
+    "write",
+    "bring_forth",
+    "decide",
+    "pull_request"
+   ],
+   "seen": 0,
+   "last": "",
+   "acts": [],
+   "wrote": "",
+   "mind": "qwen-2b"
   }
  },
  "pending": [
-  "alice",
   "universe"
  ],
  "started": 1798595217.7241163,
@@ -121,8 +145,8 @@
  "rejected": [],
  "unrest": 0,
  "pulse": {
-  "wakings": 4,
-  "meetings": 2,
+  "wakings": 5,
+  "meetings": 3,
   "circling": 0
  },
  "beginning": 2779,
@@ -148,28 +172,7 @@
  "stuck": {
   "qwen-2b": 1
  },
- "doing": "alice",
- "births_pending": {
-  "bob": {
-   "name": "bob",
-   "nature": "The Sun is a being who brings light to the world. It shines even when no one else looks.",
-   "parents": [
-    "alice"
-   ],
-   "energy": 8,
-   "knows": [
-    "rest",
-    "write",
-    "bring_forth",
-    "decide",
-    "pull_request"
-   ],
-   "mind": "qwen-2b",
-   "wish": "",
-   "cost": 20,
-   "round": 10,
-   "when": 1798595257,
-   "sha": "b66af91fa9460555a6df7b277a15a4761eb5ef15"
-  }
- }
+ "birth_openings": [
+  "bob"
+ ]
 }
