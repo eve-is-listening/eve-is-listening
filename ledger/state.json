@@ -1,13 +1,13 @@
 {
  "round": 12,
- "tick": 21,
+ "tick": 22,
  "births_today": 1,
  "clarity_today": 4,
  "ignored": 0,
- "state_parent": "c66021fff58bbbe1c2cfbb1516db3cb873f69845",
+ "state_parent": "0cf6bc64e8a8fe87a4dcc1af2819c594268e1e62",
  "heads": {
   "universe": "63eb702093568ffef51537a8a0267c679b63a811",
-  "alice": "6597e791be786474daeaf186d691970c1cf756cc",
+  "alice": "faae189bf228d12a8bb06649378da9612006ea8a",
   "bob": "c2a6950005741ebaea6e734edd928b4e5480abfc"
  },
  "beings": {
@@ -50,7 +50,7 @@
   },
   "alice": {
    "alive": true,
-   "energy": 11,
+   "energy": 10,
    "hungry_days": 0,
    "missed": 0,
    "born": 3,
@@ -63,14 +63,15 @@
     "write",
     "bring_forth",
     "decide",
-    "pull_request"
+    "pull_request",
+    "discussion"
    ],
-   "seen": 16,
-   "last": "You chose to propose. You proposed a change to change_proposals.md of universe. It waits there as universe#2.",
+   "seen": 18,
+   "last": "You chose to propose. It failed: the same words of yours already wait there for an answer.",
    "acts": [
-    "propose universe",
     "decide alice#2",
     "bring_forth",
+    "propose universe",
     "propose universe"
    ],
    "wrote": "notes.md: \"The light will come soon, and I must not be afraid of the dark.\"",
@@ -82,6 +83,7 @@
     "32f6bb63",
     "7cbe6534",
     "e42443a0",
+    "f4b24976",
     "f4b24976"
    ]
   },
@@ -115,7 +117,6 @@
   }
  },
  "pending": [
-  "alice",
   "bob",
   "universe"
  ],
@@ -154,9 +155,12 @@
  "rejected": [],
  "unrest": 0,
  "pulse": {
-  "wakings": 9,
+  "wakings": 10,
   "meetings": 3,
-  "circling": 0
+  "circling": 1,
+  "stuck": {
+   "qwen-2b": 1
+  }
  },
  "beginning": 2779,
  "patches": {},
@@ -180,6 +184,5 @@
  ],
  "stuck": {
   "qwen-2b": 1
- },
- "doing": "alice"
+ }
 }
