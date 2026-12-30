@@ -1,15 +1,15 @@
 {
  "round": 16,
- "tick": 33,
+ "tick": 34,
  "births_today": 1,
  "clarity_today": 0,
  "ignored": 0,
- "state_parent": "0fd8616870e6833853565f6a764f7da9638fe098",
+ "state_parent": "ca639d676fce5eb3aaa00e1cab36868b9deba3c2",
  "heads": {
   "universe": "cd1117598dfb5446bda4f8c2d02096fe93e1a9a1",
   "alice": "5cb5d8298487dc00240e2efbda68e667e409ff8f",
   "bob": "32c47dbdc671fe4f01f47ffd464d427866f90337",
-  "carol": "e469431b0cabc3a3d9a31157c75149b538efa950"
+  "carol": "b3f0046e42fe94916439411884780aa8775906f7"
  },
  "beings": {
   "universe": {
@@ -125,7 +125,7 @@
   },
   "carol": {
    "alive": true,
-   "energy": 40,
+   "energy": 37,
    "hungry_days": 0,
    "missed": 0,
    "born": 16,
@@ -135,17 +135,22 @@
     "rest",
     "write",
     "bring_forth",
-    "decide"
+    "decide",
+    "pull_request"
    ],
-   "seen": 0,
-   "last": "",
-   "acts": [],
+   "seen": 26,
+   "last": "You chose to propose. You proposed a change to change_proposals.md of universe. It waits there as universe#4.",
+   "acts": [
+    "propose universe"
+   ],
    "wrote": "",
-   "mind": "qwen-2b"
+   "mind": "qwen-2b",
+   "said": [
+    "f4b24976"
+   ]
   }
  },
  "pending": [
-  "carol",
   "bob",
   "universe",
   "alice"
@@ -199,7 +204,7 @@
  "rejected": [],
  "unrest": 1,
  "pulse": {
-  "wakings": 0,
+  "wakings": 1,
   "meetings": 1,
   "circling": 0
  },
@@ -209,7 +214,9 @@
  "trial": null,
  "stuck_days": 0,
  "mended_at": -1000000,
- "threads_pending": {},
+ "threads_pending": {
+  "universe#4": 16
+ },
  "discussion_ids": {},
  "locks_pending": {},
  "categories_warned": [],
@@ -229,6 +236,5 @@
  ],
  "stuck": {
   "qwen-2b": 9
- },
- "doing": "carol"
+ }
 }

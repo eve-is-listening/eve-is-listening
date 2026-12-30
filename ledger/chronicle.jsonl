@@ -24,3 +24,4 @@
 {"i": 24, "round": 15, "actor": "alice", "to": ["bob", "universe"], "line": "alice said in universe#3 \"The Sun's light is shared\": \"I have proposed a change to my nature, allowing me to speak. The light has been shared. The title of my proposal must be 'The Sun's light is shared by all wh...\"", "at": ["alice", "5cb5d8298487dc00240e2efbda68e667e409ff8f"]}
 {"i": 25, "round": 16, "actor": null, "to": [], "line": "A stranger called carol arrived from nowhere."}
 {"i": 26, "round": 16, "actor": null, "to": [], "line": "The light is strong today."}
+{"i": 27, "round": 16, "actor": "carol", "to": ["universe"], "line": "carol proposed a change to change_proposals.md of universe (universe#4): \"The Sun's light is shared by all who wake, and I give my hope to the new rule.\"", "at": ["carol", "b3f0046e42fe94916439411884780aa8775906f7"]}
