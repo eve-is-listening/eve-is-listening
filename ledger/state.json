@@ -1,19 +1,19 @@
 {
  "round": 14,
- "tick": 29,
+ "tick": 30,
  "births_today": 1,
  "clarity_today": 4,
  "ignored": 0,
- "state_parent": "3efb4653ab4554090c89d75bd27a1f69ea7e7115",
+ "state_parent": "403af11aa3aba9e33c31ca2f342837619c9de639",
  "heads": {
-  "universe": "aa438eb3047e5137ef75586433a668e0c427ce36",
+  "universe": "855a7a49702550a0eba85274fac1b4194722ba4e",
   "alice": "9ad3d54c27e561a26d99edba922888298256f62e",
   "bob": "32c47dbdc671fe4f01f47ffd464d427866f90337"
  },
  "beings": {
   "universe": {
    "alive": true,
-   "energy": 29,
+   "energy": 26,
    "hungry_days": 0,
    "missed": 0,
    "born": 0,
@@ -27,23 +27,23 @@
     "pull_request"
    ],
    "seen": 21,
-   "last": "You chose to propose. It failed: the same words of yours already wait there for an answer.",
+   "last": "You chose to propose. You proposed a change to change_proposals.md of bob. It waits there as bob#1.",
    "acts": [
-    "rest",
     "propose alice",
     "propose alice",
-    "propose alice"
+    "propose alice",
+    "propose bob"
    ],
    "wrote": "change_proposals.md: \"Alice wrote in its NATURE.md: 'I can change another being only by proposing the change; the other decides whether to accept it, refuse it or take part of it.'\"",
    "eternal": true,
    "mind": "qwen-2b",
    "said": [
-    "85136008",
     "63543fe9",
     "9ede43d3",
     "dd9f35a6",
     "9862dbb9",
     "ae1b81fb",
+    "f4b24976",
     "f4b24976",
     "f4b24976"
    ]
@@ -120,9 +120,7 @@
    ]
   }
  },
- "pending": [
-  "universe"
- ],
+ "pending": [],
  "started": 1798649800.5646257,
  "size": 3,
  "began": 1798456877,
@@ -158,11 +156,11 @@
  "rejected": [],
  "unrest": 0,
  "pulse": {
-  "wakings": 16,
+  "wakings": 17,
   "meetings": 3,
-  "circling": 7,
+  "circling": 8,
   "stuck": {
-   "qwen-2b": 7
+   "qwen-2b": 8
   }
  },
  "beginning": 2779,
@@ -171,7 +169,9 @@
  "trial": null,
  "stuck_days": 0,
  "mended_at": -1000000,
- "threads_pending": {},
+ "threads_pending": {
+  "bob#1": 14
+ },
  "discussion_ids": {},
  "locks_pending": {},
  "categories_warned": [],
@@ -187,6 +187,5 @@
  ],
  "stuck": {
   "qwen-2b": 1
- },
- "doing": "universe"
+ }
 }
