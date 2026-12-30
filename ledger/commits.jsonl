@@ -42,3 +42,4 @@
 {"repo": "alice", "sha": "9ad3d54c27e561a26d99edba922888298256f62e", "round": 14, "what": "propose: It failed: the same words of yours already wait there for..."}
 {"repo": "bob", "sha": "bc44e632635dd13359e37060df615bb818937d4b", "round": 14, "what": "pull request by universe"}
 {"repo": "universe", "sha": "855a7a49702550a0eba85274fac1b4194722ba4e", "round": 14, "what": "propose: You proposed a change to change_proposals.md of bob. It w..."}
+{"repo": "universe", "sha": "cd1117598dfb5446bda4f8c2d02096fe93e1a9a1", "round": 15, "what": "decide: You decided on universe#2: partial."}

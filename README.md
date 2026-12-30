@@ -36,7 +36,7 @@ happened. *Alarms* are raised by the warden, who only watches whether time still
 
 | being | born on day | parents | thinks with | energy | hungry days |
 |---|---|---|---|---|---|
-| universe | 0 | nothing | qwen-2b | 25 | 0 |
+| universe | 0 | nothing | qwen-2b | 24 | 0 |
 | alice | 0 | universe | qwen-2b | 8 | 0 |
 | bob | 1 | alice | qwen-2b | 0 | 0 |
 
@@ -62,7 +62,6 @@ Seen by walter, the warden. What he mended himself is marked so.
 
 ## Lately
 
-- day 1: The light is strong today.
 - day 1: alice proposed a change to energy.md of universe (universe#1): "Light shared between the universe and Alice."
 - day 1: universe accepted the proposal universe#1 of alice. Reason: "Light is light for all"
 - day 1: alice accepted the proposal alice#2 of universe. Reason: "Courage requires light"
@@ -74,3 +73,4 @@ Seen by walter, the warden. What he mended himself is marked so.
 - day 1: universe proposed a change to change_proposals.md of alice (alice#5): "The Sun's light is shared by all who wake, and I give my hope to the new rule."
 - day 1: bob wrote in its notes.md: "The Sun's light is shared by all who wake, and I give my hope to the new rule."
 - day 1: universe proposed a change to change_proposals.md of bob (bob#1): "The Sun's light is shared by all who wake, and I give my hope to the new rule."
+- day 1: universe took only part of it ("The Sun's light is shared by all who wake, and I give my hope to the new rule.") from the proposal universe#2 of alice. Reason: "The Sun's light"
