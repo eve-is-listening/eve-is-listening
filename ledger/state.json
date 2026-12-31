@@ -1,14 +1,14 @@
 {
  "round": 22,
- "tick": 58,
+ "tick": 59,
  "births_today": 1,
  "clarity_today": 4,
  "ignored": 0,
- "state_parent": "af2ba5fb0bcccfa501826c57db709b3bb905e140",
+ "state_parent": "f0b09776469bf60fa0470878232025b73763bf79",
  "heads": {
   "universe": "58645bdbf63de54440d3d741d475500b1f0183b2",
   "alice": "657373295e613c4cc2f0e43f3e66d08df6b195ef",
-  "bob": "089179e22dff0fe6acaad45df7312b2097a0b49b",
+  "bob": "cfb1fd2b6cb681d8697e5412567e6f5e89da7860",
   "carol": "8f4614adf48cea9b2d64e7257a176bba00498791"
  },
  "beings": {
@@ -101,7 +101,7 @@
   },
   "bob": {
    "alive": true,
-   "energy": 31,
+   "energy": 30,
    "hungry_days": 0,
    "missed": 0,
    "born": 10,
@@ -116,10 +116,11 @@
     "decide",
     "pull_request",
     "comment",
-    "react"
+    "react",
+    "discussion"
    ],
-   "seen": 41,
-   "last": "You chose to speak. You spoke in universe#4.",
+   "seen": 44,
+   "last": "You chose to speak. You spoke in universe#4. You discovered something new you can do: converse.",
    "acts": [
     "propose universe",
     "rest",
@@ -265,5 +266,13 @@
  "stuck": {
   "qwen-2b": 9
  },
- "doing": "bob"
+ "doing": "bob",
+ "saying": [
+  {
+   "thread": "bob#1",
+   "hash": "9cd69b90b4d2401276176bb03842a09ce0e076815e51ad56a6adc1c9ccd341c6",
+   "round": 22,
+   "tried": 0
+  }
+ ]
 }
