@@ -48,3 +48,4 @@
 {"repo": "universe", "sha": "addbfa72c17ef21493e448c313f1486f29d9497f", "round": 16, "what": "pull request by carol"}
 {"repo": "carol", "sha": "b3f0046e42fe94916439411884780aa8775906f7", "round": 16, "what": "propose: You proposed a change to change_proposals.md of universe...."}
 {"repo": "bob", "sha": "3b74be5522cbd82b2abdedaf1852e331542e9108", "round": 16, "what": "rest: You rested."}
+{"repo": "universe", "sha": "bf3dca033f6bef7f3a7acad3e5e35a83e27b6f82", "round": 16, "what": "merge universe#3"}
