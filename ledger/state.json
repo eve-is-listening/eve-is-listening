@@ -1,10 +1,10 @@
 {
  "round": 20,
- "tick": 50,
+ "tick": 51,
  "births_today": 1,
  "clarity_today": 4,
  "ignored": 0,
- "state_parent": "9ca4c154192d5c3fbbf93b084a620cffa23d21b5",
+ "state_parent": "66d3984503ec961262e36dea875ce44dc5c79fe6",
  "heads": {
   "universe": "4a1d70fc37900fbb96e9ace3f48aaefd15b7854a",
   "alice": "d417235a85635a8aab7e3987ceee4364b55d98b1",
@@ -97,7 +97,7 @@
   },
   "bob": {
    "alive": true,
-   "energy": 34,
+   "energy": 33,
    "hungry_days": 0,
    "missed": 0,
    "born": 10,
@@ -114,7 +114,7 @@
     "comment",
     "react"
    ],
-   "seen": 37,
+   "seen": 38,
    "last": "You chose to rest. You rested.",
    "acts": [
     "rest",
@@ -258,5 +258,13 @@
  "stuck": {
   "qwen-2b": 9
  },
- "doing": "bob"
+ "doing": "bob",
+ "saying": [
+  {
+   "thread": "universe#4",
+   "hash": "5cc74816c3a411dbc73c6911308aa090c5faaed9f432fe41e3cab7763e1616db",
+   "round": 20,
+   "tried": 0
+  }
+ ]
 }
