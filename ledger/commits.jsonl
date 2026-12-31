@@ -72,3 +72,4 @@
 {"repo": "carol", "sha": "8f4614adf48cea9b2d64e7257a176bba00498791", "round": 21, "what": "propose: It failed: the same words of yours already wait there for..."}
 {"repo": "bob", "sha": "089179e22dff0fe6acaad45df7312b2097a0b49b", "round": 21, "what": "speak: You spoke in universe#4."}
 {"repo": "alice", "sha": "657373295e613c4cc2f0e43f3e66d08df6b195ef", "round": 21, "what": "feel: You answered alice#100006 with heart."}
+{"repo": "universe", "sha": "46835a9d8e1b566f14d136a6f79765c26925b7f3", "round": 21, "what": "rest: You rested."}
