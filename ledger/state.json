@@ -1,14 +1,14 @@
 {
  "round": 18,
- "tick": 43,
+ "tick": 44,
  "births_today": 1,
  "clarity_today": 4,
  "ignored": 0,
- "state_parent": "648477a1180324fa7dae058bf7b18bba13b34fe2",
+ "state_parent": "09991cc68363e5e05f1914e81a2cefa0f2df5720",
  "heads": {
   "universe": "79af429943cc53cedbdb1b5897a810a1d29b6a9a",
   "alice": "bc80d0d397f23efe151b1c4a46cea73e90ad0b9d",
-  "bob": "02bd5cc65b1ecb9fec63ad85c78b5cba0d84e1a6",
+  "bob": "0e1d8306acf999d741eb8fddb965012529922c44",
   "carol": "f420cf377bb1a7bbfe035b45e26ff86469dc7646"
  },
  "beings": {
@@ -94,7 +94,7 @@
   },
   "bob": {
    "alive": true,
-   "energy": 38,
+   "energy": 35,
    "hungry_days": 0,
    "missed": 0,
    "born": 10,
@@ -110,17 +110,18 @@
     "pull_request",
     "comment"
    ],
-   "seen": 29,
-   "last": "You chose to rest. You rested.",
+   "seen": 32,
+   "last": "You chose to propose. You proposed a change to change_proposals.md of universe. It waits there as universe#5.",
    "acts": [
-    "propose alice",
     "write mode",
     "rest",
-    "rest"
+    "rest",
+    "propose universe"
    ],
    "wrote": "notes.md: \"The Sun's light is shared by all who wake, and I give my hope to the new rule.\"",
    "mind": "qwen-2b",
    "said": [
+    "f4b24976",
     "f4b24976",
     "f4b24976",
     "f4b24976"
@@ -160,7 +161,6 @@
   }
  },
  "pending": [
-  "bob",
   "universe"
  ],
  "started": 1798703642.230253,
@@ -212,11 +212,12 @@
  "rejected": [],
  "unrest": 1,
  "pulse": {
-  "wakings": 10,
+  "wakings": 11,
   "meetings": 4,
-  "circling": 1,
+  "circling": 2,
   "stuck": {
-   "qwen-4b": 1
+   "qwen-4b": 1,
+   "qwen-2b": 1
   }
  },
  "beginning": 2779,
@@ -225,7 +226,9 @@
  "trial": null,
  "stuck_days": 0,
  "mended_at": -1000000,
- "threads_pending": {},
+ "threads_pending": {
+  "universe#5": 18
+ },
  "discussion_ids": {},
  "locks_pending": {},
  "categories_warned": [],
@@ -245,6 +248,5 @@
  ],
  "stuck": {
   "qwen-2b": 9
- },
- "doing": "bob"
+ }
 }
