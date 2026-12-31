@@ -51,3 +51,4 @@
 {"repo": "universe", "sha": "bf3dca033f6bef7f3a7acad3e5e35a83e27b6f82", "round": 16, "what": "merge universe#3"}
 {"repo": "universe", "sha": "aa873570523a05c04a5ac839e2ea1b3fe852e073", "round": 16, "what": "decide: You decided on universe#3: merged."}
 {"repo": "alice", "sha": "03b569642ef232f462e11106d6954a008af74ae3", "round": 16, "what": "speak: You spoke in alice#4."}
+{"repo": "bob", "sha": "02bd5cc65b1ecb9fec63ad85c78b5cba0d84e1a6", "round": 17, "what": "rest: You rested."}

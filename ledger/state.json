@@ -1,14 +1,14 @@
 {
  "round": 17,
- "tick": 37,
+ "tick": 38,
  "births_today": 1,
- "clarity_today": 3,
+ "clarity_today": 4,
  "ignored": 0,
- "state_parent": "02703b7829ca4dac21d2b8004f3087622388e12b",
+ "state_parent": "43018bd5abae1d98c12980783bce8e1644557709",
  "heads": {
   "universe": "aa873570523a05c04a5ac839e2ea1b3fe852e073",
   "alice": "03b569642ef232f462e11106d6954a008af74ae3",
-  "bob": "3b74be5522cbd82b2abdedaf1852e331542e9108",
+  "bob": "02bd5cc65b1ecb9fec63ad85c78b5cba0d84e1a6",
   "carol": "b3f0046e42fe94916439411884780aa8775906f7"
  },
  "beings": {
@@ -92,7 +92,7 @@
   },
   "bob": {
    "alive": true,
-   "energy": 39,
+   "energy": 38,
    "hungry_days": 0,
    "missed": 0,
    "born": 10,
@@ -108,12 +108,12 @@
     "pull_request",
     "comment"
    ],
-   "seen": 27,
+   "seen": 29,
    "last": "You chose to rest. You rested.",
    "acts": [
-    "propose universe",
     "propose alice",
     "write mode",
+    "rest",
     "rest"
    ],
    "wrote": "notes.md: \"The Sun's light is shared by all who wake, and I give my hope to the new rule.\"",
@@ -152,7 +152,6 @@
   }
  },
  "pending": [
-  "bob",
   "carol",
   "alice",
   "universe"
@@ -206,7 +205,7 @@
  "rejected": [],
  "unrest": 1,
  "pulse": {
-  "wakings": 4,
+  "wakings": 5,
   "meetings": 3,
   "circling": 1,
   "stuck": {
@@ -239,6 +238,5 @@
  ],
  "stuck": {
   "qwen-2b": 9
- },
- "doing": "bob"
+ }
 }
