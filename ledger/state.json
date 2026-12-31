@@ -4,9 +4,9 @@
  "births_today": 1,
  "clarity_today": 4,
  "ignored": 0,
- "state_parent": "2c3c55a563f1010edabddbb1a5349c9a528ed5a8",
+ "state_parent": "41ea81f7d4940b391de44f923bc9483cac2f552d",
  "heads": {
-  "universe": "f8b417ed8a8f3b9e88c5a0faacc8e2179a915d6e",
+  "universe": "4a1d70fc37900fbb96e9ace3f48aaefd15b7854a",
   "alice": "d417235a85635a8aab7e3987ceee4364b55d98b1",
   "bob": "0e1d8306acf999d741eb8fddb965012529922c44",
   "carol": "f420cf377bb1a7bbfe035b45e26ff86469dc7646"
@@ -31,12 +31,12 @@
     "react"
    ],
    "seen": 35,
-   "last": "You chose to converse. You opened carol#100001. You discovered something new you can do: feel.",
+   "last": "You chose to feel. You answered alice#4 with +1.",
    "acts": [
-    "decide universe#2",
     "decide universe#3",
     "rest",
-    "converse carol"
+    "converse carol",
+    "feel alice#4"
    ],
    "wrote": "change_proposals.md: \"Alice wrote in its NATURE.md: 'I can change another being only by proposing the change; the other decides whether to accept it, refuse it or take part of it.'\"",
    "eternal": true,
@@ -111,7 +111,8 @@
     "bring_forth",
     "decide",
     "pull_request",
-    "comment"
+    "comment",
+    "react"
    ],
    "seen": 32,
    "last": "You chose to propose. You proposed a change to change_proposals.md of universe. It waits there as universe#5.",
@@ -165,7 +166,6 @@
   }
  },
  "pending": [
-  "universe",
   "carol",
   "bob"
  ],
@@ -218,7 +218,7 @@
  "rejected": [],
  "unrest": 1,
  "pulse": {
-  "wakings": 13,
+  "wakings": 14,
   "meetings": 4,
   "circling": 2,
   "stuck": {
@@ -252,14 +252,5 @@
  ],
  "stuck": {
   "qwen-2b": 9
- },
- "doing": "universe",
- "saying": [
-  {
-   "thread": "alice#4",
-   "hash": "96f64f24b770d665b4e045ff8d65d2fa5df4fa9f967d53eef667273d920642a2",
-   "round": 19,
-   "tried": 0
-  }
- ]
+ }
 }
