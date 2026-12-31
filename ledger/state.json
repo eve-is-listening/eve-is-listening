@@ -1,15 +1,15 @@
 {
  "round": 17,
- "tick": 38,
+ "tick": 39,
  "births_today": 1,
  "clarity_today": 4,
  "ignored": 0,
- "state_parent": "d6d2520457b56e2b3ab2a2bc7240e9f6d651bf51",
+ "state_parent": "1e5e5021995a31aec4b14e0600b406fe3ceb5f6c",
  "heads": {
   "universe": "aa873570523a05c04a5ac839e2ea1b3fe852e073",
   "alice": "03b569642ef232f462e11106d6954a008af74ae3",
   "bob": "02bd5cc65b1ecb9fec63ad85c78b5cba0d84e1a6",
-  "carol": "b3f0046e42fe94916439411884780aa8775906f7"
+  "carol": "b10321ebc7e0b8276ddf6c28aaa9423b9431e3b3"
  },
  "beings": {
   "universe": {
@@ -126,7 +126,7 @@
   },
   "carol": {
    "alive": true,
-   "energy": 37,
+   "energy": 35,
    "hungry_days": 0,
    "missed": 0,
    "born": 16,
@@ -137,22 +137,24 @@
     "write",
     "bring_forth",
     "decide",
-    "pull_request"
+    "pull_request",
+    "discussion"
    ],
-   "seen": 26,
-   "last": "You chose to propose. You proposed a change to change_proposals.md of universe. It waits there as universe#4.",
+   "seen": 29,
+   "last": "You chose to converse. You opened alice#100006.",
    "acts": [
-    "propose universe"
+    "propose universe",
+    "converse alice"
    ],
    "wrote": "",
    "mind": "qwen-2b",
    "said": [
-    "f4b24976"
+    "f4b24976",
+    "8160dcdc"
    ]
   }
  },
  "pending": [
-  "carol",
   "alice",
   "universe"
  ],
@@ -205,7 +207,7 @@
  "rejected": [],
  "unrest": 1,
  "pulse": {
-  "wakings": 5,
+  "wakings": 6,
   "meetings": 3,
   "circling": 1,
   "stuck": {
@@ -218,8 +220,12 @@
  "trial": null,
  "stuck_days": 0,
  "mended_at": -1000000,
- "threads_pending": {},
- "discussion_ids": {},
+ "threads_pending": {
+  "alice#100006": 17
+ },
+ "discussion_ids": {
+  "alice#100006": "D_kwDOWlk-3s4Asymj"
+ },
  "locks_pending": {},
  "categories_warned": [],
  "interactions_days": {
@@ -238,6 +244,5 @@
  ],
  "stuck": {
   "qwen-2b": 9
- },
- "doing": "carol"
+ }
 }
