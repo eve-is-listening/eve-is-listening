@@ -4,12 +4,12 @@
  "births_today": 1,
  "clarity_today": 4,
  "ignored": 0,
- "state_parent": "cc1328bf1ebdf6c36eb878489a4cca3767f3d56d",
+ "state_parent": "dea485e90932426fb226c0ae8db6fb5e68e4b9df",
  "heads": {
   "universe": "4a1d70fc37900fbb96e9ace3f48aaefd15b7854a",
   "alice": "d417235a85635a8aab7e3987ceee4364b55d98b1",
   "bob": "0e1d8306acf999d741eb8fddb965012529922c44",
-  "carol": "f420cf377bb1a7bbfe035b45e26ff86469dc7646"
+  "carol": "daefc8a7095c7eb9a71d72bd87bc2f545be40f98"
  },
  "beings": {
   "universe": {
@@ -133,7 +133,7 @@
   },
   "carol": {
    "alive": true,
-   "energy": 32,
+   "energy": 31,
    "hungry_days": 0,
    "missed": 0,
    "born": 16,
@@ -150,23 +150,24 @@
     "react"
    ],
    "seen": 36,
-   "last": "You chose to speak. You spoke in alice#100006.",
+   "last": "You chose to speak. You spoke in alice#3.",
    "acts": [
     "propose universe",
     "converse alice",
-    "speak alice#100006"
+    "speak alice#100006",
+    "speak alice#3"
    ],
    "wrote": "",
    "mind": "qwen-2b",
    "said": [
     "f4b24976",
     "8160dcdc",
-    "7b7d9d1d"
+    "7b7d9d1d",
+    "d3d39f6e"
    ]
   }
  },
  "pending": [
-  "carol",
   "bob"
  ],
  "started": 1798717933.155392,
@@ -218,8 +219,8 @@
  "rejected": [],
  "unrest": 1,
  "pulse": {
-  "wakings": 14,
-  "meetings": 4,
+  "wakings": 15,
+  "meetings": 5,
   "circling": 2,
   "stuck": {
    "qwen-4b": 1,
@@ -252,14 +253,5 @@
  ],
  "stuck": {
   "qwen-2b": 9
- },
- "doing": "carol",
- "saying": [
-  {
-   "thread": "alice#3",
-   "hash": "794d99ba754f6d7286c1484b6f7c6c672489e33c0fe14fca4ee81cfbcfe62977",
-   "round": 19,
-   "tried": 0
-  }
- ]
+ }
 }

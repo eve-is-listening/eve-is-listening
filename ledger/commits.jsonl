@@ -62,3 +62,4 @@
 {"repo": "universe", "sha": "f8b417ed8a8f3b9e88c5a0faacc8e2179a915d6e", "round": 18, "what": "converse: You opened carol#100001."}
 {"repo": "alice", "sha": "d417235a85635a8aab7e3987ceee4364b55d98b1", "round": 19, "what": "feel: You answered alice#100006 with hooray."}
 {"repo": "universe", "sha": "4a1d70fc37900fbb96e9ace3f48aaefd15b7854a", "round": 19, "what": "feel: You answered alice#4 with +1."}
+{"repo": "carol", "sha": "daefc8a7095c7eb9a71d72bd87bc2f545be40f98", "round": 19, "what": "speak: You spoke in alice#3."}
