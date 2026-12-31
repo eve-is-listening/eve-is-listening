@@ -25,7 +25,7 @@ happened. *Alarms* are raised by the warden, who only watches whether time still
 
 ## Now
 
-- Age of the universe: 2 days (19 rounds, 47 wakings), in its age 1
+- Age of the universe: 2 days (19 rounds, 48 wakings), in its age 1
 - Population: 4 living, 0 dead
 - Interventions by the operators: 0
 - Parts of its own program the universe rewrote by itself: 0 (0 taken back, 0 more tries refused); in this world the law that allows it is switched off
@@ -39,7 +39,7 @@ happened. *Alarms* are raised by the warden, who only watches whether time still
 | universe | 0 | nothing | qwen-2b | 34 | 0 |
 | alice | 0 | universe | qwen-2b | 34 | 0 |
 | bob | 1 | alice | qwen-2b | 35 | 0 |
-| carol | 2 | nobody | qwen-2b | 33 | 0 |
+| carol | 2 | nobody | qwen-2b | 32 | 0 |
 
 ## Notable
 
