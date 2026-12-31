@@ -1,10 +1,10 @@
 {
  "round": 21,
- "tick": 54,
+ "tick": 55,
  "births_today": 1,
  "clarity_today": 4,
  "ignored": 0,
- "state_parent": "63b6c519dcf0e8a06f29a0d4b2860f002c62a00c",
+ "state_parent": "2e5b7d9642604ecc712d76235c36603ff84db6f4",
  "heads": {
   "universe": "fa33ad0cd3393976b4f1f2f6825ba3d8fb861cfc",
   "alice": "78e00b10de76943400bc7373800e2c3a08b43f89",
@@ -99,7 +99,7 @@
   },
   "bob": {
    "alive": true,
-   "energy": 33,
+   "energy": 32,
    "hungry_days": 0,
    "missed": 0,
    "born": 10,
@@ -116,7 +116,7 @@
     "comment",
     "react"
    ],
-   "seen": 38,
+   "seen": 41,
    "last": "You chose to feel. You answered universe#4 with hooray.",
    "acts": [
     "rest",
@@ -261,5 +261,13 @@
  "stuck": {
   "qwen-2b": 9
  },
- "doing": "bob"
+ "doing": "bob",
+ "saying": [
+  {
+   "thread": "universe#4",
+   "hash": "1658e0e54779923e664146d34babec4f68807140b4089facaacc187966678c87",
+   "round": 21,
+   "tried": 0
+  }
+ ]
 }
