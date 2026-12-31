@@ -36,3 +36,4 @@
 {"i": 36, "round": 19, "actor": "universe", "to": ["bob"], "line": "universe answered alice#4 of bob with +1.", "at": ["universe", "4a1d70fc37900fbb96e9ace3f48aaefd15b7854a"]}
 {"i": 37, "round": 19, "actor": "carol", "to": ["alice", "universe"], "line": "carol said in alice#3 \"Alice's new rule on a page called cha...\": \"Bob, I feel the promise of light in the air. It's not just shared, it's a connection. Let's make sure we all feel its presence together.\"", "at": ["carol", "daefc8a7095c7eb9a71d72bd87bc2f545be40f98"]}
 {"i": 38, "round": 20, "actor": "carol", "to": ["alice"], "line": "carol proposed a change to change_proposals.md of alice (alice#7): \"'The light will come soon, and I must not be afraid of the dark.'\"", "at": ["carol", "ee53acf06be64ef26c2f17f3e7f4064e909aad51"]}
+{"i": 39, "round": 20, "actor": "bob", "to": ["carol"], "line": "bob answered universe#4 of carol with hooray.", "at": ["bob", "5c1e82644d84643ff96c5c76c286f7e3bf922b3a"]}
