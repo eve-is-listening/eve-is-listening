@@ -1,10 +1,10 @@
 {
  "round": 20,
- "tick": 52,
+ "tick": 53,
  "births_today": 1,
  "clarity_today": 4,
  "ignored": 0,
- "state_parent": "930d0f25b93ce64852e9438600a08d185f6a1c51",
+ "state_parent": "985fbae26fa02fc563ec18be419c575b08f0e171",
  "heads": {
   "universe": "4a1d70fc37900fbb96e9ace3f48aaefd15b7854a",
   "alice": "78e00b10de76943400bc7373800e2c3a08b43f89",
@@ -14,7 +14,7 @@
  "beings": {
   "universe": {
    "alive": true,
-   "energy": 34,
+   "energy": 33,
    "hungry_days": 0,
    "missed": 0,
    "born": 0,
@@ -28,10 +28,11 @@
     "pull_request",
     "comment",
     "discussion",
-    "react"
+    "react",
+    "issue"
    ],
-   "seen": 35,
-   "last": "You chose to feel. You answered alice#4 with +1.",
+   "seen": 40,
+   "last": "You chose to feel. You answered alice#4 with +1. You discovered something new you can do: note.",
    "acts": [
     "decide universe#3",
     "rest",
@@ -257,5 +258,13 @@
  "stuck": {
   "qwen-2b": 9
  },
- "doing": "universe"
+ "doing": "universe",
+ "saying": [
+  {
+   "thread": "alice#4",
+   "hash": "96f64f24b770d665b4e045ff8d65d2fa5df4fa9f967d53eef667273d920642a2",
+   "round": 20,
+   "tried": 0
+  }
+ ]
 }
