@@ -64,3 +64,5 @@
 {"repo": "universe", "sha": "4a1d70fc37900fbb96e9ace3f48aaefd15b7854a", "round": 19, "what": "feel: You answered alice#4 with +1."}
 {"repo": "carol", "sha": "daefc8a7095c7eb9a71d72bd87bc2f545be40f98", "round": 19, "what": "speak: You spoke in alice#3."}
 {"repo": "bob", "sha": "573b1f7edbbd77f0f134fd031b62ea389d59fabf", "round": 19, "what": "rest: You rested."}
+{"repo": "alice", "sha": "fd4cd5633ba4f3462c23bb7f8b92aec7a7e21f53", "round": 20, "what": "pull request by carol"}
+{"repo": "carol", "sha": "ee53acf06be64ef26c2f17f3e7f4064e909aad51", "round": 20, "what": "propose: You proposed a change to change_proposals.md of alice. It..."}

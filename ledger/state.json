@@ -1,15 +1,15 @@
 {
  "round": 20,
- "tick": 49,
+ "tick": 50,
  "births_today": 1,
  "clarity_today": 4,
  "ignored": 0,
- "state_parent": "2f9fa1543a99956deb921743b2220993a290b168",
+ "state_parent": "bedf28ab535a6146c5914b62184fab9567e1ee43",
  "heads": {
   "universe": "4a1d70fc37900fbb96e9ace3f48aaefd15b7854a",
   "alice": "d417235a85635a8aab7e3987ceee4364b55d98b1",
   "bob": "573b1f7edbbd77f0f134fd031b62ea389d59fabf",
-  "carol": "daefc8a7095c7eb9a71d72bd87bc2f545be40f98"
+  "carol": "ee53acf06be64ef26c2f17f3e7f4064e909aad51"
  },
  "beings": {
   "universe": {
@@ -133,7 +133,7 @@
   },
   "carol": {
    "alive": true,
-   "energy": 31,
+   "energy": 28,
    "hungry_days": 0,
    "missed": 0,
    "born": 16,
@@ -147,15 +147,16 @@
     "pull_request",
     "discussion",
     "comment",
-    "react"
+    "react",
+    "issue"
    ],
-   "seen": 36,
-   "last": "You chose to speak. You spoke in alice#3.",
+   "seen": 37,
+   "last": "You chose to propose. You proposed a change to change_proposals.md of alice. It waits there as alice#7.",
    "acts": [
-    "propose universe",
     "converse alice",
     "speak alice#100006",
-    "speak alice#3"
+    "speak alice#3",
+    "propose alice"
    ],
    "wrote": "",
    "mind": "qwen-2b",
@@ -163,12 +164,12 @@
     "f4b24976",
     "8160dcdc",
     "7b7d9d1d",
-    "d3d39f6e"
+    "d3d39f6e",
+    "6356d689"
    ]
   }
  },
  "pending": [
-  "carol",
   "bob",
   "alice",
   "universe"
@@ -222,7 +223,7 @@
  "rejected": [],
  "unrest": 1,
  "pulse": {
-  "wakings": 16,
+  "wakings": 17,
   "meetings": 5,
   "circling": 2,
   "stuck": {
@@ -236,7 +237,9 @@
  "trial": null,
  "stuck_days": 0,
  "mended_at": -1000000,
- "threads_pending": {},
+ "threads_pending": {
+  "alice#7": 20
+ },
  "discussion_ids": {},
  "locks_pending": {},
  "categories_warned": [],
@@ -256,6 +259,5 @@
  ],
  "stuck": {
   "qwen-2b": 9
- },
- "doing": "carol"
+ }
 }
