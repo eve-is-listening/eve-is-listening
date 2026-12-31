@@ -4,7 +4,7 @@
  "births_today": 1,
  "clarity_today": 4,
  "ignored": 0,
- "state_parent": "8a5596b37a45b89d30bb791bddea49bf642667e8",
+ "state_parent": "2f9fa1543a99956deb921743b2220993a290b168",
  "heads": {
   "universe": "4a1d70fc37900fbb96e9ace3f48aaefd15b7854a",
   "alice": "d417235a85635a8aab7e3987ceee4364b55d98b1",
@@ -256,5 +256,6 @@
  ],
  "stuck": {
   "qwen-2b": 9
- }
+ },
+ "doing": "carol"
 }
