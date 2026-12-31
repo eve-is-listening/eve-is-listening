@@ -4,10 +4,10 @@
  "births_today": 1,
  "clarity_today": 4,
  "ignored": 0,
- "state_parent": "ef710398838e8a74d7c7894f4417e864933e2409",
+ "state_parent": "199abc7d38bc58b4ce5329b9cc147623707962e8",
  "heads": {
   "universe": "4a1d70fc37900fbb96e9ace3f48aaefd15b7854a",
-  "alice": "d417235a85635a8aab7e3987ceee4364b55d98b1",
+  "alice": "78e00b10de76943400bc7373800e2c3a08b43f89",
   "bob": "5c1e82644d84643ff96c5c76c286f7e3bf922b3a",
   "carol": "ee53acf06be64ef26c2f17f3e7f4064e909aad51"
  },
@@ -75,11 +75,11 @@
     "give"
    ],
    "seen": 39,
-   "last": "You chose to feel. You answered alice#100006 with hooray.",
+   "last": "You chose to feel. You answered alice#100006 with heart.",
    "acts": [
-    "speak alice#4",
     "speak alice#100006",
     "rest",
+    "feel alice#100006",
     "feel alice#100006"
    ],
    "wrote": "notes.md: \"The light will come soon, and I must not be afraid of the dark.\"",
@@ -93,7 +93,8 @@
     "f70f5404",
     "ce30b9ce",
     "c3a5a537"
-   ]
+   ],
+   "unheeded": 1
   },
   "bob": {
    "alive": true,
@@ -170,7 +171,6 @@
   }
  },
  "pending": [
-  "alice",
   "universe"
  ],
  "started": 1798729234.2783713,
@@ -222,11 +222,11 @@
  "rejected": [],
  "unrest": 1,
  "pulse": {
-  "wakings": 18,
+  "wakings": 19,
   "meetings": 5,
-  "circling": 2,
+  "circling": 3,
   "stuck": {
-   "qwen-4b": 1,
+   "qwen-4b": 2,
    "qwen-2b": 1
   }
  },
@@ -256,14 +256,5 @@
  ],
  "stuck": {
   "qwen-2b": 9
- },
- "doing": "alice",
- "saying": [
-  {
-   "thread": "alice#100006",
-   "hash": "c718510f89b4d2edc67a92058ddc9d0699bb56e9b3fb31d717285e44d5250d9e",
-   "round": 20,
-   "tried": 0
-  }
- ]
+ }
 }
