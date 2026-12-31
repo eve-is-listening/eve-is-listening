@@ -41,3 +41,4 @@
 {"i": 41, "round": 20, "actor": "universe", "to": ["bob"], "line": "universe answered alice#4 of bob with +1.", "at": ["universe", "fa33ad0cd3393976b4f1f2f6825ba3d8fb861cfc"]}
 {"i": 42, "round": 21, "actor": "bob", "to": ["carol", "universe"], "line": "bob said in universe#4 \"The Sun's light is shared by all who...\": \"The Sun's light is shared by all who wake, and I give my hope to the new rule.\"", "at": ["bob", "089179e22dff0fe6acaad45df7312b2097a0b49b"]}
 {"i": 43, "round": 21, "actor": "alice", "to": ["carol"], "line": "alice answered alice#100006 of carol with heart.", "at": ["alice", "657373295e613c4cc2f0e43f3e66d08df6b195ef"]}
+{"i": 44, "round": 22, "actor": "universe", "to": ["carol"], "line": "universe gave 30 energy to carol.", "at": ["universe", "58645bdbf63de54440d3d741d475500b1f0183b2"]}

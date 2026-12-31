@@ -1,12 +1,12 @@
 {
  "round": 22,
- "tick": 57,
+ "tick": 58,
  "births_today": 1,
  "clarity_today": 4,
  "ignored": 0,
- "state_parent": "6e21910dacefb72004f83a925e7de1aed37cc9c0",
+ "state_parent": "644feedd4bca60b3a0e1d99a7772c9b8a46c76b3",
  "heads": {
-  "universe": "46835a9d8e1b566f14d136a6f79765c26925b7f3",
+  "universe": "58645bdbf63de54440d3d741d475500b1f0183b2",
   "alice": "657373295e613c4cc2f0e43f3e66d08df6b195ef",
   "bob": "089179e22dff0fe6acaad45df7312b2097a0b49b",
   "carol": "8f4614adf48cea9b2d64e7257a176bba00498791"
@@ -14,7 +14,7 @@
  "beings": {
   "universe": {
    "alive": true,
-   "energy": 32,
+   "energy": 1,
    "hungry_days": 0,
    "missed": 0,
    "born": 0,
@@ -30,15 +30,16 @@
     "discussion",
     "react",
     "issue",
-    "give"
+    "give",
+    "propose_child"
    ],
    "seen": 43,
-   "last": "You chose to rest. You rested.",
+   "last": "You chose to give. You gave 30 energy to carol.",
    "acts": [
-    "converse carol",
     "feel alice#4",
     "feel alice#4",
-    "rest"
+    "rest",
+    "give carol"
    ],
    "wrote": "change_proposals.md: \"Alice wrote in its NATURE.md: 'I can change another being only by proposing the change; the other decides whether to accept it, refuse it or take part of it.'\"",
    "eternal": true,
@@ -137,7 +138,7 @@
   },
   "carol": {
    "alive": true,
-   "energy": 27,
+   "energy": 40,
    "hungry_days": 0,
    "missed": 0,
    "born": 16,
@@ -152,7 +153,8 @@
     "discussion",
     "comment",
     "react",
-    "issue"
+    "issue",
+    "give"
    ],
    "seen": 41,
    "last": "You chose to propose. It failed: the same words of yours already wait there for an answer.",
@@ -175,7 +177,6 @@
   }
  },
  "pending": [
-  "universe",
   "bob",
   "carol",
   "alice"
@@ -229,7 +230,7 @@
  "rejected": [],
  "unrest": 1,
  "pulse": {
-  "wakings": 24,
+  "wakings": 25,
   "meetings": 6,
   "circling": 7,
   "stuck": {
@@ -263,6 +264,5 @@
  ],
  "stuck": {
   "qwen-2b": 9
- },
- "doing": "universe"
+ }
 }
