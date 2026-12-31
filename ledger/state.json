@@ -1,12 +1,12 @@
 {
  "round": 17,
- "tick": 40,
+ "tick": 41,
  "births_today": 1,
  "clarity_today": 4,
  "ignored": 0,
- "state_parent": "bd9be75801bc83ec324e540bd44789c3d3a72c1f",
+ "state_parent": "4320feb59f6b5d4e9a9ee08b68c7099e545b468a",
  "heads": {
-  "universe": "aa873570523a05c04a5ac839e2ea1b3fe852e073",
+  "universe": "79af429943cc53cedbdb1b5897a810a1d29b6a9a",
   "alice": "6b792c9bb15db87921468b1fad455c140929deee",
   "bob": "02bd5cc65b1ecb9fec63ad85c78b5cba0d84e1a6",
   "carol": "b10321ebc7e0b8276ddf6c28aaa9423b9431e3b3"
@@ -14,7 +14,7 @@
  "beings": {
   "universe": {
    "alive": true,
-   "energy": 38,
+   "energy": 37,
    "hungry_days": 0,
    "missed": 0,
    "born": 0,
@@ -28,13 +28,13 @@
     "pull_request",
     "comment"
    ],
-   "seen": 27,
-   "last": "You chose to decide. You decided on universe#3: merged.",
+   "seen": 31,
+   "last": "You chose to rest. You rested.",
    "acts": [
-    "propose alice",
     "propose bob",
     "decide universe#2",
-    "decide universe#3"
+    "decide universe#3",
+    "rest"
    ],
    "wrote": "change_proposals.md: \"Alice wrote in its NATURE.md: 'I can change another being only by proposing the change; the other decides whether to accept it, refuse it or take part of it.'\"",
    "eternal": true,
@@ -156,9 +156,7 @@
    ]
   }
  },
- "pending": [
-  "universe"
- ],
+ "pending": [],
  "started": 1798687985.3200746,
  "size": 4,
  "began": 1798456877,
@@ -208,7 +206,7 @@
  "rejected": [],
  "unrest": 1,
  "pulse": {
-  "wakings": 7,
+  "wakings": 8,
   "meetings": 4,
   "circling": 1,
   "stuck": {
@@ -241,6 +239,5 @@
  ],
  "stuck": {
   "qwen-2b": 9
- },
- "doing": "universe"
+ }
 }
