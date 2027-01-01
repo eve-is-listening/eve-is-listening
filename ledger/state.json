@@ -1,15 +1,15 @@
 {
  "round": 26,
- "tick": 79,
+ "tick": 80,
  "births_today": 1,
  "clarity_today": 4,
  "ignored": 0,
- "state_parent": "76da4b60c4a02c1dacfe0c503130ba673f277048",
+ "state_parent": "b411ec115b69980261470a604b4950eebea8fba7",
  "heads": {
   "universe": "a9b0f34c39ca9d584c77dca99bd7fe1472942973",
   "alice": "d904cb73f573a83933972774375d78152ec66003",
   "bob": "b7e4acc7ab3efb224c324eca4c1dc0ed3a2f0808",
-  "carol": "82a2fa7159434d64289760cffe12e5fa7d723ed3",
+  "carol": "fd37a5749d09df3c5bd0f0bdf7b7010348132e53",
   "dave": "58071b50c67ace7c6c7a63f5e84431c0d2b7067d"
  },
  "beings": {
@@ -147,7 +147,7 @@
   },
   "carol": {
    "alive": true,
-   "energy": 37,
+   "energy": 36,
    "hungry_days": 0,
    "missed": 0,
    "born": 16,
@@ -168,25 +168,25 @@
     "topics",
     "release"
    ],
-   "seen": 57,
-   "last": "You chose to write. You wrote in NATURE.md.",
+   "seen": 65,
+   "last": "You chose to bring_forth. It failed: the void yields no more beings today.",
    "acts": [
-    "propose universe",
     "give alice",
     "propose universe",
-    "write NATURE.md"
+    "write NATURE.md",
+    "bring_forth"
    ],
    "wrote": "NATURE.md: \"The light will come soon, and I must not be afraid of the dark.\"",
    "mind": "qwen-2b",
    "said": [
-    "8160dcdc",
     "7b7d9d1d",
     "d3d39f6e",
     "6356d689",
     "f4b24976",
     "bad7a02d",
     "f4b24976",
-    "ae1b81fb"
+    "ae1b81fb",
+    "bc869562"
    ]
   },
   "dave": {
@@ -220,9 +220,7 @@
    ]
   }
  },
- "pending": [
-  "carol"
- ],
+ "pending": [],
  "started": 1798815446.632357,
  "size": 5,
  "began": 1798456877,
@@ -279,7 +277,7 @@
  "rejected": [],
  "unrest": 2,
  "pulse": {
-  "wakings": 14,
+  "wakings": 15,
   "meetings": 6,
   "circling": 5,
   "stuck": {
@@ -316,6 +314,5 @@
  "stuck": {
   "qwen-4b": 4,
   "qwen-2b": 9
- },
- "doing": "carol"
+ }
 }
