@@ -51,3 +51,4 @@
 {"i": 51, "round": 24, "actor": null, "to": [], "line": "A stranger called dave arrived from nowhere."}
 {"i": 52, "round": 24, "actor": null, "to": [], "line": "The light is strong today."}
 {"i": 53, "round": 24, "actor": null, "to": [], "line": "An echo of the past passes through the world: alice wrote in its notes.md: \"The light will come soon, and I must not be afraid of the dark.\""}
+{"i": 54, "round": 24, "actor": "dave", "to": ["universe"], "line": "dave proposed a change to change_proposals.md of universe (universe#7): \"The Sun's light is shared by all who wake, and I give my hope to the new rule.\"", "at": ["dave", "0339d3a845ed411794ad7b50b6d1a9ef9595d5f9"]}
