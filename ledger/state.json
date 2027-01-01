@@ -4,10 +4,10 @@
  "births_today": 1,
  "clarity_today": 2,
  "ignored": 0,
- "state_parent": "f2e7fff60e4487abd50869509533befe1f290cc7",
+ "state_parent": "2b1cdf4819db24a6e3867d5d891513c6c566436e",
  "heads": {
   "universe": "0dcf7ac0ae2a021790814c94d7098ef9dfe676bd",
-  "alice": "c478df2f9c2f201fad95bd88db33a8dadc2f8f56",
+  "alice": "2f47da351a451da506ae93a6a81b885988cfcc0f",
   "bob": "e5f732db43d669ebe3d758b5530b20a27b24054a",
   "carol": "82a2fa7159434d64289760cffe12e5fa7d723ed3",
   "dave": "0339d3a845ed411794ad7b50b6d1a9ef9595d5f9"
@@ -60,7 +60,7 @@
   },
   "alice": {
    "alive": true,
-   "energy": 38,
+   "energy": 37,
    "hungry_days": 0,
    "missed": 0,
    "born": 3,
@@ -83,12 +83,12 @@
     "topics"
    ],
    "seen": 58,
-   "last": "You chose to feel. You answered universe#4 with hooray. You discovered something new you can do: mood.",
+   "last": "You chose to decide. You decided on alice#5: merged.",
    "acts": [
     "feel alice#100006",
-    "feel alice#100006",
     "answer alice#100006",
-    "feel universe#4"
+    "feel universe#4",
+    "decide alice#5"
    ],
    "wrote": "notes.md: \"The light will come soon, and I must not be afraid of the dark.\"",
    "mind": "qwen-2b",
@@ -96,13 +96,12 @@
     "f4b24976",
     "f4b24976",
     "f4b24976",
-    "f4b24976",
     "f70f5404",
     "ce30b9ce",
     "c3a5a537",
-    "c3a5a537"
-   ],
-   "unheeded": 4
+    "c3a5a537",
+    "f4b24976"
+   ]
   },
   "bob": {
    "alive": true,
@@ -218,7 +217,6 @@
   }
  },
  "pending": [
-  "alice",
   "bob",
   "dave",
   "universe"
@@ -279,12 +277,12 @@
  "rejected": [],
  "unrest": 2,
  "pulse": {
-  "wakings": 6,
-  "meetings": 2,
-  "circling": 3,
+  "wakings": 7,
+  "meetings": 3,
+  "circling": 4,
   "stuck": {
    "qwen-2b": 2,
-   "qwen-4b": 1
+   "qwen-4b": 2
   }
  },
  "beginning": 2779,
@@ -316,14 +314,5 @@
  "stuck": {
   "qwen-4b": 4,
   "qwen-2b": 9
- },
- "doing": "alice",
- "saying": [
-  {
-   "thread": "alice#5",
-   "hash": "635b8bbd0b3c2d70091b908dc839e480712bd5ea2e4d1d477ad3e2a4c4f50576",
-   "round": 25,
-   "tried": 0
-  }
- ]
+ }
 }
