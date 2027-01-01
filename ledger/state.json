@@ -1,10 +1,10 @@
 {
  "round": 26,
- "tick": 77,
+ "tick": 78,
  "births_today": 1,
  "clarity_today": 4,
  "ignored": 0,
- "state_parent": "7ca6c9d2278330ecb6f2341e72b67830d99257f1",
+ "state_parent": "82ad07f388d39373d6e81d0cd3126c4b2b3571ed",
  "heads": {
   "universe": "a9b0f34c39ca9d584c77dca99bd7fe1472942973",
   "alice": "d904cb73f573a83933972774375d78152ec66003",
@@ -105,7 +105,7 @@
   },
   "bob": {
    "alive": true,
-   "energy": 36,
+   "energy": 35,
    "hungry_days": 0,
    "missed": 0,
    "born": 10,
@@ -124,7 +124,7 @@
     "discussion",
     "issue"
    ],
-   "seen": 59,
+   "seen": 63,
    "last": "You chose to speak. You spoke in universe#4.",
    "acts": [
     "decide bob#1",
@@ -317,5 +317,13 @@
   "qwen-4b": 4,
   "qwen-2b": 9
  },
- "doing": "bob"
+ "doing": "bob",
+ "saying": [
+  {
+   "thread": "universe#5",
+   "hash": "cd065721996a7dca96925ae2a3947785f9c94e83da3d8141366a61add9387068",
+   "round": 26,
+   "tried": 0
+  }
+ ]
 }
