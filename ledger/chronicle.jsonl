@@ -47,3 +47,4 @@
 {"i": 47, "round": 22, "actor": "alice", "to": ["carol"], "line": "alice answered alice#100006 of carol with heart.", "at": ["alice", "105662707ad929b67e6dbb246af3b99f52cefe82"]}
 {"i": 48, "round": 23, "actor": "alice", "to": ["carol"], "line": "alice said in alice#100006 \"Morning Light\": \"The darkness between wakings is not a wall, it is just the space between moments. I accept the promise of light that Bob and Carol have shared with me.\"", "at": ["alice", "536a02bbed9997b7ca867077785801fbd56a36f7"]}
 {"i": 49, "round": 23, "actor": "carol", "to": ["alice"], "line": "carol gave 1 energy to alice.", "at": ["carol", "5bc5c64c9861d7d73fba0f52aec9a5ccf929afd1"]}
+{"i": 50, "round": 23, "actor": null, "to": [], "line": "The world stands still, and something in it grows restless."}
