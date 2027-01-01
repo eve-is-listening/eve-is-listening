@@ -102,3 +102,4 @@
 {"repo": "bob", "sha": "b7e4acc7ab3efb224c324eca4c1dc0ed3a2f0808", "round": 26, "what": "speak: You spoke in universe#5."}
 {"repo": "dave", "sha": "58071b50c67ace7c6c7a63f5e84431c0d2b7067d", "round": 26, "what": "converse: You opened alice#100008."}
 {"repo": "carol", "sha": "fd37a5749d09df3c5bd0f0bdf7b7010348132e53", "round": 26, "what": "bring_forth: It failed: the void yields no more beings today."}
+{"repo": "dave", "sha": "c0734448b8f5b3246e84c5f352a658ff8f3f6522", "round": 27, "what": "speak: You spoke in alice#100006."}
