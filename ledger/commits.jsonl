@@ -91,3 +91,4 @@
 {"repo": "universe", "sha": "0dcf7ac0ae2a021790814c94d7098ef9dfe676bd", "round": 24, "what": "write: You wrote in change_proposals.md."}
 {"repo": "bob", "sha": "e5f732db43d669ebe3d758b5530b20a27b24054a", "round": 24, "what": "speak: You spoke in universe#4."}
 {"repo": "carol", "sha": "82a2fa7159434d64289760cffe12e5fa7d723ed3", "round": 25, "what": "write: You wrote in NATURE.md."}
+{"repo": "alice", "sha": "c478df2f9c2f201fad95bd88db33a8dadc2f8f56", "round": 25, "what": "merge alice#5"}
