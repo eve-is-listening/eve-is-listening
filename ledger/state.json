@@ -1,10 +1,10 @@
 {
- "round": 24,
+ "round": 25,
  "tick": 70,
  "births_today": 1,
  "clarity_today": 1,
  "ignored": 0,
- "state_parent": "f05b6e585c4529615f66db2679ea3dbeb014280b",
+ "state_parent": "b7c05429eda5fbe1f38617298defab58aaaf8eaf",
  "heads": {
   "universe": "0dcf7ac0ae2a021790814c94d7098ef9dfe676bd",
   "alice": "8b407d285aee1624da62271d5c6cf1611b297f4f",
@@ -216,7 +216,7 @@
    ]
   }
  },
- "pending": [],
+ "pending": null,
  "started": 1798785500.0679245,
  "size": 5,
  "began": 1798456877,
