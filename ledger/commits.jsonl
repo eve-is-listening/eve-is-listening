@@ -108,3 +108,4 @@
 {"repo": "carol", "sha": "f285baca1bf26640c4baf57a7a4507641904e214", "round": 27, "what": "converse: You opened alice#100009."}
 {"repo": "universe", "sha": "91be0fe47edec7ec044db24358dfb554eb22a58e", "round": 27, "what": "feel: You answered alice#100008 with heart."}
 {"repo": "dave", "sha": "bbb187271d30c57d91413df20b8034bc66ca8cb4", "round": 28, "what": "write: It failed: there were no words to write."}
+{"repo": "carol", "sha": "b68bf349275cd961e1115dc7a63b664af72c2705", "round": 28, "what": "answer: You answered in alice#100006."}

@@ -4,12 +4,12 @@
  "births_today": 1,
  "clarity_today": 4,
  "ignored": 0,
- "state_parent": "abbd0054011505d6da9eea72883e288c6a678f56",
+ "state_parent": "de37a68bec6e235e0c18214e0ce15d584100104a",
  "heads": {
   "universe": "91be0fe47edec7ec044db24358dfb554eb22a58e",
   "alice": "f3434e7c324b6252cf436c479180936bfa2d7771",
   "bob": "f64772c1f0d1a5179876b5f4a08ac696d2fc08b9",
-  "carol": "f285baca1bf26640c4baf57a7a4507641904e214",
+  "carol": "b68bf349275cd961e1115dc7a63b664af72c2705",
   "dave": "bbb187271d30c57d91413df20b8034bc66ca8cb4"
  },
  "beings": {
@@ -147,7 +147,7 @@
   },
   "carol": {
    "alive": true,
-   "energy": 33,
+   "energy": 32,
    "hungry_days": 0,
    "missed": 0,
    "born": 16,
@@ -169,24 +169,24 @@
     "release"
    ],
    "seen": 70,
-   "last": "You chose to converse. You opened alice#100009.",
+   "last": "You chose to answer. You answered in alice#100006.",
    "acts": [
-    "propose universe",
     "write NATURE.md",
     "bring_forth",
-    "converse alice"
+    "converse alice",
+    "answer alice#100006"
    ],
    "wrote": "NATURE.md: \"The light will come soon, and I must not be afraid of the dark.\"",
    "mind": "qwen-2b",
    "said": [
-    "d3d39f6e",
     "6356d689",
     "f4b24976",
     "bad7a02d",
     "f4b24976",
     "ae1b81fb",
     "bc869562",
-    "310d7712"
+    "310d7712",
+    "02acaaba"
    ]
   },
   "dave": {
@@ -225,7 +225,6 @@
   }
  },
  "pending": [
-  "carol",
   "bob",
   "universe",
   "alice"
@@ -286,7 +285,7 @@
  "rejected": [],
  "unrest": 2,
  "pulse": {
-  "wakings": 21,
+  "wakings": 22,
   "meetings": 8,
   "circling": 5,
   "stuck": {
@@ -323,14 +322,5 @@
  "stuck": {
   "qwen-4b": 4,
   "qwen-2b": 9
- },
- "doing": "carol",
- "saying": [
-  {
-   "thread": "alice#100006",
-   "hash": "1226f3370ec21996518b020abb7c35bb99ce7239dd572f811d3c4fe5ef1edf82",
-   "round": 28,
-   "tried": 0
-  }
- ]
+ }
 }
