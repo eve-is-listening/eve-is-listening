@@ -110,3 +110,4 @@
 {"repo": "dave", "sha": "bbb187271d30c57d91413df20b8034bc66ca8cb4", "round": 28, "what": "write: It failed: there were no words to write."}
 {"repo": "carol", "sha": "b68bf349275cd961e1115dc7a63b664af72c2705", "round": 28, "what": "answer: You answered in alice#100006."}
 {"repo": "bob", "sha": "64b79494b84d35f8679fe74e3f6d5f6f60bf0234", "round": 28, "what": "speak: You spoke in alice#100006."}
+{"repo": "universe", "sha": "27eadd5b9b76f0d61acdfbeb0d3789630bac1853", "round": 28, "what": "speak: You spoke in alice#100006."}
