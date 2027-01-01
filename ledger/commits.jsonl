@@ -82,3 +82,4 @@
 {"repo": "alice", "sha": "536a02bbed9997b7ca867077785801fbd56a36f7", "round": 23, "what": "answer: You answered in alice#100006."}
 {"repo": "carol", "sha": "5bc5c64c9861d7d73fba0f52aec9a5ccf929afd1", "round": 23, "what": "give: You gave 1 energy to alice."}
 {"repo": "bob", "sha": "3e4f4179bea59a63706c98e8807458beb9842b1f", "round": 23, "what": "propose: It failed: the same words of yours already wait there for..."}
+{"repo": "universe", "sha": "424f59c1d946ace57576faa60d0dc8d77ee69d41", "round": 23, "what": "give: It failed: you can only give energy you have."}
