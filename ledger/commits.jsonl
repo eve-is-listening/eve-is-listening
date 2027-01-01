@@ -78,3 +78,4 @@
 {"repo": "bob", "sha": "25262fec314d028b34bb77a4b481720760e3b3a1", "round": 22, "what": "decide: You decided on bob#1: merged."}
 {"repo": "universe", "sha": "3a06cc00affed3629fe12baca5236c62989fe736", "round": 22, "what": "pull request by carol"}
 {"repo": "carol", "sha": "112a74436c7ff03535d0ae37d2feee82ccbf4914", "round": 22, "what": "propose: You proposed a change to change_proposals.md of universe...."}
+{"repo": "alice", "sha": "105662707ad929b67e6dbb246af3b99f52cefe82", "round": 22, "what": "feel: You answered alice#100006 with heart."}

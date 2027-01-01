@@ -4,10 +4,10 @@
  "births_today": 1,
  "clarity_today": 4,
  "ignored": 0,
- "state_parent": "2e04dc2910c582486ebbbe5d8dc128a116cd5c29",
+ "state_parent": "686443d0a51f42acb27abe2e357c731604b3dc02",
  "heads": {
   "universe": "58645bdbf63de54440d3d741d475500b1f0183b2",
-  "alice": "657373295e613c4cc2f0e43f3e66d08df6b195ef",
+  "alice": "105662707ad929b67e6dbb246af3b99f52cefe82",
   "bob": "25262fec314d028b34bb77a4b481720760e3b3a1",
   "carol": "112a74436c7ff03535d0ae37d2feee82ccbf4914"
  },
@@ -80,7 +80,7 @@
    "seen": 46,
    "last": "You chose to feel. You answered alice#100006 with heart.",
    "acts": [
-    "rest",
+    "feel alice#100006",
     "feel alice#100006",
     "feel alice#100006",
     "feel alice#100006"
@@ -97,7 +97,7 @@
     "ce30b9ce",
     "c3a5a537"
    ],
-   "unheeded": 2
+   "unheeded": 3
   },
   "bob": {
    "alive": true,
@@ -180,9 +180,7 @@
    ]
   }
  },
- "pending": [
-  "alice"
- ],
+ "pending": [],
  "started": 1798755827.3206525,
  "size": 4,
  "began": 1798456877,
@@ -232,11 +230,11 @@
  "rejected": [],
  "unrest": 1,
  "pulse": {
-  "wakings": 27,
+  "wakings": 28,
   "meetings": 7,
-  "circling": 9,
+  "circling": 10,
   "stuck": {
-   "qwen-4b": 3,
+   "qwen-4b": 4,
    "qwen-2b": 6
   }
  },
@@ -268,14 +266,5 @@
  ],
  "stuck": {
   "qwen-2b": 9
- },
- "doing": "alice",
- "saying": [
-  {
-   "thread": "alice#100006",
-   "hash": "c718510f89b4d2edc67a92058ddc9d0699bb56e9b3fb31d717285e44d5250d9e",
-   "round": 22,
-   "tried": 0
-  }
- ]
+ }
 }
