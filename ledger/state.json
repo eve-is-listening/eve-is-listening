@@ -4,7 +4,7 @@
  "births_today": 1,
  "clarity_today": 0,
  "ignored": 0,
- "state_parent": "ab96abd79695ee23974d396987bd72ab3fc6a3cb",
+ "state_parent": "759a752f97bea65634a070ce4b0dd36632b25a61",
  "heads": {
   "universe": "424f59c1d946ace57576faa60d0dc8d77ee69d41",
   "alice": "536a02bbed9997b7ca867077785801fbd56a36f7",
@@ -302,7 +302,5 @@
   "qwen-4b": 4,
   "qwen-2b": 9
  },
- "birth_openings": [
-  "dave"
- ]
+ "doing": "carol"
 }
