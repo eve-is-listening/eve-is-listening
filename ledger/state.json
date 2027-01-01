@@ -4,9 +4,9 @@
  "births_today": 1,
  "clarity_today": 4,
  "ignored": 0,
- "state_parent": "28a12923a91b01b012fe98fb6ea904b4eabe8993",
+ "state_parent": "4240854b201e4323c0b0a41eb0deac54dce0d1b7",
  "heads": {
-  "universe": "a9b0f34c39ca9d584c77dca99bd7fe1472942973",
+  "universe": "91be0fe47edec7ec044db24358dfb554eb22a58e",
   "alice": "f3434e7c324b6252cf436c479180936bfa2d7771",
   "bob": "f64772c1f0d1a5179876b5f4a08ac696d2fc08b9",
   "carol": "f285baca1bf26640c4baf57a7a4507641904e214",
@@ -37,12 +37,12 @@
     "release"
    ],
    "seen": 69,
-   "last": "You chose to feel. You answered alice#7 with heart.",
+   "last": "You chose to feel. You answered alice#100008 with heart.",
    "acts": [
-    "give carol",
     "write change_proposals.md",
     "decide universe#4",
-    "feel alice#7"
+    "feel alice#7",
+    "feel alice#100008"
    ],
    "wrote": "change_proposals.md: \"The Sun's light is shared by all who wake, and I give my hope to the new rule.\"",
    "eternal": true,
@@ -204,7 +204,8 @@
     "decide",
     "pull_request",
     "discussion",
-    "comment"
+    "comment",
+    "react"
    ],
    "seen": 65,
    "last": "You chose to speak. You spoke in alice#100006.",
@@ -223,9 +224,7 @@
    ]
   }
  },
- "pending": [
-  "universe"
- ],
+ "pending": [],
  "started": 1798827356.1046274,
  "size": 5,
  "began": 1798456877,
@@ -282,7 +281,7 @@
  "rejected": [],
  "unrest": 2,
  "pulse": {
-  "wakings": 19,
+  "wakings": 20,
   "meetings": 8,
   "circling": 5,
   "stuck": {
@@ -323,14 +322,5 @@
  "stuck": {
   "qwen-4b": 4,
   "qwen-2b": 9
- },
- "doing": "universe",
- "saying": [
-  {
-   "thread": "alice#100008",
-   "hash": "c3f837781f815eb3a3a2c23eb44a124bf58a9ac2c67c1c01cbe4684261d79914",
-   "round": 27,
-   "tried": 0
-  }
- ]
+ }
 }
