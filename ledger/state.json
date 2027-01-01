@@ -1,10 +1,10 @@
 {
  "round": 27,
- "tick": 84,
+ "tick": 85,
  "births_today": 1,
  "clarity_today": 4,
  "ignored": 0,
- "state_parent": "9742e90682efcbe16a66540ffb1d7b4205544393",
+ "state_parent": "28a12923a91b01b012fe98fb6ea904b4eabe8993",
  "heads": {
   "universe": "a9b0f34c39ca9d584c77dca99bd7fe1472942973",
   "alice": "f3434e7c324b6252cf436c479180936bfa2d7771",
@@ -15,7 +15,7 @@
  "beings": {
   "universe": {
    "alive": true,
-   "energy": 35,
+   "energy": 34,
    "hungry_days": 0,
    "missed": 0,
    "born": 0,
@@ -36,7 +36,7 @@
     "topics",
     "release"
    ],
-   "seen": 62,
+   "seen": 69,
    "last": "You chose to feel. You answered alice#7 with heart.",
    "acts": [
     "give carol",
@@ -324,5 +324,13 @@
   "qwen-4b": 4,
   "qwen-2b": 9
  },
- "doing": "universe"
+ "doing": "universe",
+ "saying": [
+  {
+   "thread": "alice#100008",
+   "hash": "c3f837781f815eb3a3a2c23eb44a124bf58a9ac2c67c1c01cbe4684261d79914",
+   "round": 27,
+   "tried": 0
+  }
+ ]
 }
