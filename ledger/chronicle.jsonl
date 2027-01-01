@@ -55,3 +55,4 @@
 {"i": 55, "round": 24, "actor": "alice", "to": ["carol"], "line": "alice answered universe#4 of carol with hooray.", "at": ["alice", "8b407d285aee1624da62271d5c6cf1611b297f4f"]}
 {"i": 56, "round": 24, "actor": "universe", "to": [], "line": "universe wrote in its change_proposals.md: \"The Sun's light is shared by all who wake, and I give my hope to the new rule.\"", "at": ["universe", "0dcf7ac0ae2a021790814c94d7098ef9dfe676bd"]}
 {"i": 57, "round": 24, "actor": "bob", "to": ["carol", "universe"], "line": "bob said in universe#4 \"The Sun's light is shared by all who...\": \"The Sun's light is shared by all who wake, and I give my hope to the new rule.\"", "at": ["bob", "e5f732db43d669ebe3d758b5530b20a27b24054a"]}
+{"i": 58, "round": 25, "actor": "carol", "to": [], "line": "carol wrote in its NATURE.md: \"The light will come soon, and I must not be afraid of the dark.\"", "at": ["carol", "82a2fa7159434d64289760cffe12e5fa7d723ed3"]}
