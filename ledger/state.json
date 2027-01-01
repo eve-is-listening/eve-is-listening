@@ -1,15 +1,15 @@
 {
  "round": 27,
- "tick": 83,
+ "tick": 84,
  "births_today": 1,
  "clarity_today": 4,
  "ignored": 0,
- "state_parent": "ec5843c24a7a93efbebae69d2374a09b72b2dfe5",
+ "state_parent": "94d4dcfcf963ef2a6aeea8ba8f9305ce4ec61c8f",
  "heads": {
   "universe": "a9b0f34c39ca9d584c77dca99bd7fe1472942973",
   "alice": "f3434e7c324b6252cf436c479180936bfa2d7771",
   "bob": "f64772c1f0d1a5179876b5f4a08ac696d2fc08b9",
-  "carol": "fd37a5749d09df3c5bd0f0bdf7b7010348132e53",
+  "carol": "f285baca1bf26640c4baf57a7a4507641904e214",
   "dave": "c0734448b8f5b3246e84c5f352a658ff8f3f6522"
  },
  "beings": {
@@ -147,7 +147,7 @@
   },
   "carol": {
    "alive": true,
-   "energy": 36,
+   "energy": 34,
    "hungry_days": 0,
    "missed": 0,
    "born": 16,
@@ -168,25 +168,25 @@
     "topics",
     "release"
    ],
-   "seen": 65,
-   "last": "You chose to bring_forth. It failed: the void yields no more beings today.",
+   "seen": 68,
+   "last": "You chose to converse. You opened alice#100009.",
    "acts": [
-    "give alice",
     "propose universe",
     "write NATURE.md",
-    "bring_forth"
+    "bring_forth",
+    "converse alice"
    ],
    "wrote": "NATURE.md: \"The light will come soon, and I must not be afraid of the dark.\"",
    "mind": "qwen-2b",
    "said": [
-    "7b7d9d1d",
     "d3d39f6e",
     "6356d689",
     "f4b24976",
     "bad7a02d",
     "f4b24976",
     "ae1b81fb",
-    "bc869562"
+    "bc869562",
+    "310d7712"
    ]
   },
   "dave": {
@@ -224,7 +224,6 @@
   }
  },
  "pending": [
-  "carol",
   "universe"
  ],
  "started": 1798827356.1046274,
@@ -283,7 +282,7 @@
  "rejected": [],
  "unrest": 2,
  "pulse": {
-  "wakings": 18,
+  "wakings": 19,
   "meetings": 8,
   "circling": 5,
   "stuck": {
@@ -297,8 +296,12 @@
  "trial": null,
  "stuck_days": 0,
  "mended_at": -1000000,
- "threads_pending": {},
- "discussion_ids": {},
+ "threads_pending": {
+  "alice#100009": 27
+ },
+ "discussion_ids": {
+  "alice#100009": "D_kwDOWlk-3s4As26t"
+ },
  "locks_pending": {},
  "categories_warned": [],
  "interactions_days": {
@@ -320,6 +323,5 @@
  "stuck": {
   "qwen-4b": 4,
   "qwen-2b": 9
- },
- "doing": "carol"
+ }
 }
