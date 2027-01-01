@@ -1,15 +1,15 @@
 {
  "round": 22,
- "tick": 59,
+ "tick": 60,
  "births_today": 1,
  "clarity_today": 4,
  "ignored": 0,
- "state_parent": "ab801e92049894af73d269e8fa368c2b09bb40a5",
+ "state_parent": "fad7e20b107a32b8508a97aeb1c12fe3ce279dd7",
  "heads": {
   "universe": "58645bdbf63de54440d3d741d475500b1f0183b2",
   "alice": "657373295e613c4cc2f0e43f3e66d08df6b195ef",
   "bob": "25262fec314d028b34bb77a4b481720760e3b3a1",
-  "carol": "8f4614adf48cea9b2d64e7257a176bba00498791"
+  "carol": "112a74436c7ff03535d0ae37d2feee82ccbf4914"
  },
  "beings": {
   "universe": {
@@ -140,7 +140,7 @@
   },
   "carol": {
    "alive": true,
-   "energy": 40,
+   "energy": 37,
    "hungry_days": 0,
    "missed": 0,
    "born": 16,
@@ -156,14 +156,15 @@
     "comment",
     "react",
     "issue",
-    "give"
+    "give",
+    "propose_child"
    ],
-   "seen": 41,
-   "last": "You chose to propose. It failed: the same words of yours already wait there for an answer.",
+   "seen": 45,
+   "last": "You chose to propose. You proposed a change to change_proposals.md of universe. It waits there as universe#6.",
    "acts": [
-    "speak alice#100006",
     "speak alice#3",
     "propose alice",
+    "propose universe",
     "propose universe"
    ],
    "wrote": "",
@@ -174,12 +175,12 @@
     "7b7d9d1d",
     "d3d39f6e",
     "6356d689",
-    "f4b24976"
+    "f4b24976",
+    "bad7a02d"
    ]
   }
  },
  "pending": [
-  "carol",
   "alice"
  ],
  "started": 1798755827.3206525,
@@ -231,12 +232,12 @@
  "rejected": [],
  "unrest": 1,
  "pulse": {
-  "wakings": 26,
+  "wakings": 27,
   "meetings": 7,
-  "circling": 8,
+  "circling": 9,
   "stuck": {
    "qwen-4b": 3,
-   "qwen-2b": 5
+   "qwen-2b": 6
   }
  },
  "beginning": 2779,
@@ -245,7 +246,9 @@
  "trial": null,
  "stuck_days": 0,
  "mended_at": -1000000,
- "threads_pending": {},
+ "threads_pending": {
+  "universe#6": 22
+ },
  "discussion_ids": {},
  "locks_pending": {},
  "categories_warned": [],
@@ -265,6 +268,5 @@
  ],
  "stuck": {
   "qwen-2b": 9
- },
- "doing": "carol"
+ }
 }

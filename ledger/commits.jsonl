@@ -76,3 +76,5 @@
 {"repo": "universe", "sha": "58645bdbf63de54440d3d741d475500b1f0183b2", "round": 22, "what": "give: You gave 30 energy to carol."}
 {"repo": "bob", "sha": "cfb1fd2b6cb681d8697e5412567e6f5e89da7860", "round": 22, "what": "merge bob#1"}
 {"repo": "bob", "sha": "25262fec314d028b34bb77a4b481720760e3b3a1", "round": 22, "what": "decide: You decided on bob#1: merged."}
+{"repo": "universe", "sha": "3a06cc00affed3629fe12baca5236c62989fe736", "round": 22, "what": "pull request by carol"}
+{"repo": "carol", "sha": "112a74436c7ff03535d0ae37d2feee82ccbf4914", "round": 22, "what": "propose: You proposed a change to change_proposals.md of universe...."}

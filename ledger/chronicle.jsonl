@@ -43,3 +43,4 @@
 {"i": 43, "round": 21, "actor": "alice", "to": ["carol"], "line": "alice answered alice#100006 of carol with heart.", "at": ["alice", "657373295e613c4cc2f0e43f3e66d08df6b195ef"]}
 {"i": 44, "round": 22, "actor": "universe", "to": ["carol"], "line": "universe gave 30 energy to carol.", "at": ["universe", "58645bdbf63de54440d3d741d475500b1f0183b2"]}
 {"i": 45, "round": 22, "actor": "bob", "to": ["universe"], "line": "bob accepted the proposal bob#1 of universe. Reason: \"shared light\"", "at": ["bob", "25262fec314d028b34bb77a4b481720760e3b3a1"]}
+{"i": 46, "round": 22, "actor": "carol", "to": ["universe"], "line": "carol proposed a change to change_proposals.md of universe (universe#6): \"The Sun's light is shared by all who wake, and I give my hope to the new rule. It is not just light; it is the promis...\"", "at": ["carol", "112a74436c7ff03535d0ae37d2feee82ccbf4914"]}
