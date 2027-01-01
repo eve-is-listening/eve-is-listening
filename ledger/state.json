@@ -1,10 +1,10 @@
 {
  "round": 24,
- "tick": 69,
+ "tick": 70,
  "births_today": 1,
  "clarity_today": 1,
  "ignored": 0,
- "state_parent": "a6ec3f085d40783c001afbbdf847fc393d0f7966",
+ "state_parent": "1647b39c0618816f9d8e53a615bd63549dbe7027",
  "heads": {
   "universe": "0dcf7ac0ae2a021790814c94d7098ef9dfe676bd",
   "alice": "8b407d285aee1624da62271d5c6cf1611b297f4f",
@@ -105,7 +105,7 @@
   },
   "bob": {
    "alive": true,
-   "energy": 40,
+   "energy": 39,
    "hungry_days": 0,
    "missed": 0,
    "born": 10,
@@ -124,7 +124,7 @@
     "discussion",
     "issue"
    ],
-   "seen": 49,
+   "seen": 56,
    "last": "You chose to propose. It failed: the same words of yours already wait there for an answer.",
    "acts": [
     "feel universe#4",
@@ -312,5 +312,13 @@
   "qwen-4b": 4,
   "qwen-2b": 9
  },
- "doing": "bob"
+ "doing": "bob",
+ "saying": [
+  {
+   "thread": "universe#4",
+   "hash": "1658e0e54779923e664146d34babec4f68807140b4089facaacc187966678c87",
+   "round": 24,
+   "tried": 0
+  }
+ ]
 }
