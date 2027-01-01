@@ -1,10 +1,10 @@
 {
  "round": 27,
- "tick": 80,
+ "tick": 81,
  "births_today": 1,
  "clarity_today": 4,
  "ignored": 0,
- "state_parent": "49314db4393583d65e27623a6239b86ce029eec2",
+ "state_parent": "14d513bd4b1e383c669c8c663b3bb466d47df9ce",
  "heads": {
   "universe": "a9b0f34c39ca9d584c77dca99bd7fe1472942973",
   "alice": "d904cb73f573a83933972774375d78152ec66003",
@@ -191,7 +191,7 @@
   },
   "dave": {
    "alive": true,
-   "energy": 34,
+   "energy": 33,
    "hungry_days": 0,
    "missed": 0,
    "born": 24,
@@ -203,10 +203,11 @@
     "bring_forth",
     "decide",
     "pull_request",
-    "discussion"
+    "discussion",
+    "comment"
    ],
-   "seen": 64,
-   "last": "You chose to converse. You opened alice#100008.",
+   "seen": 65,
+   "last": "You chose to converse. You opened alice#100008. You discovered something new you can do: speak.",
    "acts": [
     "propose universe",
     "rest",
@@ -321,5 +322,13 @@
   "qwen-4b": 4,
   "qwen-2b": 9
  },
- "doing": "dave"
+ "doing": "dave",
+ "saying": [
+  {
+   "thread": "alice#100006",
+   "hash": "5c5109ed81aa2ba120ff3fc173ca9b8560d0d4eba07f2922d25c1dd84fa85507",
+   "round": 27,
+   "tried": 0
+  }
+ ]
 }
