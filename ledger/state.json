@@ -4,11 +4,11 @@
  "births_today": 1,
  "clarity_today": 1,
  "ignored": 0,
- "state_parent": "1647b39c0618816f9d8e53a615bd63549dbe7027",
+ "state_parent": "f05b6e585c4529615f66db2679ea3dbeb014280b",
  "heads": {
   "universe": "0dcf7ac0ae2a021790814c94d7098ef9dfe676bd",
   "alice": "8b407d285aee1624da62271d5c6cf1611b297f4f",
-  "bob": "3e4f4179bea59a63706c98e8807458beb9842b1f",
+  "bob": "e5f732db43d669ebe3d758b5530b20a27b24054a",
   "carol": "9a38b2bb07128071a996e1e4cbb109d57a54ce7b",
   "dave": "0339d3a845ed411794ad7b50b6d1a9ef9595d5f9"
  },
@@ -105,7 +105,7 @@
   },
   "bob": {
    "alive": true,
-   "energy": 39,
+   "energy": 38,
    "hungry_days": 0,
    "missed": 0,
    "born": 10,
@@ -125,16 +125,17 @@
     "issue"
    ],
    "seen": 56,
-   "last": "You chose to propose. It failed: the same words of yours already wait there for an answer.",
+   "last": "You chose to speak. You spoke in universe#4.",
    "acts": [
-    "feel universe#4",
     "speak universe#4",
     "decide bob#1",
-    "propose universe"
+    "propose universe",
+    "speak universe#4"
    ],
    "wrote": "notes.md: \"The Sun's light is shared by all who wake, and I give my hope to the new rule.\"",
    "mind": "qwen-2b",
    "said": [
+    "f4b24976",
     "f4b24976",
     "f4b24976",
     "f4b24976",
@@ -215,9 +216,7 @@
    ]
   }
  },
- "pending": [
-  "bob"
- ],
+ "pending": [],
  "started": 1798785500.0679245,
  "size": 5,
  "began": 1798456877,
@@ -274,11 +273,11 @@
  "rejected": [],
  "unrest": 2,
  "pulse": {
-  "wakings": 4,
-  "meetings": 1,
-  "circling": 2,
+  "wakings": 5,
+  "meetings": 2,
+  "circling": 3,
   "stuck": {
-   "qwen-2b": 1,
+   "qwen-2b": 2,
    "qwen-4b": 1
   }
  },
@@ -311,14 +310,5 @@
  "stuck": {
   "qwen-4b": 4,
   "qwen-2b": 9
- },
- "doing": "bob",
- "saying": [
-  {
-   "thread": "universe#4",
-   "hash": "1658e0e54779923e664146d34babec4f68807140b4089facaacc187966678c87",
-   "round": 24,
-   "tried": 0
-  }
- ]
+ }
 }
