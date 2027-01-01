@@ -1,12 +1,12 @@
 {
  "round": 24,
- "tick": 68,
+ "tick": 69,
  "births_today": 1,
  "clarity_today": 1,
  "ignored": 0,
- "state_parent": "782a44ffe72cd5d41a6b5030aedf54911713d74a",
+ "state_parent": "6425a467369482a59ef8b1b94c6525e84fcbe685",
  "heads": {
-  "universe": "424f59c1d946ace57576faa60d0dc8d77ee69d41",
+  "universe": "0dcf7ac0ae2a021790814c94d7098ef9dfe676bd",
   "alice": "8b407d285aee1624da62271d5c6cf1611b297f4f",
   "bob": "3e4f4179bea59a63706c98e8807458beb9842b1f",
   "carol": "9a38b2bb07128071a996e1e4cbb109d57a54ce7b",
@@ -15,7 +15,7 @@
  "beings": {
   "universe": {
    "alive": true,
-   "energy": 40,
+   "energy": 38,
    "hungry_days": 0,
    "missed": 0,
    "born": 0,
@@ -35,27 +35,28 @@
     "propose_child",
     "topics"
    ],
-   "seen": 49,
-   "last": "You chose to give. It failed: you can only give energy you have.",
+   "seen": 55,
+   "last": "You chose to write. You wrote in change_proposals.md.",
    "acts": [
-    "feel alice#4",
     "rest",
     "give carol",
-    "give carol"
+    "give carol",
+    "write change_proposals.md"
    ],
-   "wrote": "change_proposals.md: \"Alice wrote in its NATURE.md: 'I can change another being only by proposing the change; the other decides whether to accept it, refuse it or take part of it.'\"",
+   "wrote": "change_proposals.md: \"The Sun's light is shared by all who wake, and I give my hope to the new rule.\"",
    "eternal": true,
    "mind": "qwen-2b",
    "said": [
-    "9862dbb9",
     "ae1b81fb",
     "f4b24976",
     "f4b24976",
     "f4b24976",
     "f4b24976",
     "f4b24976",
-    "b6492765"
-   ]
+    "b6492765",
+    "f4b24976"
+   ],
+   "unheeded": 1
   },
   "alice": {
    "alive": true,
@@ -215,7 +216,6 @@
   }
  },
  "pending": [
-  "universe",
   "bob"
  ],
  "started": 1798785500.0679245,
@@ -274,11 +274,12 @@
  "rejected": [],
  "unrest": 2,
  "pulse": {
-  "wakings": 3,
+  "wakings": 4,
   "meetings": 1,
-  "circling": 1,
+  "circling": 2,
   "stuck": {
-   "qwen-2b": 1
+   "qwen-2b": 1,
+   "qwen-4b": 1
   }
  },
  "beginning": 2779,
@@ -310,6 +311,5 @@
  "stuck": {
   "qwen-4b": 4,
   "qwen-2b": 9
- },
- "doing": "universe"
+ }
 }

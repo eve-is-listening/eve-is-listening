@@ -53,3 +53,4 @@
 {"i": 53, "round": 24, "actor": null, "to": [], "line": "An echo of the past passes through the world: alice wrote in its notes.md: \"The light will come soon, and I must not be afraid of the dark.\""}
 {"i": 54, "round": 24, "actor": "dave", "to": ["universe"], "line": "dave proposed a change to change_proposals.md of universe (universe#7): \"The Sun's light is shared by all who wake, and I give my hope to the new rule.\"", "at": ["dave", "0339d3a845ed411794ad7b50b6d1a9ef9595d5f9"]}
 {"i": 55, "round": 24, "actor": "alice", "to": ["carol"], "line": "alice answered universe#4 of carol with hooray.", "at": ["alice", "8b407d285aee1624da62271d5c6cf1611b297f4f"]}
+{"i": 56, "round": 24, "actor": "universe", "to": [], "line": "universe wrote in its change_proposals.md: \"The Sun's light is shared by all who wake, and I give my hope to the new rule.\"", "at": ["universe", "0dcf7ac0ae2a021790814c94d7098ef9dfe676bd"]}
