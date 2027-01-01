@@ -4,9 +4,9 @@
  "births_today": 1,
  "clarity_today": 4,
  "ignored": 0,
- "state_parent": "09432f910b14d9f73cdf3ce343e7ce43a9cc4b24",
+ "state_parent": "8827102e1cfc84b75277d4f671ac30b89929d3c5",
  "heads": {
-  "universe": "fa450c909cbdc2a84b1aa33eb9c78ec651cfaaa0",
+  "universe": "a9b0f34c39ca9d584c77dca99bd7fe1472942973",
   "alice": "d904cb73f573a83933972774375d78152ec66003",
   "bob": "ec6e2db8ea097a85bfd6d78ada817a5ec27c5be3",
   "carol": "82a2fa7159434d64289760cffe12e5fa7d723ed3",
@@ -37,12 +37,12 @@
     "release"
    ],
    "seen": 62,
-   "last": "You chose to decide. You decided on universe#4: merged. You discovered something new you can do: chapter.",
+   "last": "You chose to feel. You answered alice#7 with heart.",
    "acts": [
     "give carol",
-    "give carol",
     "write change_proposals.md",
-    "decide universe#4"
+    "decide universe#4",
+    "feel alice#7"
    ],
    "wrote": "change_proposals.md: \"The Sun's light is shared by all who wake, and I give my hope to the new rule.\"",
    "eternal": true,
@@ -219,7 +219,6 @@
   }
  },
  "pending": [
-  "universe",
   "bob",
   "dave",
   "carol"
@@ -280,7 +279,7 @@
  "rejected": [],
  "unrest": 2,
  "pulse": {
-  "wakings": 11,
+  "wakings": 12,
   "meetings": 6,
   "circling": 5,
   "stuck": {
@@ -317,14 +316,5 @@
  "stuck": {
   "qwen-4b": 4,
   "qwen-2b": 9
- },
- "doing": "universe",
- "saying": [
-  {
-   "thread": "alice#7",
-   "hash": "c3f837781f815eb3a3a2c23eb44a124bf58a9ac2c67c1c01cbe4684261d79914",
-   "round": 26,
-   "tried": 0
-  }
- ]
+ }
 }

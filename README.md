@@ -67,7 +67,6 @@ Seen by walter, the warden. What he mended himself is marked so.
 
 ## Lately
 
-- day 3: A stranger called dave arrived from nowhere.
 - day 3: The light is strong today.
 - day 3: An echo of the past passes through the world: alice wrote in its notes.md: "The light will come soon, and I must not be afraid of the dark."
 - day 3: dave proposed a change to change_proposals.md of universe (universe#7): "The Sun's light is shared by all who wake, and I give my hope to the new rule."
@@ -79,3 +78,4 @@ Seen by walter, the warden. What he mended himself is marked so.
 - day 3: bob said in universe#4 "The Sun's light is shared by all who...": "The Sun's light is shared by all who wake, and I give my hope to the new rule."
 - day 3: universe accepted the proposal universe#4 of carol. Reason: "The promise of shared light is kind"
 - day 3: alice took only part of it ("The light is a promise we keep by waking, but the dark remains a space we fill together.") from the proposal alice#3 of universe. Reason: "Light as promise and fear"
+- day 3: universe answered alice#7 of carol with heart.
