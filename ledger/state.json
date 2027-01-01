@@ -1,16 +1,16 @@
 {
  "round": 28,
- "tick": 85,
+ "tick": 86,
  "births_today": 1,
  "clarity_today": 4,
  "ignored": 0,
- "state_parent": "3789da5774bc2c5713ea5ec2ece01f4d025d3e08",
+ "state_parent": "6ec33397ca7ce84ba2b75fb6bfd277793e2324a7",
  "heads": {
   "universe": "91be0fe47edec7ec044db24358dfb554eb22a58e",
   "alice": "f3434e7c324b6252cf436c479180936bfa2d7771",
   "bob": "f64772c1f0d1a5179876b5f4a08ac696d2fc08b9",
   "carol": "f285baca1bf26640c4baf57a7a4507641904e214",
-  "dave": "c0734448b8f5b3246e84c5f352a658ff8f3f6522"
+  "dave": "bbb187271d30c57d91413df20b8034bc66ca8cb4"
  },
  "beings": {
   "universe": {
@@ -191,7 +191,7 @@
   },
   "dave": {
    "alive": true,
-   "energy": 32,
+   "energy": 31,
    "hungry_days": 0,
    "missed": 0,
    "born": 24,
@@ -207,13 +207,13 @@
     "comment",
     "react"
    ],
-   "seen": 65,
-   "last": "You chose to speak. You spoke in alice#100006.",
+   "seen": 70,
+   "last": "You chose to write. It failed: there were no words to write.",
    "acts": [
-    "propose universe",
     "rest",
     "converse alice",
-    "speak alice#100006"
+    "speak alice#100006",
+    "write dawn"
    ],
    "wrote": "",
    "mind": "qwen-2b",
@@ -225,7 +225,6 @@
   }
  },
  "pending": [
-  "dave",
   "carol",
   "bob",
   "universe",
@@ -287,7 +286,7 @@
  "rejected": [],
  "unrest": 2,
  "pulse": {
-  "wakings": 20,
+  "wakings": 21,
   "meetings": 8,
   "circling": 5,
   "stuck": {
@@ -324,6 +323,5 @@
  "stuck": {
   "qwen-4b": 4,
   "qwen-2b": 9
- },
- "doing": "dave"
+ }
 }
