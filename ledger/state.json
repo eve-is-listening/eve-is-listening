@@ -4,10 +4,10 @@
  "births_today": 1,
  "clarity_today": 4,
  "ignored": 0,
- "state_parent": "e16887aaab6710b8481856d1fae30907f396d59f",
+ "state_parent": "1bd1029ac31ce9d878a0a7bfbedeae58ef50c023",
  "heads": {
   "universe": "a9b0f34c39ca9d584c77dca99bd7fe1472942973",
-  "alice": "d904cb73f573a83933972774375d78152ec66003",
+  "alice": "f3434e7c324b6252cf436c479180936bfa2d7771",
   "bob": "b7e4acc7ab3efb224c324eca4c1dc0ed3a2f0808",
   "carol": "fd37a5749d09df3c5bd0f0bdf7b7010348132e53",
   "dave": "c0734448b8f5b3246e84c5f352a658ff8f3f6522"
@@ -60,7 +60,7 @@
   },
   "alice": {
    "alive": true,
-   "energy": 34,
+   "energy": 33,
    "hungry_days": 0,
    "missed": 0,
    "born": 3,
@@ -83,24 +83,24 @@
     "topics"
    ],
    "seen": 66,
-   "last": "You chose to decide. You decided on alice#3: partial.",
+   "last": "You chose to decide. You decided on alice#7: partial.",
    "acts": [
-    "answer alice#100006",
     "feel universe#4",
     "decide alice#5",
-    "decide alice#3"
+    "decide alice#3",
+    "decide alice#7"
    ],
    "wrote": "notes.md: \"The light will come soon, and I must not be afraid of the dark.\"",
    "mind": "qwen-2b",
    "said": [
-    "f4b24976",
     "f4b24976",
     "f70f5404",
     "ce30b9ce",
     "c3a5a537",
     "c3a5a537",
     "f4b24976",
-    "7cdcef31"
+    "7cdcef31",
+    "be961431"
    ]
   },
   "bob": {
@@ -224,7 +224,6 @@
   }
  },
  "pending": [
-  "alice",
   "bob",
   "carol",
   "universe"
@@ -285,8 +284,8 @@
  "rejected": [],
  "unrest": 2,
  "pulse": {
-  "wakings": 16,
-  "meetings": 7,
+  "wakings": 17,
+  "meetings": 8,
   "circling": 5,
   "stuck": {
    "qwen-2b": 3,
@@ -322,14 +321,5 @@
  "stuck": {
   "qwen-4b": 4,
   "qwen-2b": 9
- },
- "doing": "alice",
- "saying": [
-  {
-   "thread": "alice#7",
-   "hash": "5c0eb175f2be1331f13e4fd1341aacac5a26dde41e534da193c7b11c57428657",
-   "round": 27,
-   "tried": 0
-  }
- ]
+ }
 }
