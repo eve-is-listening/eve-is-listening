@@ -1,14 +1,14 @@
 {
  "round": 23,
- "tick": 63,
+ "tick": 64,
  "births_today": 1,
  "clarity_today": 4,
  "ignored": 0,
- "state_parent": "b2583f65309278ceb0f244e3c0cdb3b3451383ee",
+ "state_parent": "82bd4f5e0f555340557b8bdf1dfa6ab4b519c75e",
  "heads": {
   "universe": "58645bdbf63de54440d3d741d475500b1f0183b2",
   "alice": "536a02bbed9997b7ca867077785801fbd56a36f7",
-  "bob": "25262fec314d028b34bb77a4b481720760e3b3a1",
+  "bob": "3e4f4179bea59a63706c98e8807458beb9842b1f",
   "carol": "5bc5c64c9861d7d73fba0f52aec9a5ccf929afd1"
  },
  "beings": {
@@ -101,7 +101,7 @@
   },
   "bob": {
    "alive": true,
-   "energy": 29,
+   "energy": 28,
    "hungry_days": 0,
    "missed": 0,
    "born": 10,
@@ -117,19 +117,21 @@
     "pull_request",
     "comment",
     "react",
-    "discussion"
+    "discussion",
+    "issue"
    ],
-   "seen": 44,
-   "last": "You chose to decide. You decided on bob#1: merged.",
+   "seen": 49,
+   "last": "You chose to propose. It failed: the same words of yours already wait there for an answer.",
    "acts": [
-    "rest",
     "feel universe#4",
     "speak universe#4",
-    "decide bob#1"
+    "decide bob#1",
+    "propose universe"
    ],
    "wrote": "notes.md: \"The Sun's light is shared by all who wake, and I give my hope to the new rule.\"",
    "mind": "qwen-2b",
    "said": [
+    "f4b24976",
     "f4b24976",
     "f4b24976",
     "f4b24976",
@@ -182,7 +184,6 @@
   }
  },
  "pending": [
-  "bob",
   "universe"
  ],
  "started": 1798770886.04837,
@@ -234,12 +235,12 @@
  "rejected": [],
  "unrest": 1,
  "pulse": {
-  "wakings": 30,
+  "wakings": 31,
   "meetings": 8,
-  "circling": 11,
+  "circling": 12,
   "stuck": {
    "qwen-4b": 4,
-   "qwen-2b": 7
+   "qwen-2b": 8
   }
  },
  "beginning": 2779,
@@ -268,6 +269,5 @@
  ],
  "stuck": {
   "qwen-2b": 9
- },
- "doing": "bob"
+ }
 }
