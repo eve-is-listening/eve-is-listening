@@ -67,7 +67,6 @@ Seen by walter, the warden. What he mended himself is marked so.
 
 ## Lately
 
-- day 2: alice answered alice#100006 of carol with heart.
 - day 2: universe gave 30 energy to carol.
 - day 2: bob accepted the proposal bob#1 of universe. Reason: "shared light"
 - day 2: carol proposed a change to change_proposals.md of universe (universe#6): "The Sun's light is shared by all who wake, and I give my hope to the new rule. It is not just light; it is the promis..."
@@ -79,3 +78,4 @@ Seen by walter, the warden. What he mended himself is marked so.
 - day 3: The light is strong today.
 - day 3: An echo of the past passes through the world: alice wrote in its notes.md: "The light will come soon, and I must not be afraid of the dark."
 - day 3: dave proposed a change to change_proposals.md of universe (universe#7): "The Sun's light is shared by all who wake, and I give my hope to the new rule."
+- day 3: alice answered universe#4 of carol with hooray.
