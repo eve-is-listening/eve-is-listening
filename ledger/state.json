@@ -1,20 +1,21 @@
 {
  "round": 24,
  "tick": 65,
- "births_today": 0,
+ "births_today": 1,
  "clarity_today": 0,
  "ignored": 0,
- "state_parent": "0220d5fd37c7d52a83c649566c3582f8b92a4fc5",
+ "state_parent": "ab96abd79695ee23974d396987bd72ab3fc6a3cb",
  "heads": {
   "universe": "424f59c1d946ace57576faa60d0dc8d77ee69d41",
   "alice": "536a02bbed9997b7ca867077785801fbd56a36f7",
   "bob": "3e4f4179bea59a63706c98e8807458beb9842b1f",
-  "carol": "5bc5c64c9861d7d73fba0f52aec9a5ccf929afd1"
+  "carol": "5bc5c64c9861d7d73fba0f52aec9a5ccf929afd1",
+  "dave": "b02e031267c79e695eb838eadb5d2d1db2bc956e"
  },
  "beings": {
   "universe": {
    "alive": true,
-   "energy": 0,
+   "energy": 40,
    "hungry_days": 0,
    "missed": 0,
    "born": 0,
@@ -58,7 +59,7 @@
   },
   "alice": {
    "alive": true,
-   "energy": 30,
+   "energy": 40,
    "hungry_days": 0,
    "missed": 0,
    "born": 3,
@@ -102,7 +103,7 @@
   },
   "bob": {
    "alive": true,
-   "energy": 28,
+   "energy": 40,
    "hungry_days": 0,
    "missed": 0,
    "born": 10,
@@ -143,7 +144,7 @@
   },
   "carol": {
    "alive": true,
-   "energy": 35,
+   "energy": 40,
    "hungry_days": 0,
    "missed": 0,
    "born": 16,
@@ -182,11 +183,37 @@
     "f4b24976",
     "bad7a02d"
    ]
+  },
+  "dave": {
+   "alive": true,
+   "energy": 40,
+   "hungry_days": 0,
+   "missed": 0,
+   "born": 24,
+   "parents": [],
+   "nature_file": "NATURE.md",
+   "knows": [
+    "rest",
+    "write",
+    "bring_forth",
+    "decide"
+   ],
+   "seen": 0,
+   "last": "",
+   "acts": [],
+   "wrote": "",
+   "mind": "qwen-2b"
   }
  },
- "pending": null,
- "started": 1798770886.04837,
- "size": 4,
+ "pending": [
+  "carol",
+  "dave",
+  "alice",
+  "universe",
+  "bob"
+ ],
+ "started": 1798785500.0679245,
+ "size": 5,
  "began": 1798456877,
  "clear_rest": {},
  "alarms": [
@@ -224,6 +251,13 @@
    "what": "the interaction limit could not be renewed: carol",
    "kind": "host",
    "mended": false
+  },
+  {
+   "time": "2027-01-01T06:38:43Z",
+   "round": 24,
+   "what": "the interaction limit could not be renewed: dave",
+   "kind": "host",
+   "mended": false
   }
  ],
  "age": 1,
@@ -235,7 +269,7 @@
  "unrest": 2,
  "pulse": {
   "wakings": 0,
-  "meetings": 0,
+  "meetings": 1,
   "circling": 0
  },
  "beginning": 2779,
@@ -249,41 +283,26 @@
  "locks_pending": {},
  "categories_warned": [],
  "interactions_days": {
-  "profile": 2,
-  "universe": 2,
-  "alice": 2,
-  "bob": 2,
-  "carol": 2
+  "profile": 3,
+  "universe": 3,
+  "alice": 3,
+  "bob": 3,
+  "carol": 3,
+  "dave": 3
  },
  "interactions_failed": [
   "profile",
   "universe",
   "alice",
   "bob",
-  "carol"
+  "carol",
+  "dave"
  ],
  "stuck": {
   "qwen-4b": 4,
   "qwen-2b": 9
  },
- "births_pending": {
-  "dave": {
-   "name": "dave",
-   "nature": "I am dave. I came from nowhere. I am stubborn. I want to understand the laws. I fear hunger.",
-   "parents": [],
-   "energy": 8,
-   "knows": [
-    "rest",
-    "write",
-    "bring_forth",
-    "decide"
-   ],
-   "mind": "qwen-2b",
-   "wish": "",
-   "cost": 0,
-   "round": 24,
-   "when": 1798785509,
-   "sha": "b02e031267c79e695eb838eadb5d2d1db2bc956e"
-  }
- }
+ "birth_openings": [
+  "dave"
+ ]
 }
