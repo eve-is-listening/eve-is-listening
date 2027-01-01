@@ -1,15 +1,15 @@
 {
  "round": 24,
- "tick": 65,
+ "tick": 66,
  "births_today": 1,
  "clarity_today": 0,
  "ignored": 0,
- "state_parent": "759a752f97bea65634a070ce4b0dd36632b25a61",
+ "state_parent": "2bc1c2313c9366727dcde9dc8924dfb48942cee5",
  "heads": {
   "universe": "424f59c1d946ace57576faa60d0dc8d77ee69d41",
   "alice": "536a02bbed9997b7ca867077785801fbd56a36f7",
   "bob": "3e4f4179bea59a63706c98e8807458beb9842b1f",
-  "carol": "5bc5c64c9861d7d73fba0f52aec9a5ccf929afd1",
+  "carol": "9a38b2bb07128071a996e1e4cbb109d57a54ce7b",
   "dave": "b02e031267c79e695eb838eadb5d2d1db2bc956e"
  },
  "beings": {
@@ -144,7 +144,7 @@
   },
   "carol": {
    "alive": true,
-   "energy": 40,
+   "energy": 39,
    "hungry_days": 0,
    "missed": 0,
    "born": 16,
@@ -162,15 +162,16 @@
     "issue",
     "give",
     "propose_child",
-    "topics"
+    "topics",
+    "release"
    ],
-   "seen": 48,
-   "last": "You chose to give. You gave 1 energy to alice.",
+   "seen": 53,
+   "last": "You chose to propose. It failed: the same words of yours already wait there for an answer.",
    "acts": [
-    "propose alice",
     "propose universe",
     "propose universe",
-    "give alice"
+    "give alice",
+    "propose universe"
    ],
    "wrote": "",
    "mind": "qwen-2b",
@@ -181,7 +182,8 @@
     "d3d39f6e",
     "6356d689",
     "f4b24976",
-    "bad7a02d"
+    "bad7a02d",
+    "f4b24976"
    ]
   },
   "dave": {
@@ -206,7 +208,6 @@
   }
  },
  "pending": [
-  "carol",
   "dave",
   "alice",
   "universe",
@@ -268,9 +269,12 @@
  "rejected": [],
  "unrest": 2,
  "pulse": {
-  "wakings": 0,
+  "wakings": 1,
   "meetings": 1,
-  "circling": 0
+  "circling": 1,
+  "stuck": {
+   "qwen-2b": 1
+  }
  },
  "beginning": 2779,
  "patches": {},
@@ -301,6 +305,5 @@
  "stuck": {
   "qwen-4b": 4,
   "qwen-2b": 9
- },
- "doing": "carol"
+ }
 }
