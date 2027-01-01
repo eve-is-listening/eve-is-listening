@@ -93,3 +93,4 @@
 {"repo": "carol", "sha": "82a2fa7159434d64289760cffe12e5fa7d723ed3", "round": 25, "what": "write: You wrote in NATURE.md."}
 {"repo": "alice", "sha": "c478df2f9c2f201fad95bd88db33a8dadc2f8f56", "round": 25, "what": "merge alice#5"}
 {"repo": "alice", "sha": "2f47da351a451da506ae93a6a81b885988cfcc0f", "round": 25, "what": "decide: You decided on alice#5: merged."}
+{"repo": "bob", "sha": "ec6e2db8ea097a85bfd6d78ada817a5ec27c5be3", "round": 25, "what": "speak: You spoke in universe#4."}
