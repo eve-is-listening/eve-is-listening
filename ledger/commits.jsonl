@@ -97,3 +97,4 @@
 {"repo": "dave", "sha": "19a55e2626a03282040baf8e59f598d9ff711f9c", "round": 25, "what": "rest: You rested."}
 {"repo": "universe", "sha": "77cdc746a6a0019c8c3d9d1caa7e2aea8d487b6f", "round": 25, "what": "merge universe#4"}
 {"repo": "universe", "sha": "fa450c909cbdc2a84b1aa33eb9c78ec651cfaaa0", "round": 25, "what": "decide: You decided on universe#4: merged."}
+{"repo": "alice", "sha": "d904cb73f573a83933972774375d78152ec66003", "round": 26, "what": "decide: You decided on alice#3: partial."}
