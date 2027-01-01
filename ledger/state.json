@@ -1,10 +1,10 @@
 {
  "round": 26,
- "tick": 76,
+ "tick": 77,
  "births_today": 1,
- "clarity_today": 3,
+ "clarity_today": 4,
  "ignored": 0,
- "state_parent": "b069dd907ed7d4c524f3c2d90c74fce3d3cd32a7",
+ "state_parent": "09432f910b14d9f73cdf3ce343e7ce43a9cc4b24",
  "heads": {
   "universe": "fa450c909cbdc2a84b1aa33eb9c78ec651cfaaa0",
   "alice": "d904cb73f573a83933972774375d78152ec66003",
@@ -15,7 +15,7 @@
  "beings": {
   "universe": {
    "alive": true,
-   "energy": 36,
+   "energy": 35,
    "hungry_days": 0,
    "missed": 0,
    "born": 0,
@@ -33,10 +33,11 @@
     "issue",
     "give",
     "propose_child",
-    "topics"
+    "topics",
+    "release"
    ],
-   "seen": 60,
-   "last": "You chose to decide. You decided on universe#4: merged.",
+   "seen": 62,
+   "last": "You chose to decide. You decided on universe#4: merged. You discovered something new you can do: chapter.",
    "acts": [
     "give carol",
     "give carol",
@@ -317,5 +318,13 @@
   "qwen-4b": 4,
   "qwen-2b": 9
  },
- "doing": "universe"
+ "doing": "universe",
+ "saying": [
+  {
+   "thread": "alice#7",
+   "hash": "c3f837781f815eb3a3a2c23eb44a124bf58a9ac2c67c1c01cbe4684261d79914",
+   "round": 26,
+   "tried": 0
+  }
+ ]
 }
