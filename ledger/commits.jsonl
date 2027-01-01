@@ -100,3 +100,4 @@
 {"repo": "alice", "sha": "d904cb73f573a83933972774375d78152ec66003", "round": 26, "what": "decide: You decided on alice#3: partial."}
 {"repo": "universe", "sha": "a9b0f34c39ca9d584c77dca99bd7fe1472942973", "round": 26, "what": "feel: You answered alice#7 with heart."}
 {"repo": "bob", "sha": "b7e4acc7ab3efb224c324eca4c1dc0ed3a2f0808", "round": 26, "what": "speak: You spoke in universe#5."}
+{"repo": "dave", "sha": "58071b50c67ace7c6c7a63f5e84431c0d2b7067d", "round": 26, "what": "converse: You opened alice#100008."}
