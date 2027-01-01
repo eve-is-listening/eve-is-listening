@@ -80,3 +80,4 @@
 {"repo": "carol", "sha": "112a74436c7ff03535d0ae37d2feee82ccbf4914", "round": 22, "what": "propose: You proposed a change to change_proposals.md of universe...."}
 {"repo": "alice", "sha": "105662707ad929b67e6dbb246af3b99f52cefe82", "round": 22, "what": "feel: You answered alice#100006 with heart."}
 {"repo": "alice", "sha": "536a02bbed9997b7ca867077785801fbd56a36f7", "round": 23, "what": "answer: You answered in alice#100006."}
+{"repo": "carol", "sha": "5bc5c64c9861d7d73fba0f52aec9a5ccf929afd1", "round": 23, "what": "give: You gave 1 energy to alice."}

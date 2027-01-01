@@ -1,15 +1,15 @@
 {
  "round": 23,
- "tick": 62,
+ "tick": 63,
  "births_today": 1,
  "clarity_today": 4,
  "ignored": 0,
- "state_parent": "ae751f8ff8c0561fb8e50f9c716a14ba1376c9f4",
+ "state_parent": "f3e69a6c4295744e8086d633913cd19a7c2c5132",
  "heads": {
   "universe": "58645bdbf63de54440d3d741d475500b1f0183b2",
   "alice": "536a02bbed9997b7ca867077785801fbd56a36f7",
   "bob": "25262fec314d028b34bb77a4b481720760e3b3a1",
-  "carol": "112a74436c7ff03535d0ae37d2feee82ccbf4914"
+  "carol": "5bc5c64c9861d7d73fba0f52aec9a5ccf929afd1"
  },
  "beings": {
   "universe": {
@@ -57,7 +57,7 @@
   },
   "alice": {
    "alive": true,
-   "energy": 29,
+   "energy": 30,
    "hungry_days": 0,
    "missed": 0,
    "born": 3,
@@ -140,7 +140,7 @@
   },
   "carol": {
    "alive": true,
-   "energy": 37,
+   "energy": 35,
    "hungry_days": 0,
    "missed": 0,
    "born": 16,
@@ -157,15 +157,16 @@
     "react",
     "issue",
     "give",
-    "propose_child"
+    "propose_child",
+    "topics"
    ],
-   "seen": 45,
-   "last": "You chose to propose. You proposed a change to change_proposals.md of universe. It waits there as universe#6.",
+   "seen": 48,
+   "last": "You chose to give. You gave 1 energy to alice.",
    "acts": [
-    "speak alice#3",
     "propose alice",
     "propose universe",
-    "propose universe"
+    "propose universe",
+    "give alice"
    ],
    "wrote": "",
    "mind": "qwen-2b",
@@ -181,7 +182,6 @@
   }
  },
  "pending": [
-  "carol",
   "bob",
   "universe"
  ],
@@ -234,7 +234,7 @@
  "rejected": [],
  "unrest": 1,
  "pulse": {
-  "wakings": 29,
+  "wakings": 30,
   "meetings": 8,
   "circling": 11,
   "stuck": {
@@ -268,6 +268,5 @@
  ],
  "stuck": {
   "qwen-2b": 9
- },
- "doing": "carol"
+ }
 }
