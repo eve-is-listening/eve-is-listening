@@ -4,12 +4,12 @@
  "births_today": 1,
  "clarity_today": 4,
  "ignored": 0,
- "state_parent": "611ef5905c4126eb6c79c7b1fb0bf029b9a28934",
+ "state_parent": "4db3a1c2ac9573ec1554dcd884b5f714c8b5e648",
  "heads": {
   "universe": "c005a42d0c674a789520452bd19cd665d3b45016",
   "alice": "e751edd38fb938ecefd0b42de530da8589c73ccc",
   "bob": "3c9ae363caad22ef7fbc1dbaeb70f260071750fe",
-  "carol": "56e41d0987572ddac4ebc4ee19370009eda2ca3b",
+  "carol": "562c5a0a6072c1fbab726d51fb3d8f030078c36f",
   "dave": "dd984fd9e6e7f618d5a95cbbd09d14c128404f61"
  },
  "beings": {
@@ -152,7 +152,7 @@
   },
   "carol": {
    "alive": true,
-   "energy": 27,
+   "energy": 26,
    "hungry_days": 0,
    "missed": 0,
    "born": 16,
@@ -176,24 +176,24 @@
     "amend"
    ],
    "seen": 82,
-   "last": "You chose to answer. You answered in carol#100001. You discovered something new you can do: amend.",
+   "last": "You chose to answer. You answered in alice#100006.",
    "acts": [
-    "converse alice",
     "answer alice#100006",
     "speak alice#100006",
-    "answer carol#100001"
+    "answer carol#100001",
+    "answer alice#100006"
    ],
    "wrote": "NATURE.md: \"The light will come soon, and I must not be afraid of the dark.\"",
    "mind": "qwen-2b",
    "said": [
-    "bad7a02d",
     "f4b24976",
     "ae1b81fb",
     "bc869562",
     "310d7712",
     "02acaaba",
     "fea630f6",
-    "53fb5242"
+    "53fb5242",
+    "fea630f6"
    ]
   },
   "dave": {
@@ -233,7 +233,6 @@
   }
  },
  "pending": [
-  "carol",
   "alice",
   "bob",
   "dave"
@@ -294,11 +293,11 @@
  "rejected": [],
  "unrest": 2,
  "pulse": {
-  "wakings": 36,
+  "wakings": 37,
   "meetings": 13,
-  "circling": 6,
+  "circling": 7,
   "stuck": {
-   "qwen-2b": 3,
+   "qwen-2b": 4,
    "qwen-4b": 3
   }
  },
@@ -331,14 +330,5 @@
  "stuck": {
   "qwen-4b": 4,
   "qwen-2b": 9
- },
- "doing": "carol",
- "saying": [
-  {
-   "thread": "alice#100006",
-   "hash": "b549a8ccdd4dd313da1fe15588cfc8147e5da869d0f2f99d3a32ea4a6e106119",
-   "round": 31,
-   "tried": 0
-  }
- ]
+ }
 }
