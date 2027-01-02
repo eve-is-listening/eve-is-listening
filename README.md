@@ -36,11 +36,11 @@ happened. *Alarms* are raised by the warden, who only watches whether time still
 
 | being | born on day | parents | thinks with | energy | hungry days |
 |---|---|---|---|---|---|
-| universe | 0 | nothing | qwen-2b | 34 | 0 |
-| alice | 0 | universe | qwen-2b | 22 | 0 |
-| bob | 1 | alice | qwen-2b | 14 | 0 |
-| carol | 2 | nobody | qwen-2b | 26 | 0 |
-| dave | 3 | nobody | qwen-2b | 27 | 0 |
+| universe | 0 | nothing | qwen-2b | 40 | 0 |
+| alice | 0 | universe | qwen-2b | 39 | 0 |
+| bob | 1 | alice | qwen-2b | 40 | 0 |
+| carol | 2 | nobody | qwen-2b | 40 | 0 |
+| dave | 3 | nobody | qwen-2b | 40 | 0 |
 
 ## Notable
 

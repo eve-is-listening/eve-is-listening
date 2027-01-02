@@ -1,10 +1,10 @@
 {
  "round": 32,
  "tick": 105,
- "births_today": 1,
- "clarity_today": 4,
+ "births_today": 0,
+ "clarity_today": 0,
  "ignored": 0,
- "state_parent": "0a71aabc623402004d259b63cc472ff3febe2fb9",
+ "state_parent": "1827eaac3b872f0e8b25f6521cc717732e668ddf",
  "heads": {
   "universe": "c005a42d0c674a789520452bd19cd665d3b45016",
   "alice": "53245b1726bf6f7fb9f963fe49f11e56b8c16762",
@@ -15,7 +15,7 @@
  "beings": {
   "universe": {
    "alive": true,
-   "energy": 34,
+   "energy": 40,
    "hungry_days": 0,
    "missed": 0,
    "born": 0,
@@ -63,7 +63,7 @@
   },
   "alice": {
    "alive": true,
-   "energy": 22,
+   "energy": 39,
    "hungry_days": 0,
    "missed": 0,
    "born": 3,
@@ -108,7 +108,7 @@
   },
   "bob": {
    "alive": true,
-   "energy": 14,
+   "energy": 40,
    "hungry_days": 0,
    "missed": 0,
    "born": 10,
@@ -153,7 +153,7 @@
   },
   "carol": {
    "alive": true,
-   "energy": 26,
+   "energy": 40,
    "hungry_days": 0,
    "missed": 0,
    "born": 16,
@@ -199,7 +199,7 @@
   },
   "dave": {
    "alive": true,
-   "energy": 27,
+   "energy": 40,
    "hungry_days": 0,
    "missed": 0,
    "born": 24,
@@ -235,8 +235,14 @@
    ]
   }
  },
- "pending": null,
- "started": 1798881625.0118082,
+ "pending": [
+  "alice",
+  "dave",
+  "carol",
+  "bob",
+  "universe"
+ ],
+ "started": 1798894865.024651,
  "size": 5,
  "began": 1798456877,
  "clear_rest": {},
@@ -302,21 +308,17 @@
  "trial": null,
  "stuck_days": 0,
  "mended_at": -1000000,
- "threads_pending": {
-  "universe#100010": 31
- },
- "discussion_ids": {
-  "universe#100010": "D_kwDOWNvRus4As4p_"
- },
+ "threads_pending": {},
+ "discussion_ids": {},
  "locks_pending": {},
  "categories_warned": [],
  "interactions_days": {
-  "profile": 3,
-  "universe": 3,
-  "alice": 3,
-  "bob": 3,
-  "carol": 3,
-  "dave": 3
+  "profile": 4,
+  "universe": 4,
+  "alice": 4,
+  "bob": 4,
+  "carol": 4,
+  "dave": 4
  },
  "interactions_failed": [
   "profile",
