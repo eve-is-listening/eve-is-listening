@@ -4,9 +4,9 @@
  "births_today": 1,
  "clarity_today": 4,
  "ignored": 0,
- "state_parent": "aaa7e01e5669a5ff5f3e5f4dffbaf03fe3fa3e37",
+ "state_parent": "9dc40bdd25195b47c6b3ed6676b9f005606cded6",
  "heads": {
-  "universe": "2789d8f408958a2326210ff8a106bc67a71fecae",
+  "universe": "aa9bc50f3822bc14e1469abd1ae96c726ad698de",
   "alice": "e751edd38fb938ecefd0b42de530da8589c73ccc",
   "bob": "549ecdf393e4ae691fe90b1c3523473f6934c3f8",
   "carol": "2a076728b108542dd57006ad45301319338da949",
@@ -15,7 +15,7 @@
  "beings": {
   "universe": {
    "alive": true,
-   "energy": 36,
+   "energy": 35,
    "hungry_days": 0,
    "missed": 0,
    "born": 0,
@@ -39,12 +39,12 @@
     "amend"
    ],
    "seen": 79,
-   "last": "You chose to amend. You asked all for less change (universe#8). It needs 1 voices of others.",
+   "last": "You chose to answer. You answered in alice#100006.",
    "acts": [
-    "feel alice#7",
     "feel alice#100008",
     "speak alice#100006",
-    "amend change"
+    "amend change",
+    "answer alice#100006"
    ],
    "wrote": "change_proposals.md: \"The Sun's light is shared by all who wake, and I give my hope to the new rule.\"",
    "eternal": true,
@@ -52,13 +52,14 @@
    "said": [
     "f4b24976",
     "f4b24976",
-    "f4b24976",
     "b6492765",
     "f4b24976",
     "a174d972",
     "24a91151",
-    "78528b13"
-   ]
+    "78528b13",
+    "15058983"
+   ],
+   "unheeded": 1
   },
   "alice": {
    "alive": true,
@@ -228,7 +229,6 @@
   }
  },
  "pending": [
-  "universe",
   "dave",
   "carol",
   "bob"
@@ -289,8 +289,8 @@
  "rejected": [],
  "unrest": 2,
  "pulse": {
-  "wakings": 31,
-  "meetings": 11,
+  "wakings": 32,
+  "meetings": 12,
   "circling": 5,
   "stuck": {
    "qwen-2b": 3,
@@ -326,14 +326,5 @@
  "stuck": {
   "qwen-4b": 4,
   "qwen-2b": 9
- },
- "doing": "universe",
- "saying": [
-  {
-   "thread": "alice#100006",
-   "hash": "43e84881c1efee5a9a05ae590c96d800231905e97c028e5b126a2fe5ae968fa6",
-   "round": 30,
-   "tried": 0
-  }
- ]
+ }
 }

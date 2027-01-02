@@ -120,3 +120,4 @@
 {"repo": "universe", "sha": "2789d8f408958a2326210ff8a106bc67a71fecae", "round": 29, "what": "amend: You asked all for less change (universe#8). It needs 1 vo..."}
 {"repo": "universe", "sha": "72a7717c389e348ac7ad9369f9a5779a20048dbc", "round": 30, "what": "pull request by alice"}
 {"repo": "alice", "sha": "e751edd38fb938ecefd0b42de530da8589c73ccc", "round": 30, "what": "propose: You proposed a change to change.md of universe. It waits..."}
+{"repo": "universe", "sha": "aa9bc50f3822bc14e1469abd1ae96c726ad698de", "round": 30, "what": "answer: You answered in alice#100006."}
