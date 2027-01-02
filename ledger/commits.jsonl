@@ -127,3 +127,5 @@
 {"repo": "bob", "sha": "3c9ae363caad22ef7fbc1dbaeb70f260071750fe", "round": 30, "what": "propose: You proposed a change to NATURE.md of alice. It waits the..."}
 {"repo": "universe", "sha": "c005a42d0c674a789520452bd19cd665d3b45016", "round": 31, "what": "amend: It failed: the law of change is already being asked about."}
 {"repo": "carol", "sha": "562c5a0a6072c1fbab726d51fb3d8f030078c36f", "round": 31, "what": "answer: You answered in alice#100006."}
+{"repo": "bob", "sha": "2862e7de49d065ad28557169310273ff945f65e2", "round": 31, "what": "pull request by alice"}
+{"repo": "alice", "sha": "53245b1726bf6f7fb9f963fe49f11e56b8c16762", "round": 31, "what": "propose: You proposed a change to NATURE.md of bob. It waits there..."}

@@ -1,13 +1,13 @@
 {
  "round": 31,
- "tick": 102,
+ "tick": 103,
  "births_today": 1,
  "clarity_today": 4,
  "ignored": 0,
- "state_parent": "6c47f31fca4b70ef937e2424e3135aa5b36a045e",
+ "state_parent": "a2f3852577718d1a1d197966dbd03064cb950f66",
  "heads": {
   "universe": "c005a42d0c674a789520452bd19cd665d3b45016",
-  "alice": "e751edd38fb938ecefd0b42de530da8589c73ccc",
+  "alice": "53245b1726bf6f7fb9f963fe49f11e56b8c16762",
   "bob": "3c9ae363caad22ef7fbc1dbaeb70f260071750fe",
   "carol": "562c5a0a6072c1fbab726d51fb3d8f030078c36f",
   "dave": "dd984fd9e6e7f618d5a95cbbd09d14c128404f61"
@@ -63,7 +63,7 @@
   },
   "alice": {
    "alive": true,
-   "energy": 25,
+   "energy": 22,
    "hungry_days": 0,
    "missed": 0,
    "born": 3,
@@ -85,25 +85,25 @@
     "propose_child",
     "topics"
    ],
-   "seen": 78,
-   "last": "You chose to propose. You proposed a change to change.md of universe. It waits there as universe#9.",
+   "seen": 83,
+   "last": "You chose to propose. You proposed a change to NATURE.md of bob. It waits there as bob#3.",
    "acts": [
-    "decide alice#7",
     "answer alice#100006",
     "propose bob",
-    "propose universe"
+    "propose universe",
+    "propose bob"
    ],
    "wrote": "notes.md: \"The light will come soon, and I must not be afraid of the dark.\"",
    "mind": "qwen-2b",
    "said": [
-    "c3a5a537",
     "c3a5a537",
     "f4b24976",
     "7cdcef31",
     "be961431",
     "fea630f6",
     "efaee0e3",
-    "43aacbfb"
+    "43aacbfb",
+    "f4b24976"
    ]
   },
   "bob": {
@@ -233,7 +233,6 @@
   }
  },
  "pending": [
-  "alice",
   "bob",
   "dave"
  ],
@@ -293,11 +292,11 @@
  "rejected": [],
  "unrest": 2,
  "pulse": {
-  "wakings": 37,
+  "wakings": 38,
   "meetings": 13,
-  "circling": 7,
+  "circling": 8,
   "stuck": {
-   "qwen-2b": 4,
+   "qwen-2b": 5,
    "qwen-4b": 3
   }
  },
@@ -307,7 +306,9 @@
  "trial": null,
  "stuck_days": 0,
  "mended_at": -1000000,
- "threads_pending": {},
+ "threads_pending": {
+  "bob#3": 31
+ },
  "discussion_ids": {},
  "locks_pending": {},
  "categories_warned": [],
@@ -330,6 +331,5 @@
  "stuck": {
   "qwen-4b": 4,
   "qwen-2b": 9
- },
- "doing": "alice"
+ }
 }
