@@ -1,10 +1,10 @@
 {
  "round": 30,
- "tick": 96,
+ "tick": 97,
  "births_today": 1,
  "clarity_today": 4,
  "ignored": 0,
- "state_parent": "d198ef0acf9a2ffca04918a1c0aca5ff7b858c76",
+ "state_parent": "aaa7e01e5669a5ff5f3e5f4dffbaf03fe3fa3e37",
  "heads": {
   "universe": "2789d8f408958a2326210ff8a106bc67a71fecae",
   "alice": "e751edd38fb938ecefd0b42de530da8589c73ccc",
@@ -15,7 +15,7 @@
  "beings": {
   "universe": {
    "alive": true,
-   "energy": 37,
+   "energy": 36,
    "hungry_days": 0,
    "missed": 0,
    "born": 0,
@@ -38,7 +38,7 @@
     "page",
     "amend"
    ],
-   "seen": 77,
+   "seen": 79,
    "last": "You chose to amend. You asked all for less change (universe#8). It needs 1 voices of others.",
    "acts": [
     "feel alice#7",
@@ -327,5 +327,13 @@
   "qwen-4b": 4,
   "qwen-2b": 9
  },
- "doing": "universe"
+ "doing": "universe",
+ "saying": [
+  {
+   "thread": "alice#100006",
+   "hash": "43e84881c1efee5a9a05ae590c96d800231905e97c028e5b126a2fe5ae968fa6",
+   "round": 30,
+   "tried": 0
+  }
+ ]
 }
