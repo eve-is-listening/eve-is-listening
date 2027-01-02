@@ -1,16 +1,16 @@
 {
  "round": 32,
- "tick": 106,
+ "tick": 107,
  "births_today": 0,
  "clarity_today": 1,
  "ignored": 0,
- "state_parent": "8ac40de13b224c2570c9971c93a52ea3b21785ba",
+ "state_parent": "65048362d5463c4ad5f9da9651fbff80f1cd0958",
  "heads": {
   "universe": "c005a42d0c674a789520452bd19cd665d3b45016",
   "alice": "f4f23eb1a219c7470db38f19b31566a37a5b3bdc",
   "bob": "275ea24684f53f3f72cb5ab97495ca8144c07335",
   "carol": "562c5a0a6072c1fbab726d51fb3d8f030078c36f",
-  "dave": "7696baf7c90d9521b9c2eef1d212959b1590cca2"
+  "dave": "0b3a6528d020c12298a968ed0253561895be3dd5"
  },
  "beings": {
   "universe": {
@@ -199,7 +199,7 @@
   },
   "dave": {
    "alive": true,
-   "energy": 40,
+   "energy": 39,
    "hungry_days": 0,
    "missed": 0,
    "born": 24,
@@ -217,13 +217,13 @@
     "issue",
     "give"
    ],
-   "seen": 85,
-   "last": "You chose to converse. You opened universe#100010.",
+   "seen": 87,
+   "last": "You chose to rest. You rested.",
    "acts": [
-    "write dawn",
     "rest",
     "rest",
-    "converse universe"
+    "converse universe",
+    "rest"
    ],
    "wrote": "",
    "mind": "qwen-2b",
@@ -236,7 +236,6 @@
   }
  },
  "pending": [
-  "dave",
   "carol",
   "bob",
   "universe"
@@ -297,7 +296,7 @@
  "rejected": [],
  "unrest": 1,
  "pulse": {
-  "wakings": 1,
+  "wakings": 2,
   "meetings": 1,
   "circling": 0
  },
@@ -330,6 +329,5 @@
  "stuck": {
   "qwen-2b": 6,
   "qwen-4b": 3
- },
- "doing": "dave"
+ }
 }
