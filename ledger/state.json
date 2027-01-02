@@ -1,16 +1,16 @@
 {
  "round": 30,
- "tick": 97,
+ "tick": 98,
  "births_today": 1,
  "clarity_today": 4,
  "ignored": 0,
- "state_parent": "f684bdf855341954866025bce1cd374183ba6888",
+ "state_parent": "5ea295dd330d474dfb86b0708df2059df5b45e28",
  "heads": {
   "universe": "aa9bc50f3822bc14e1469abd1ae96c726ad698de",
   "alice": "e751edd38fb938ecefd0b42de530da8589c73ccc",
   "bob": "549ecdf393e4ae691fe90b1c3523473f6934c3f8",
   "carol": "2a076728b108542dd57006ad45301319338da949",
-  "dave": "1b34a8a8aadd6d9db97c31df18809fc023f104bf"
+  "dave": "dd984fd9e6e7f618d5a95cbbd09d14c128404f61"
  },
  "beings": {
   "universe": {
@@ -195,7 +195,7 @@
   },
   "dave": {
    "alive": true,
-   "energy": 30,
+   "energy": 29,
    "hungry_days": 0,
    "missed": 0,
    "born": 24,
@@ -209,14 +209,15 @@
     "pull_request",
     "discussion",
     "comment",
-    "react"
+    "react",
+    "issue"
    ],
-   "seen": 74,
+   "seen": 80,
    "last": "You chose to rest. You rested.",
    "acts": [
-    "converse alice",
     "speak alice#100006",
     "write dawn",
+    "rest",
     "rest"
    ],
    "wrote": "",
@@ -229,7 +230,6 @@
   }
  },
  "pending": [
-  "dave",
   "carol",
   "bob"
  ],
@@ -289,7 +289,7 @@
  "rejected": [],
  "unrest": 2,
  "pulse": {
-  "wakings": 32,
+  "wakings": 33,
   "meetings": 12,
   "circling": 5,
   "stuck": {
@@ -326,6 +326,5 @@
  "stuck": {
   "qwen-4b": 4,
   "qwen-2b": 9
- },
- "doing": "dave"
+ }
 }
