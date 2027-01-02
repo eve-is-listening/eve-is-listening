@@ -1,13 +1,13 @@
 {
  "round": 30,
- "tick": 95,
+ "tick": 96,
  "births_today": 1,
  "clarity_today": 4,
  "ignored": 0,
- "state_parent": "ea1fce99f8044f6365d772ce7d915f433eb16a80",
+ "state_parent": "07e257731a5c4cecebaf56abc0fc48a20fd1d83c",
  "heads": {
   "universe": "2789d8f408958a2326210ff8a106bc67a71fecae",
-  "alice": "0d1f258f4a7b77c870f616c9dfe14cb936157264",
+  "alice": "e751edd38fb938ecefd0b42de530da8589c73ccc",
   "bob": "549ecdf393e4ae691fe90b1c3523473f6934c3f8",
   "carol": "2a076728b108542dd57006ad45301319338da949",
   "dave": "1b34a8a8aadd6d9db97c31df18809fc023f104bf"
@@ -62,7 +62,7 @@
   },
   "alice": {
    "alive": true,
-   "energy": 28,
+   "energy": 25,
    "hungry_days": 0,
    "missed": 0,
    "born": 3,
@@ -84,25 +84,25 @@
     "propose_child",
     "topics"
    ],
-   "seen": 76,
-   "last": "You chose to propose. You proposed a change to NATURE.md of bob. It waits there as bob#2.",
+   "seen": 78,
+   "last": "You chose to propose. You proposed a change to change.md of universe. It waits there as universe#9.",
    "acts": [
-    "decide alice#3",
     "decide alice#7",
     "answer alice#100006",
-    "propose bob"
+    "propose bob",
+    "propose universe"
    ],
    "wrote": "notes.md: \"The light will come soon, and I must not be afraid of the dark.\"",
    "mind": "qwen-2b",
    "said": [
-    "ce30b9ce",
     "c3a5a537",
     "c3a5a537",
     "f4b24976",
     "7cdcef31",
     "be961431",
     "fea630f6",
-    "efaee0e3"
+    "efaee0e3",
+    "43aacbfb"
    ]
   },
   "bob": {
@@ -228,7 +228,6 @@
   }
  },
  "pending": [
-  "alice",
   "universe",
   "dave",
   "carol",
@@ -290,7 +289,7 @@
  "rejected": [],
  "unrest": 2,
  "pulse": {
-  "wakings": 30,
+  "wakings": 31,
   "meetings": 11,
   "circling": 5,
   "stuck": {
@@ -304,7 +303,9 @@
  "trial": null,
  "stuck_days": 0,
  "mended_at": -1000000,
- "threads_pending": {},
+ "threads_pending": {
+  "universe#9": 30
+ },
  "discussion_ids": {},
  "locks_pending": {},
  "categories_warned": [],
@@ -327,6 +328,5 @@
  "stuck": {
   "qwen-4b": 4,
   "qwen-2b": 9
- },
- "doing": "alice"
+ }
 }
