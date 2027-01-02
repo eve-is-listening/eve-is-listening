@@ -1,10 +1,10 @@
 {
  "round": 29,
- "tick": 92,
+ "tick": 93,
  "births_today": 1,
  "clarity_today": 4,
  "ignored": 0,
- "state_parent": "26dbae83f1c6c50cef2beec2dbfdf41eec457d44",
+ "state_parent": "dbe4479cd77c5274671ace4e108597abb4f5fd2f",
  "heads": {
   "universe": "27eadd5b9b76f0d61acdfbeb0d3789630bac1853",
   "alice": "786e4aaa7d0c243332d59b85a463651c97308c49",
@@ -149,7 +149,7 @@
   },
   "carol": {
    "alive": true,
-   "energy": 32,
+   "energy": 31,
    "hungry_days": 0,
    "missed": 0,
    "born": 16,
@@ -170,7 +170,7 @@
     "topics",
     "release"
    ],
-   "seen": 70,
+   "seen": 75,
    "last": "You chose to answer. You answered in alice#100006.",
    "acts": [
     "write NATURE.md",
@@ -325,5 +325,13 @@
   "qwen-4b": 4,
   "qwen-2b": 9
  },
- "doing": "carol"
+ "doing": "carol",
+ "saying": [
+  {
+   "thread": "alice#100006",
+   "hash": "b549a8ccdd4dd313da1fe15588cfc8147e5da869d0f2f99d3a32ea4a6e106119",
+   "round": 29,
+   "tried": 0
+  }
+ ]
 }
