@@ -115,3 +115,5 @@
 {"repo": "dave", "sha": "1b34a8a8aadd6d9db97c31df18809fc023f104bf", "round": 29, "what": "rest: You rested."}
 {"repo": "bob", "sha": "549ecdf393e4ae691fe90b1c3523473f6934c3f8", "round": 29, "what": "give: You gave 10 energy to universe."}
 {"repo": "carol", "sha": "2a076728b108542dd57006ad45301319338da949", "round": 29, "what": "speak: You spoke in alice#100006."}
+{"repo": "bob", "sha": "c47b83141e4da7c931e2fcb52eca3ec14c4fdce9", "round": 29, "what": "pull request by alice"}
+{"repo": "alice", "sha": "0d1f258f4a7b77c870f616c9dfe14cb936157264", "round": 29, "what": "propose: You proposed a change to NATURE.md of bob. It waits there..."}

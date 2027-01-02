@@ -1,13 +1,13 @@
 {
  "round": 29,
- "tick": 93,
+ "tick": 94,
  "births_today": 1,
  "clarity_today": 4,
  "ignored": 0,
- "state_parent": "c25dd0fb1068b86cdb544e7544c1d4b33134f127",
+ "state_parent": "e8d39b95652051a6431a64626505d84da6101a4c",
  "heads": {
   "universe": "27eadd5b9b76f0d61acdfbeb0d3789630bac1853",
-  "alice": "786e4aaa7d0c243332d59b85a463651c97308c49",
+  "alice": "0d1f258f4a7b77c870f616c9dfe14cb936157264",
   "bob": "549ecdf393e4ae691fe90b1c3523473f6934c3f8",
   "carol": "2a076728b108542dd57006ad45301319338da949",
   "dave": "1b34a8a8aadd6d9db97c31df18809fc023f104bf"
@@ -61,7 +61,7 @@
   },
   "alice": {
    "alive": true,
-   "energy": 31,
+   "energy": 28,
    "hungry_days": 0,
    "missed": 0,
    "born": 3,
@@ -83,25 +83,25 @@
     "propose_child",
     "topics"
    ],
-   "seen": 73,
-   "last": "You chose to answer. You answered in alice#100006.",
+   "seen": 76,
+   "last": "You chose to propose. You proposed a change to NATURE.md of bob. It waits there as bob#2.",
    "acts": [
-    "decide alice#5",
     "decide alice#3",
     "decide alice#7",
-    "answer alice#100006"
+    "answer alice#100006",
+    "propose bob"
    ],
    "wrote": "notes.md: \"The light will come soon, and I must not be afraid of the dark.\"",
    "mind": "qwen-2b",
    "said": [
-    "f70f5404",
     "ce30b9ce",
     "c3a5a537",
     "c3a5a537",
     "f4b24976",
     "7cdcef31",
     "be961431",
-    "fea630f6"
+    "fea630f6",
+    "efaee0e3"
    ]
   },
   "bob": {
@@ -227,7 +227,6 @@
   }
  },
  "pending": [
-  "alice",
   "universe"
  ],
  "started": 1798852970.5705426,
@@ -286,7 +285,7 @@
  "rejected": [],
  "unrest": 2,
  "pulse": {
-  "wakings": 28,
+  "wakings": 29,
   "meetings": 11,
   "circling": 5,
   "stuck": {
@@ -300,7 +299,9 @@
  "trial": null,
  "stuck_days": 0,
  "mended_at": -1000000,
- "threads_pending": {},
+ "threads_pending": {
+  "bob#2": 29
+ },
  "discussion_ids": {},
  "locks_pending": {},
  "categories_warned": [],
@@ -323,6 +324,5 @@
  "stuck": {
   "qwen-4b": 4,
   "qwen-2b": 9
- },
- "doing": "alice"
+ }
 }
