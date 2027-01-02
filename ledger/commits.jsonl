@@ -135,3 +135,4 @@
 {"repo": "alice", "sha": "f4f23eb1a219c7470db38f19b31566a37a5b3bdc", "round": 32, "what": "answer: You answered in alice#100006."}
 {"repo": "dave", "sha": "0b3a6528d020c12298a968ed0253561895be3dd5", "round": 32, "what": "rest: You rested."}
 {"repo": "carol", "sha": "6742418d88a8069d6bc4967209d335465a03c5ba", "round": 32, "what": "feel: You answered universe#8 with hooray."}
+{"repo": "bob", "sha": "43de30611244eb5987bdbf03ba8067ddaa425b20", "round": 32, "what": "merge bob#2"}

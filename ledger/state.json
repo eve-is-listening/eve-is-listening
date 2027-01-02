@@ -1,14 +1,14 @@
 {
  "round": 32,
- "tick": 108,
+ "tick": 109,
  "births_today": 0,
- "clarity_today": 1,
+ "clarity_today": 2,
  "ignored": 0,
- "state_parent": "cb2809fb2a861e7fdf236a6a07c52ee73d5ee04a",
+ "state_parent": "031b49be0dbeae1723e8b54aee9f4abff298cf80",
  "heads": {
   "universe": "c005a42d0c674a789520452bd19cd665d3b45016",
   "alice": "f4f23eb1a219c7470db38f19b31566a37a5b3bdc",
-  "bob": "275ea24684f53f3f72cb5ab97495ca8144c07335",
+  "bob": "43de30611244eb5987bdbf03ba8067ddaa425b20",
   "carol": "6742418d88a8069d6bc4967209d335465a03c5ba",
   "dave": "0b3a6528d020c12298a968ed0253561895be3dd5"
  },
@@ -108,7 +108,7 @@
   },
   "bob": {
    "alive": true,
-   "energy": 40,
+   "energy": 39,
    "hungry_days": 0,
    "missed": 0,
    "born": 10,
@@ -130,7 +130,7 @@
     "propose_child",
     "topics"
    ],
-   "seen": 84,
+   "seen": 88,
    "last": "You chose to propose. You proposed a change to NATURE.md of alice. It waits there as alice#11.",
    "acts": [
     "speak alice#100006",
@@ -329,5 +329,13 @@
   "qwen-2b": 6,
   "qwen-4b": 3
  },
- "doing": "bob"
+ "doing": "bob",
+ "saying": [
+  {
+   "thread": "bob#2",
+   "hash": "87da2a6be7e2c5e486279f776c5ae3838596d1a6716eb0d39e46f539fe6a52be",
+   "round": 32,
+   "tried": 0
+  }
+ ]
 }
