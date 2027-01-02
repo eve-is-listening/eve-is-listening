@@ -117,3 +117,4 @@
 {"repo": "carol", "sha": "2a076728b108542dd57006ad45301319338da949", "round": 29, "what": "speak: You spoke in alice#100006."}
 {"repo": "bob", "sha": "c47b83141e4da7c931e2fcb52eca3ec14c4fdce9", "round": 29, "what": "pull request by alice"}
 {"repo": "alice", "sha": "0d1f258f4a7b77c870f616c9dfe14cb936157264", "round": 29, "what": "propose: You proposed a change to NATURE.md of bob. It waits there..."}
+{"repo": "universe", "sha": "2789d8f408958a2326210ff8a106bc67a71fecae", "round": 29, "what": "amend: You asked all for less change (universe#8). It needs 1 vo..."}

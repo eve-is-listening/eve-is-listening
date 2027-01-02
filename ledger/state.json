@@ -1,12 +1,12 @@
 {
  "round": 29,
- "tick": 94,
+ "tick": 95,
  "births_today": 1,
  "clarity_today": 4,
  "ignored": 0,
- "state_parent": "43200e76e8af2574cb23228972ff5da18a68c69f",
+ "state_parent": "545e0375cf00c813f9cdd704066d8bc808f02209",
  "heads": {
-  "universe": "27eadd5b9b76f0d61acdfbeb0d3789630bac1853",
+  "universe": "2789d8f408958a2326210ff8a106bc67a71fecae",
   "alice": "0d1f258f4a7b77c870f616c9dfe14cb936157264",
   "bob": "549ecdf393e4ae691fe90b1c3523473f6934c3f8",
   "carol": "2a076728b108542dd57006ad45301319338da949",
@@ -15,7 +15,7 @@
  "beings": {
   "universe": {
    "alive": true,
-   "energy": 40,
+   "energy": 37,
    "hungry_days": 0,
    "missed": 0,
    "born": 0,
@@ -35,15 +35,16 @@
     "propose_child",
     "topics",
     "release",
-    "page"
+    "page",
+    "amend"
    ],
-   "seen": 72,
-   "last": "You chose to speak. You spoke in alice#100006.",
+   "seen": 77,
+   "last": "You chose to amend. You asked all for less change (universe#8). It needs 1 voices of others.",
    "acts": [
-    "decide universe#4",
     "feel alice#7",
     "feel alice#100008",
-    "speak alice#100006"
+    "speak alice#100006",
+    "amend change"
    ],
    "wrote": "change_proposals.md: \"The Sun's light is shared by all who wake, and I give my hope to the new rule.\"",
    "eternal": true,
@@ -52,11 +53,11 @@
     "f4b24976",
     "f4b24976",
     "f4b24976",
-    "f4b24976",
     "b6492765",
     "f4b24976",
     "a174d972",
-    "24a91151"
+    "24a91151",
+    "78528b13"
    ]
   },
   "alice": {
@@ -226,9 +227,7 @@
    ]
   }
  },
- "pending": [
-  "universe"
- ],
+ "pending": [],
  "started": 1798852970.5705426,
  "size": 5,
  "began": 1798456877,
@@ -285,7 +284,7 @@
  "rejected": [],
  "unrest": 2,
  "pulse": {
-  "wakings": 29,
+  "wakings": 30,
   "meetings": 11,
   "circling": 5,
   "stuck": {
@@ -299,7 +298,9 @@
  "trial": null,
  "stuck_days": 0,
  "mended_at": -1000000,
- "threads_pending": {},
+ "threads_pending": {
+  "universe#8": 29
+ },
  "discussion_ids": {},
  "locks_pending": {},
  "categories_warned": [],
@@ -322,6 +323,5 @@
  "stuck": {
   "qwen-4b": 4,
   "qwen-2b": 9
- },
- "doing": "universe"
+ }
 }
