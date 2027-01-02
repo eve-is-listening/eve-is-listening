@@ -4,7 +4,7 @@
  "births_today": 0,
  "clarity_today": 2,
  "ignored": 0,
- "state_parent": "85921a4c11f008dffb1ede670c5788550b538012",
+ "state_parent": "46cd24f6457fb2a2b2536ebcd810e0a1e325cda7",
  "heads": {
   "universe": "1c83db86e6f52b45aeab9baec14231d939cd2846",
   "alice": "f4f23eb1a219c7470db38f19b31566a37a5b3bdc",
@@ -235,8 +235,14 @@
    ]
   }
  },
- "pending": null,
- "started": 1798894865.024651,
+ "pending": [
+  "universe",
+  "carol",
+  "bob",
+  "alice",
+  "dave"
+ ],
+ "started": 1798908367.365913,
  "size": 5,
  "began": 1798456877,
  "clear_rest": {},
