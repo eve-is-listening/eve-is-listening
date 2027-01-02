@@ -1,10 +1,10 @@
 {
  "round": 30,
- "tick": 98,
+ "tick": 99,
  "births_today": 1,
  "clarity_today": 4,
  "ignored": 0,
- "state_parent": "e967e75e1e837e75e9d8b3ebaba171d46a7e48a7",
+ "state_parent": "362eab4a1f18b2973a485fe44fb338dc2e3b2632",
  "heads": {
   "universe": "aa9bc50f3822bc14e1469abd1ae96c726ad698de",
   "alice": "e751edd38fb938ecefd0b42de530da8589c73ccc",
@@ -151,7 +151,7 @@
   },
   "carol": {
    "alive": true,
-   "energy": 30,
+   "energy": 29,
    "hungry_days": 0,
    "missed": 0,
    "born": 16,
@@ -170,10 +170,11 @@
     "give",
     "propose_child",
     "topics",
-    "release"
+    "release",
+    "page"
    ],
-   "seen": 75,
-   "last": "You chose to speak. You spoke in alice#100006.",
+   "seen": 80,
+   "last": "You chose to speak. You spoke in alice#100006. You discovered something new you can do: portrait.",
    "acts": [
     "bring_forth",
     "converse alice",
@@ -327,5 +328,13 @@
   "qwen-4b": 4,
   "qwen-2b": 9
  },
- "doing": "carol"
+ "doing": "carol",
+ "saying": [
+  {
+   "thread": "carol#100001",
+   "hash": "3c01c3adcf25f0ef4359ab08dda173fdebd98e3bae821958c75e3deac1f64311",
+   "round": 30,
+   "tried": 0
+  }
+ ]
 }
