@@ -112,3 +112,4 @@
 {"repo": "bob", "sha": "64b79494b84d35f8679fe74e3f6d5f6f60bf0234", "round": 28, "what": "speak: You spoke in alice#100006."}
 {"repo": "universe", "sha": "27eadd5b9b76f0d61acdfbeb0d3789630bac1853", "round": 28, "what": "speak: You spoke in alice#100006."}
 {"repo": "alice", "sha": "786e4aaa7d0c243332d59b85a463651c97308c49", "round": 28, "what": "answer: You answered in alice#100006."}
+{"repo": "dave", "sha": "1b34a8a8aadd6d9db97c31df18809fc023f104bf", "round": 29, "what": "rest: You rested."}
