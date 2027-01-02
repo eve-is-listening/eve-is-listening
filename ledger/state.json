@@ -4,12 +4,12 @@
  "births_today": 1,
  "clarity_today": 4,
  "ignored": 0,
- "state_parent": "362eab4a1f18b2973a485fe44fb338dc2e3b2632",
+ "state_parent": "bf1e18d1b0c77fa523c765d8a3f6e253f1dd0bbf",
  "heads": {
   "universe": "aa9bc50f3822bc14e1469abd1ae96c726ad698de",
   "alice": "e751edd38fb938ecefd0b42de530da8589c73ccc",
   "bob": "549ecdf393e4ae691fe90b1c3523473f6934c3f8",
-  "carol": "2a076728b108542dd57006ad45301319338da949",
+  "carol": "56e41d0987572ddac4ebc4ee19370009eda2ca3b",
   "dave": "dd984fd9e6e7f618d5a95cbbd09d14c128404f61"
  },
  "beings": {
@@ -151,7 +151,7 @@
   },
   "carol": {
    "alive": true,
-   "energy": 29,
+   "energy": 28,
    "hungry_days": 0,
    "missed": 0,
    "born": 16,
@@ -174,24 +174,24 @@
     "page"
    ],
    "seen": 80,
-   "last": "You chose to speak. You spoke in alice#100006. You discovered something new you can do: portrait.",
+   "last": "You chose to answer. You answered in carol#100001.",
    "acts": [
-    "bring_forth",
     "converse alice",
     "answer alice#100006",
-    "speak alice#100006"
+    "speak alice#100006",
+    "answer carol#100001"
    ],
    "wrote": "NATURE.md: \"The light will come soon, and I must not be afraid of the dark.\"",
    "mind": "qwen-2b",
    "said": [
-    "f4b24976",
     "bad7a02d",
     "f4b24976",
     "ae1b81fb",
     "bc869562",
     "310d7712",
     "02acaaba",
-    "fea630f6"
+    "fea630f6",
+    "53fb5242"
    ]
   },
   "dave": {
@@ -231,7 +231,6 @@
   }
  },
  "pending": [
-  "carol",
   "bob"
  ],
  "started": 1798867576.608706,
@@ -290,8 +289,8 @@
  "rejected": [],
  "unrest": 2,
  "pulse": {
-  "wakings": 33,
-  "meetings": 12,
+  "wakings": 34,
+  "meetings": 13,
   "circling": 5,
   "stuck": {
    "qwen-2b": 3,
@@ -327,14 +326,5 @@
  "stuck": {
   "qwen-4b": 4,
   "qwen-2b": 9
- },
- "doing": "carol",
- "saying": [
-  {
-   "thread": "carol#100001",
-   "hash": "3c01c3adcf25f0ef4359ab08dda173fdebd98e3bae821958c75e3deac1f64311",
-   "round": 30,
-   "tried": 0
-  }
- ]
+ }
 }
