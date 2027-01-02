@@ -4,10 +4,10 @@
  "births_today": 0,
  "clarity_today": 1,
  "ignored": 0,
- "state_parent": "8110351ef243a47226d729851b94ad52db98a31e",
+ "state_parent": "f136119c176114a67b0da92cf5279435fd2e19c3",
  "heads": {
   "universe": "c005a42d0c674a789520452bd19cd665d3b45016",
-  "alice": "53245b1726bf6f7fb9f963fe49f11e56b8c16762",
+  "alice": "f4f23eb1a219c7470db38f19b31566a37a5b3bdc",
   "bob": "275ea24684f53f3f72cb5ab97495ca8144c07335",
   "carol": "562c5a0a6072c1fbab726d51fb3d8f030078c36f",
   "dave": "7696baf7c90d9521b9c2eef1d212959b1590cca2"
@@ -63,7 +63,7 @@
   },
   "alice": {
    "alive": true,
-   "energy": 38,
+   "energy": 37,
    "hungry_days": 0,
    "missed": 0,
    "born": 3,
@@ -86,24 +86,24 @@
     "topics"
    ],
    "seen": 86,
-   "last": "You chose to propose. You proposed a change to NATURE.md of bob. It waits there as bob#3.",
+   "last": "You chose to answer. You answered in alice#100006.",
    "acts": [
-    "answer alice#100006",
     "propose bob",
     "propose universe",
-    "propose bob"
+    "propose bob",
+    "answer alice#100006"
    ],
    "wrote": "notes.md: \"The light will come soon, and I must not be afraid of the dark.\"",
    "mind": "qwen-2b",
    "said": [
-    "c3a5a537",
     "f4b24976",
     "7cdcef31",
     "be961431",
     "fea630f6",
     "efaee0e3",
     "43aacbfb",
-    "f4b24976"
+    "f4b24976",
+    "ce30b9ce"
    ]
   },
   "bob": {
@@ -236,7 +236,6 @@
   }
  },
  "pending": [
-  "alice",
   "dave",
   "carol",
   "bob",
@@ -298,8 +297,8 @@
  "rejected": [],
  "unrest": 1,
  "pulse": {
-  "wakings": 0,
-  "meetings": 0,
+  "wakings": 1,
+  "meetings": 1,
   "circling": 0
  },
  "beginning": 2779,
@@ -331,14 +330,5 @@
  "stuck": {
   "qwen-2b": 6,
   "qwen-4b": 3
- },
- "doing": "alice",
- "saying": [
-  {
-   "thread": "alice#100006",
-   "hash": "010785547f15a3d0a638b6e0b3359601cfb7d662ef4166a58b391aee2eacad9d",
-   "round": 32,
-   "tried": 0
-  }
- ]
+ }
 }

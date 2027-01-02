@@ -132,3 +132,4 @@
 {"repo": "alice", "sha": "d02dbe1e6f208a0d65218da76752acf0b067497b", "round": 31, "what": "pull request by bob"}
 {"repo": "bob", "sha": "275ea24684f53f3f72cb5ab97495ca8144c07335", "round": 31, "what": "propose: You proposed a change to NATURE.md of alice. It waits the..."}
 {"repo": "dave", "sha": "7696baf7c90d9521b9c2eef1d212959b1590cca2", "round": 31, "what": "converse: You opened universe#100010."}
+{"repo": "alice", "sha": "f4f23eb1a219c7470db38f19b31566a37a5b3bdc", "round": 32, "what": "answer: You answered in alice#100006."}
