@@ -138,3 +138,4 @@
 {"repo": "bob", "sha": "43de30611244eb5987bdbf03ba8067ddaa425b20", "round": 32, "what": "merge bob#2"}
 {"repo": "bob", "sha": "fd14b534d9e1ecbc1aa67fda66ca1650918b5c8c", "round": 32, "what": "decide: You decided on bob#2: merged."}
 {"repo": "universe", "sha": "1c83db86e6f52b45aeab9baec14231d939cd2846", "round": 32, "what": "answer: You answered in alice#100006."}
+{"repo": "universe", "sha": "f82662f36761637c0257aaf899044266d6425634", "round": 33, "what": "answer: You answered in carol#100001."}
