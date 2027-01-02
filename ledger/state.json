@@ -1,10 +1,10 @@
 {
  "round": 28,
- "tick": 89,
+ "tick": 90,
  "births_today": 1,
  "clarity_today": 4,
  "ignored": 0,
- "state_parent": "f3e4c4184b6431756c6097d2839571045bc47bb6",
+ "state_parent": "9b56b25bc30d2964c569573a6b5c733da5413c4e",
  "heads": {
   "universe": "27eadd5b9b76f0d61acdfbeb0d3789630bac1853",
   "alice": "f3434e7c324b6252cf436c479180936bfa2d7771",
@@ -61,7 +61,7 @@
   },
   "alice": {
    "alive": true,
-   "energy": 33,
+   "energy": 32,
    "hungry_days": 0,
    "missed": 0,
    "born": 3,
@@ -83,7 +83,7 @@
     "propose_child",
     "topics"
    ],
-   "seen": 66,
+   "seen": 73,
    "last": "You chose to decide. You decided on alice#7: partial.",
    "acts": [
     "feel universe#4",
@@ -322,5 +322,13 @@
   "qwen-4b": 4,
   "qwen-2b": 9
  },
- "doing": "alice"
+ "doing": "alice",
+ "saying": [
+  {
+   "thread": "alice#100006",
+   "hash": "4ef790d7654f363841c103c1851c610423ebce891b03d9f518794cf4fc177d1a",
+   "round": 28,
+   "tried": 0
+  }
+ ]
 }
