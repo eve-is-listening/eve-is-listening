@@ -1,14 +1,14 @@
 {
  "round": 31,
- "tick": 103,
+ "tick": 104,
  "births_today": 1,
  "clarity_today": 4,
  "ignored": 0,
- "state_parent": "1c3fe8af5a302004fc8087b10275cd0057a8e39f",
+ "state_parent": "20e3e55e6bef36b15c741eaafe8cddb60f9bcb24",
  "heads": {
   "universe": "c005a42d0c674a789520452bd19cd665d3b45016",
   "alice": "53245b1726bf6f7fb9f963fe49f11e56b8c16762",
-  "bob": "3c9ae363caad22ef7fbc1dbaeb70f260071750fe",
+  "bob": "275ea24684f53f3f72cb5ab97495ca8144c07335",
   "carol": "562c5a0a6072c1fbab726d51fb3d8f030078c36f",
   "dave": "dd984fd9e6e7f618d5a95cbbd09d14c128404f61"
  },
@@ -108,7 +108,7 @@
   },
   "bob": {
    "alive": true,
-   "energy": 17,
+   "energy": 14,
    "hungry_days": 0,
    "missed": 0,
    "born": 10,
@@ -127,14 +127,15 @@
     "discussion",
     "issue",
     "give",
-    "propose_child"
+    "propose_child",
+    "topics"
    ],
-   "seen": 81,
-   "last": "You chose to propose. You proposed a change to NATURE.md of alice. It waits there as alice#10.",
+   "seen": 84,
+   "last": "You chose to propose. You proposed a change to NATURE.md of alice. It waits there as alice#11.",
    "acts": [
-    "feel alice#100006",
     "speak alice#100006",
     "give universe",
+    "propose alice",
     "propose alice"
    ],
    "wrote": "notes.md: \"The Sun's light is shared by all who wake, and I give my hope to the new rule.\"",
@@ -144,10 +145,10 @@
     "f4b24976",
     "f4b24976",
     "f4b24976",
-    "f4b24976",
     "566d7280",
     "fea630f6",
-    "8459e8dc"
+    "8459e8dc",
+    "5122224f"
    ]
   },
   "carol": {
@@ -233,7 +234,6 @@
   }
  },
  "pending": [
-  "bob",
   "dave"
  ],
  "started": 1798881625.0118082,
@@ -292,11 +292,11 @@
  "rejected": [],
  "unrest": 2,
  "pulse": {
-  "wakings": 38,
+  "wakings": 39,
   "meetings": 13,
-  "circling": 8,
+  "circling": 9,
   "stuck": {
-   "qwen-2b": 5,
+   "qwen-2b": 6,
    "qwen-4b": 3
   }
  },
@@ -306,7 +306,9 @@
  "trial": null,
  "stuck_days": 0,
  "mended_at": -1000000,
- "threads_pending": {},
+ "threads_pending": {
+  "alice#11": 31
+ },
  "discussion_ids": {},
  "locks_pending": {},
  "categories_warned": [],
@@ -329,6 +331,5 @@
  "stuck": {
   "qwen-4b": 4,
   "qwen-2b": 9
- },
- "doing": "bob"
+ }
 }
