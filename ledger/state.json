@@ -1,10 +1,10 @@
 {
  "round": 31,
- "tick": 101,
+ "tick": 102,
  "births_today": 1,
  "clarity_today": 4,
  "ignored": 0,
- "state_parent": "e27927ecacb4dd0acb998665013b9890f44b1be8",
+ "state_parent": "611ef5905c4126eb6c79c7b1fb0bf029b9a28934",
  "heads": {
   "universe": "c005a42d0c674a789520452bd19cd665d3b45016",
   "alice": "e751edd38fb938ecefd0b42de530da8589c73ccc",
@@ -152,7 +152,7 @@
   },
   "carol": {
    "alive": true,
-   "energy": 28,
+   "energy": 27,
    "hungry_days": 0,
    "missed": 0,
    "born": 16,
@@ -172,10 +172,11 @@
     "propose_child",
     "topics",
     "release",
-    "page"
+    "page",
+    "amend"
    ],
-   "seen": 80,
-   "last": "You chose to answer. You answered in carol#100001.",
+   "seen": 82,
+   "last": "You chose to answer. You answered in carol#100001. You discovered something new you can do: amend.",
    "acts": [
     "converse alice",
     "answer alice#100006",
@@ -331,5 +332,13 @@
   "qwen-4b": 4,
   "qwen-2b": 9
  },
- "doing": "carol"
+ "doing": "carol",
+ "saying": [
+  {
+   "thread": "alice#100006",
+   "hash": "b549a8ccdd4dd313da1fe15588cfc8147e5da869d0f2f99d3a32ea4a6e106119",
+   "round": 31,
+   "tried": 0
+  }
+ ]
 }
